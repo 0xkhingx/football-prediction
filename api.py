@@ -176,6 +176,104 @@ def fixtures(request: Request):
     return {"fixtures": out, "source": source}
 
 
+_TOP_CACHE: dict = {"key": None, "at": 0.0, "picks": None}
+_TOP_TTL_S = 600
+
+
+def _this_week(df: pd.DataFrame) -> pd.DataFrame:
+    """Fixtures of the nearest upcoming week: dates clustered on gaps > 4 days
+    (same rule as the web app), first cluster starting today or later."""
+    if df.empty:
+        return df
+    d = df.copy()
+    d["_date"] = pd.to_datetime(d["Date"], errors="coerce")
+    d = d.dropna(subset=["_date"]).sort_values("_date")
+    if d.empty:
+        return d
+    week_id = (d["_date"].diff().dt.days.fillna(0) > 4).cumsum()
+    today = pd.Timestamp(datetime.now(timezone.utc).date())
+    starts = d.groupby(week_id)["_date"].min()
+    upcoming = starts[starts >= today]
+    wid = upcoming.index[0] if len(upcoming) else starts.index[-1]
+    return d[week_id == wid]
+
+
+def _compute_top_picks() -> None:
+    """One model pass over this week's fixtures; fills _TOP_CACHE."""
+    import time
+
+    week = _this_week(fetch_fixtures())
+    if week.empty:
+        _TOP_CACHE.update(key=(None, None), at=time.monotonic(), picks=[])
+        return
+    key = (str(week["_date"].min().date()), str(week["_date"].max().date()))
+    elo, melo, hist, imp, model, name, stack = _state()
+    picks = []
+    for _, r in week.iterrows():
+        rh, ra = resolve_team(r["HomeTeam"], hist), resolve_team(r["AwayTeam"], hist)
+        if not rh["team"] or not ra["team"] or rh["team"] == ra["team"]:
+            continue
+        date = r["_date"].strftime("%Y-%m-%d")
+        try:
+            p = predict_one(rh["team"], ra["team"], date, elo, melo, hist, imp, model,
+                            with_scoreline=False, serving_stack=stack)
+        except Exception:  # noqa: BLE001 — one bad row must not sink the list
+            continue
+        code = r.get("Div", "?")
+        picks.append({
+            "date": date,
+            "league": code,
+            "league_name": LEAGUE_NAMES.get(code, code),
+            "home": p["home"],
+            "away": p["away"],
+            "prediction": p["prediction"],
+            "confidence": p["confidence"],
+            "pH": p["probabilities"]["H"],
+            "pD": p["probabilities"]["D"],
+            "pA": p["probabilities"]["A"],
+            "call": p["gate"]["call"],
+        })
+    picks.sort(key=lambda x: x["confidence"], reverse=True)
+    _TOP_CACHE.update(key=key, at=time.monotonic(), picks=picks)
+
+
+@app.on_event("startup")
+def _warm_top_picks() -> None:
+    """Build model state + this week's picks in the background at boot, so the
+    first visitor doesn't wait for the cold model pass. (TestClient without a
+    context manager doesn't run startup events, so tests stay deterministic.)"""
+    import threading
+
+    def run():
+        try:
+            _compute_top_picks()
+        except Exception as e:  # noqa: BLE001 — warm-up is best effort
+            print(f"top-picks warm-up skipped: {e}")
+
+    threading.Thread(target=run, daemon=True).start()
+
+
+@app.get("/top-picks")
+def top_picks(request: Request, n: int = 10):
+    """The model's most confident calls among this week's fixtures.
+
+    'Most confident' is not 'certain': each pick carries its probabilities so
+    the client can show how often calls at that confidence came true.
+    Cached for 10 minutes; warmed at startup.
+    """
+    import time
+
+    rate_limit(request, "top-picks")
+    n = max(1, min(int(n), 25))
+    if _TOP_CACHE["picks"] is None or time.monotonic() - _TOP_CACHE["at"] > _TOP_TTL_S:
+        _compute_top_picks()
+    start, end = _TOP_CACHE["key"]
+    if start is None:
+        return {"picks": [], "week": None, "note": "no fixtures this week"}
+    picks = _TOP_CACHE["picks"]
+    return {"picks": picks[:n], "considered": len(picks), "week": {"start": start, "end": end}}
+
+
 @app.post("/predict", response_model=PredictResponse)
 def predict(req: PredictRequest, request: Request):
     rate_limit(request, "predict")
@@ -287,6 +385,7 @@ def evaluate():
         "test_set_size": data.get("test_set_size"),
         "naive": data.get("naive"),
         "prod_tuned": data.get("prod_tuned"),
+        "served": data.get("served"),
         "bookmaker": data.get("bookmaker"),
         "disclaimer": "Research demo, not betting advice.",
     }

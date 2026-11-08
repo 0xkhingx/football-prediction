@@ -3,7 +3,8 @@
 @tailwind utilities;
 
 body {
-  background: #2563eb;
+  background: #eef1fa;
+  color: #0c0f0a;
   font-feature-settings: "tnum";
   overflow-x: clip;
 }
@@ -17,20 +18,41 @@ a,
 }
 
 ::selection {
-  background: #e7ef45;
-  color: #161412;
+  background: #c6f135;
+  color: #0c0f0a;
 }
 
-/* Display type (BespokeStencil headers) defaults to bold: the variable file
-   spans 300–800, and 700 preserves the heavy poster feel site-wide without
-   touching every heading class. Override per-element with font-light etc. */
+/* Display type: Archivo variable, heavy + condensed (width axis 62–125).
+   Poster headlines everywhere; .font-display-wide relaxes the width for
+   small sizes where condensed type would get cramped. */
 .font-display {
-  font-weight: 700;
+  font-weight: 800;
+  font-stretch: 68%;
+  letter-spacing: -0.01em;
+}
+.font-display-wide {
+  font-stretch: 88%;
 }
 
 /* Motion system: one ease-out token, press states, result reveals. */
 :root {
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+/* Small popovers (tooltips, listboxes): 140ms ease-out from 0.97, scaling
+   from the side nearest their trigger. Uses the individual \`scale\`
+   property so it never fights an element's own transform. */
+@keyframes pop-in {
+  from { opacity: 0; scale: 0.97; }
+  to { opacity: 1; scale: 1; }
+}
+.pop-in {
+  transform-origin: var(--pop-origin, top center);
+  animation: pop-in 140ms var(--ease-out);
+}
+@media (prefers-reduced-motion: reduce) {
+  .pop-in { animation: none; }
 }
 
 .pressable {
@@ -75,7 +97,7 @@ a,
 }
 
 :focus-visible {
-  outline: 2px solid #e7ef45;
+  outline: 2px solid #1b3fe4;
   outline-offset: 3px;
   border-radius: 4px;
 }
@@ -210,54 +232,12 @@ a,
   animation: skeleton-pulse 1.4s ease-in-out infinite;
 }
 
-/* Diagonal pinstripe accents, like the reference corners.
-   Kept as a page-level graphic: thin and translucent so the bands read as
-   texture behind dense content (fixture cards, tables) rather than cutting
-   through it. Content sits above via z-10 in the layout. */
-.pinstripes::before,
-.pinstripes::after {
-  content: "";
-  position: fixed;
-  width: 140vmax;
-  height: 6px;
-  background: rgba(250, 245, 236, 0.35);
-  z-index: 0;
-  pointer-events: none;
-}
-.pinstripes::before {
-  top: -4vh;
-  left: -20vmax;
-  transform: rotate(38deg);
-  transform-origin: left center;
-}
-.pinstripes::after {
-  bottom: 6vh;
-  right: -20vmax;
-  transform: rotate(38deg);
-  transform-origin: right center;
-}
-
-@keyframes mascot-bob {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-8px); }
-}
-.mascot-float { animation: mascot-bob 4s ease-in-out infinite; }
-@media (prefers-reduced-motion: reduce) { .mascot-float { animation: none; } }
-
 @keyframes ticker-scroll {
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
 }
 .ticker { animation: ticker-scroll 30s linear infinite; }
 @media (prefers-reduced-motion: reduce) { .ticker { animation: none; } }
-
-:root {
-  --flow-bg: #4A36FF;
-  --flow-pink: #F4A3D3;
-}
-@keyframes sticker-spin { to { transform: rotate(360deg); } }
-.sticker-spin { animation: sticker-spin 22s linear infinite; }
-@media (prefers-reduced-motion: reduce) { .sticker-spin { animation: none; } }
 
 @keyframes result-enter {
   from { opacity: 0; transform: translateY(14px); }
@@ -274,3 +254,134 @@ a,
 }
 .panel-enter { animation: panel-enter 280ms cubic-bezier(0.23, 1, 0.32, 1); }
 @media (prefers-reduced-motion: reduce) { .panel-enter { animation: none; } }
+
+/* ——— Floodlight scenery ——— */
+
+/* Dark panel lit from above: two floodlight cones + a league-tinted glow
+   (--glow, animated via @property so league switches cross-fade). */
+@property --glow {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #c6f135;
+}
+.floodlit {
+  --glow: #c6f135;
+  transition: --glow 600ms var(--ease-out);
+  background:
+    radial-gradient(60% 55% at 78% 38%, color-mix(in srgb, var(--glow) 34%, transparent), transparent 70%),
+    radial-gradient(40% 60% at 12% -10%, rgba(255, 255, 255, 0.16), transparent 70%),
+    radial-gradient(40% 60% at 92% -10%, rgba(255, 255, 255, 0.12), transparent 70%),
+    linear-gradient(180deg, #11150e 0%, #0c0f0a 100%);
+}
+
+/* Faint pitch markings as a texture on dark panels. */
+.pitch-lines {
+  background-image:
+    radial-gradient(circle at 50% 50%, transparent 0 119px, rgba(255, 255, 255, 0.06) 120px 121px, transparent 122px),
+    linear-gradient(90deg, transparent calc(50% - 0.5px), rgba(255, 255, 255, 0.06) calc(50% - 0.5px) calc(50% + 0.5px), transparent calc(50% + 0.5px));
+}
+
+/* Film grain so flat gradients don't band. */
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: 0.07;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Glass chip, for floating badges over the hero. */
+.glass {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+}
+
+/* Pointer-driven 3D tilt; JS sets --rx/--ry on the element. */
+.tilt {
+  transform: perspective(700px) translateY(var(--lift, 0px)) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 260ms var(--ease-out), box-shadow 260ms var(--ease-out);
+  transform-style: preserve-3d;
+}
+.tilt-pop {
+  transform: translateZ(28px);
+}
+
+@keyframes float-y {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -7px; }
+}
+.float-y { animation: float-y 5s ease-in-out infinite; }
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Outline display type (ref: giant ghost numerals behind content). */
+.text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px currentColor;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tilt { transform: none !important; }
+  .float-y { animation: none; }
+  .floodlit { transition: none; }
+}
+
+/* ——— Hero: "club poster" (royal blue, grid, lime scribbles) ——— */
+.hero-blue {
+  --hero: #1b3fe4;
+  background-color: var(--hero);
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+  background-size: 56px 56px;
+  background-position: center top;
+}
+
+/* Heavy + wide poster type (Archivo 900 at the wide end of its axis). */
+.font-poster {
+  font-family: var(--font-display), Impact, sans-serif;
+  font-weight: 900;
+  font-stretch: 115%;
+  letter-spacing: -0.035em;
+  /* tight tracking otherwise collapses the gaps between words */
+  word-spacing: 0.08em;
+}
+
+/* Frosted card that reads on saturated blue. */
+.glass-light {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.34), rgba(255, 255, 255, 0.12));
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(16px) saturate(150%);
+  -webkit-backdrop-filter: blur(16px) saturate(150%);
+  box-shadow: 0 24px 48px -20px rgba(6, 18, 90, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+/* Hand-drawn strokes draw themselves in once (pathLength="1"). */
+@keyframes draw-in { to { stroke-dashoffset: 0; } }
+.draw-in {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: draw-in 1100ms var(--ease-out) forwards;
+}
+
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+.spin-slow { animation: spin-slow 18s linear infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .draw-in { animation: none; stroke-dashoffset: 0; }
+  .spin-slow { animation: none; }
+}
+
+/* Ball ground shadow: in step with .float-y (5s), smallest when the ball is highest. */
+@keyframes ball-shadow {
+  0%, 100% { transform: translateX(-50%) scale(1); opacity: 0.9; }
+  50% { transform: translateX(-50%) scale(0.82); opacity: 0.55; }
+}
+.ball-shadow { animation: ball-shadow 5s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .ball-shadow { animation: none; } }

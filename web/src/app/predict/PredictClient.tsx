@@ -9,7 +9,9 @@ import { Tooltip } from "@/components/Tooltip";
 import { confBucket, trackEvent } from "@/lib/analytics";
 import { ProbBar } from "@/components/ProbBar";
 import { FormBadges } from "@/components/FormBadges";
-import { TEAMS } from "@/lib/teams";
+import { TeamPicker } from "@/components/TeamPicker";
+import { PageHeader } from "@/components/PageHeader";
+import { TeamCrest } from "@/components/TeamCrest";
 import { PredictionSchema, type Prediction } from "@/lib/types";
 
 export function callText(r: Pick<Prediction, "home" | "away" | "prediction" | "confidence">): string {
@@ -20,17 +22,18 @@ function ShareRow({ result, date }: { result: Prediction; date?: string }) {
   const text = callText(result);
   const og = `/predict/og?home=${encodeURIComponent(result.home)}&away=${encodeURIComponent(result.away)}${date ? `&date=${encodeURIComponent(date)}` : ""}`;
   const linkCls =
-    "rounded-full border-2 border-coal/15 px-4 py-1.5 font-mono text-[10px] tracking-[0.25em] text-coal hover:border-coal";
+    "pressable inline-flex h-9 items-center rounded-full border border-white/30 px-4 text-sm font-medium text-white/90 hover:border-lime hover:text-lime";
   return (
-    <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
+    <div className="flex flex-wrap items-center justify-center gap-2">
       <CopyButton
+        className="!h-9 !border !border-white/30 !font-sans !text-sm !font-medium !tracking-normal !text-white/90 hover:!border-lime"
         value={text}
-        label="COPY CALL"
-        copiedLabel="COPIED"
+        label="Copy the call"
+        copiedLabel="Copied"
         onCopy={() => trackEvent("share_copy", { channel: "clipboard" })}
       />
       <a className={linkCls} href={og} target="_blank" rel="noreferrer">
-        CARD ↗
+        Share card
       </a>
       <a
         className={linkCls}
@@ -38,7 +41,7 @@ function ShareRow({ result, date }: { result: Prediction; date?: string }) {
         target="_blank"
         rel="noreferrer"
       >
-        X ↗
+        Post on X
       </a>
       <a
         className={linkCls}
@@ -46,7 +49,7 @@ function ShareRow({ result, date }: { result: Prediction; date?: string }) {
         target="_blank"
         rel="noreferrer"
       >
-        WHATSAPP ↗
+        Send on WhatsApp
       </a>
     </div>
   );
@@ -135,120 +138,128 @@ function PredictInner() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const inputCls =
-    "mt-2 w-full rounded-full border-2 border-coal/15 bg-cream px-5 py-3 font-display text-xl uppercase tracking-wide text-coal outline-none placeholder:text-coal/30 focus:border-coal";
-
   return (
     <div className="space-y-3">
-      <section className="rounded-[2rem] bg-cream px-6 py-10 sm:px-12">
-        <p className="text-center font-mono text-[11px] tracking-[0.3em] text-ember">MANUAL PREDICTOR</p>
-        <h1 className="mt-2 text-center font-display text-5xl uppercase leading-none text-ember sm:text-7xl">
-          Name your tie
-        </h1>
-        <p className="mx-auto mt-3 max-w-xl text-center text-sm leading-relaxed text-coal/75">
-          Choose two teams to generate a match prediction — outcome, confidence, form and a
-          likely scoreline.
-        </p>
-        <div className={`mx-auto mt-8 grid max-w-2xl items-end gap-3 sm:grid-cols-[1fr_auto_1fr] ${shaking ? "is-shaking" : ""}`}>
-          <label className="block" htmlFor="home-team">
-            <span className="font-mono text-[11px] tracking-[0.25em] text-coal/70">HOME — TYPE TO SEARCH TEAMS</span>
-            <input id="home-team" list="teams-list" value={home} disabled={busy} onChange={(e) => setHome(e.target.value)} className={inputCls} placeholder="Arsenal" autoComplete="off" />
-          </label>
-          <button
-            type="button"
-            aria-label="Swap home and away"
-            title="Swap"
-            onClick={() => {
-              setHome(away);
-              setAway(home);
-            }}
-            className="pressable mx-auto mb-1 flex h-10 w-10 items-center justify-center rounded-full border-2 border-coal/15 font-mono text-lg text-coal hover:border-coal"
-          >
-            <span aria-hidden="true">⇅</span>
-          </button>
-          <label className="block" htmlFor="away-team">
-            <span className="font-mono text-[11px] tracking-[0.25em] text-coal/70">AWAY — TYPE TO SEARCH TEAMS</span>
-            <input id="away-team" list="teams-list" value={away} disabled={busy} onChange={(e) => setAway(e.target.value)} className={inputCls} placeholder="Chelsea" autoComplete="off" />
-          </label>
-        </div>
-        <datalist id="teams-list">
-          {TEAMS.map((t) => (
-            <option key={t} value={t} />
-          ))}
-        </datalist>
-        <div className="mt-6 text-center">
-          <LoadingButton
-            onAction={() => run(home, away)}
-            pendingLabel="Reading form…"
-            successLabel="Predicted"
-            errorLabel="Retry"
-            disabled={busy}
-            onError={(e) => setError(e instanceof Error ? e.message : "prediction failed")}
-          >
-            Generate prediction
-          </LoadingButton>
-          {!result && !error && (
-            <p className="mx-auto mt-3 max-w-md text-xs leading-relaxed text-coal/65">
-              You&apos;ll get P(Home / Draw / Away), a stamped call when confidence clears 45%,
-              last-5 form for both sides and the model&apos;s scoreline.
-            </p>
-          )}
-        </div>
-        {error && (
-          <p role="alert" className="mx-auto mt-4 max-w-md rounded-2xl border-2 border-ember/30 bg-ember/10 px-4 py-3 text-center text-sm font-medium text-coal">
-            {error}
-          </p>
-        )}
-        {result && (
-          <div
-            key={`${result.home}-${result.away}`}
-            ref={resultRef}
-            className="result-enter mx-auto mt-8 max-w-2xl rounded-3xl border-2 border-coal/10 bg-white/60 p-6"
-          >
-          <p className="mb-4 text-center font-display text-2xl uppercase text-coal">
-            {result.home} <span className="text-ember">vs</span> {result.away}
-          </p>
-          {result.resolved && Object.entries(result.resolved).length > 0 && (
-            <p className="mb-3 text-center font-mono text-[10px] tracking-[0.2em] text-coal/60">
-              {Object.entries(result.resolved)
-                .map(([_, r]) => `SHOWING ${r.to.toUpperCase()} FOR “${r.from.toUpperCase()}”`)
-                .join(" · ")}
-            </p>
-          )}
-          <div className="mb-4 flex flex-wrap justify-center gap-4">
-            <Tooltip tip="Last 5 results, oldest first. W win · D draw · L loss.">
-              <span className="flex flex-wrap justify-center gap-4">
-                <FormBadges form={result.form_home} label={result.home.slice(0, 3).toUpperCase()} />
-                <FormBadges form={result.form_away} label={result.away.slice(0, 3).toUpperCase()} />
-              </span>
-            </Tooltip>
+      <PageHeader
+        title={<>Name your tie.</>}
+        sub="Pick any two clubs from the top five leagues. You get win/draw/loss chances, last-5 form, the head-to-head and the model's likeliest scoreline."
+        aside={
+          <div className={`glass-light rounded-3xl p-5 sm:p-7 ${shaking ? "is-shaking" : ""}`}>
+            <div className="grid gap-3">
+              <TeamPicker label="Home team" value={home} onChange={setHome} disabled={busy} placeholder="Arsenal" />
+              <div className="flex items-center gap-3">
+                <span className="h-px flex-1 bg-white/20" />
+                <button
+                  type="button"
+                  aria-label="Swap home and away"
+                  title="Swap"
+                  onClick={() => {
+                    setHome(away);
+                    setAway(home);
+                  }}
+                  className="pressable grid h-10 w-10 place-items-center rounded-full bg-lime text-ink hover:bg-[#d4ff4a]"
+                >
+                  <span aria-hidden="true">⇅</span>
+                </button>
+                <span className="h-px flex-1 bg-white/20" />
+              </div>
+              <TeamPicker label="Away team" value={away} onChange={setAway} disabled={busy} placeholder="Chelsea" dropUp />
+            </div>
+            <div className="mt-6 flex flex-wrap items-center gap-4">
+              <LoadingButton
+                onAction={() => run(home, away)}
+                pendingLabel="Reading form…"
+                successLabel="Predicted"
+                errorLabel="Retry"
+                disabled={busy}
+                variant="lime"
+                className="!h-12 !w-full !border-lime !bg-lime !px-8 !font-sans !text-sm !font-semibold !normal-case !tracking-normal hover:!bg-[#d4ff4a]"
+                onError={(e) => setError(e instanceof Error ? e.message : "prediction failed")}
+              >
+                Generate prediction
+              </LoadingButton>
+            </div>
+            {!result && !error && (
+              <p className="mt-3 text-center text-xs leading-relaxed text-white/80">
+                The model stamps a call only when its confidence clears 45%.
+              </p>
+            )}
+            {error && (
+              <p role="alert" className="mt-4 rounded-2xl border border-coral/50 bg-coral/15 px-4 py-3 text-sm font-medium text-white">
+                {error}
+              </p>
+            )}
           </div>
-          {result.h2h && (
-            <p className="mb-4 text-center font-mono text-xs tracking-[0.2em] text-coal/60">
-              LAST MEETING {result.h2h.date}: {result.home} {result.h2h.home_goals}–{result.h2h.away_goals}{" "}
-              {result.away}
-            </p>
-          )}
-          <ProbBar prediction={result} />
-          {result.scoreline?.shown ? (
-            <p className="mt-3 text-center font-display text-xl uppercase text-coal">
-              Model&apos;s scoreline: {result.scoreline.h}–{result.scoreline.a}{" "}
-              <span className="text-ember">
-                <ReelNumber value={`${(result.scoreline.p * 100).toFixed(1)}%`} />
-              </span>
-            </p>
-          ) : (
-            <p className="mt-3 text-center font-mono text-[10px] tracking-[0.25em] text-coal/50">
-              {(result.scoreline?.reason ?? "No scoreline stamped").toUpperCase()}
-            </p>
-          )}
-          <p className="mt-4 text-center font-mono text-[10px] tracking-[0.25em] text-coal/50">
-            MODEL: {result.model}
-          </p>
-          <ShareRow result={result} date={date} />
+        }
+      />
+
+      {result && (
+        <section
+          key={`${result.home}-${result.away}`}
+          ref={resultRef}
+          aria-label="Prediction"
+          className="result-enter hero-blue relative overflow-hidden rounded-panel px-5 py-8 text-white sm:px-10 sm:py-10"
+        >
+                    <div className="relative">
+            {result.resolved && Object.entries(result.resolved).length > 0 && (
+              <p className="mb-4 text-center text-[11px] text-white/80 font-medium">
+                {Object.entries(result.resolved)
+                  .map(([_, r]) => `Showing ${r.to} for “${r.from}”`)
+                  .join(", ")}
+              </p>
+            )}
+            <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-3 sm:gap-6">
+              <div className="flex min-w-0 flex-col items-start gap-3">
+                <TeamCrest name={result.home} className="h-14 w-14 text-base sm:h-20 sm:w-20 sm:text-xl" />
+                <p className="font-display text-3xl uppercase leading-[0.9] sm:text-6xl">{result.home}</p>
+                <Tooltip tip="Last 5 results, oldest first. W win, D draw, L loss.">
+                  <span>
+                    <FormBadges form={result.form_home} label="Last 5" />
+                  </span>
+                </Tooltip>
+              </div>
+              <div className="text-center">
+                {result.scoreline?.shown ? (
+                  <>
+                    <p className="font-display text-6xl leading-none text-lime sm:text-8xl">
+                      {result.scoreline.h}–{result.scoreline.a}
+                    </p>
+                    <p className="mt-1 text-[11px] text-white/80 font-medium">
+                      Most likely score, <ReelNumber value={`${(result.scoreline.p * 100).toFixed(1)}%`} />
+                    </p>
+                  </>
+                ) : (
+                  <p className="font-display text-5xl uppercase leading-none text-cream/30 sm:text-7xl">vs</p>
+                )}
+              </div>
+              <div className="flex min-w-0 flex-col items-end gap-3 text-right">
+                <TeamCrest name={result.away} className="h-14 w-14 text-base sm:h-20 sm:w-20 sm:text-xl" />
+                <p className="font-display text-3xl uppercase leading-[0.9] sm:text-6xl">{result.away}</p>
+                <FormBadges form={result.form_away} label="Last 5" align="end" />
+              </div>
+            </div>
+            {!result.scoreline?.shown && (
+              <p className="mt-4 text-center text-[11px] text-white/80 font-medium">
+                {result.scoreline?.reason ?? "No scoreline stamped"}
+              </p>
+            )}
+
+            <div className="mx-auto mt-8 max-w-3xl">
+              <ProbBar prediction={result} />
+            </div>
+
+            <div className="mx-auto mt-8 flex max-w-3xl flex-col items-center gap-4 border-t border-white/10 pt-6">
+              {result.h2h && (
+                <p className="text-center text-[11px] text-white/80 font-medium">
+                  Last meeting {result.h2h.date}: {result.home} {result.h2h.home_goals}–{result.h2h.away_goals} {result.away}
+                </p>
+              )}
+              <ShareRow result={result} date={date} />
+              <p className="text-[11px] text-white/80 font-medium">Model: {result.model}</p>
+            </div>
           </div>
-        )}
-      </section>
+        </section>
+      )}
     </div>
   );
 }

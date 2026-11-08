@@ -1,0 +1,2313 @@
+Date,Comp,Season,HomeTeam,AwayTeam,HomeCountry,AwayCountry,FTHG,FTAG,FTR,Top5Home,Top5Away
+2015-09-15,UCL,1516,EU:galatasaray (TUR),Atletico Madrid,TUR,ESP,0,2,A,0,1
+2015-09-15,UCL,1516,EU:psv eindhoven (NED),Manchester United,NED,ENG,2,1,H,0,1
+2015-09-15,UCL,1516,EU:sl benfica (POR),EU:fk astana (KAZ),POR,KAZ,2,0,H,0,0
+2015-09-15,UCL,1516,Manchester City,Juventus,ENG,ITA,1,2,A,1,1
+2015-09-15,UCL,1516,Paris Saint-Germain,EU:malmo ff (SWE),FRA,SWE,2,0,H,1,0
+2015-09-15,UCL,1516,Real Madrid,EU:shakhtar donetsk (UKR),ESP,UKR,4,0,H,1,0
+2015-09-15,UCL,1516,Sevilla,Borussia Monchengladbach,ESP,GER,3,0,H,1,1
+2015-09-15,UCL,1516,Wolfsburg,EU:cska moskva (RUS),GER,RUS,1,0,H,1,0
+2015-09-16,UCL,1516,Chelsea,EU:maccabi tel aviv (ISR),ENG,ISR,4,0,H,1,0
+2015-09-16,UCL,1516,EU:dinamo kiev (UKR),EU:fc porto (POR),UKR,POR,2,2,D,0,0
+2015-09-16,UCL,1516,EU:dinamo zagreb (CRO),Arsenal,CRO,ENG,2,1,H,0,1
+2015-09-16,UCL,1516,EU:kaa gent (BEL),Lyon,BEL,FRA,1,1,D,0,1
+2015-09-16,UCL,1516,EU:olympiakos piraeus (GRE),Bayern Munich,GRE,GER,0,3,A,0,1
+2015-09-16,UCL,1516,Leverkusen,EU:bate borisov (BLR),GER,BLR,4,1,H,1,0
+2015-09-16,UCL,1516,Roma,Barcelona,ITA,ESP,1,1,D,1,1
+2015-09-16,UCL,1516,Valencia,EU:zenit st. petersburg (RUS),ESP,RUS,2,3,A,1,0
+2015-09-29,UCL,1516,Arsenal,EU:olympiakos piraeus (GRE),ENG,GRE,2,3,A,1,0
+2015-09-29,UCL,1516,Barcelona,Leverkusen,ESP,GER,2,1,H,1,1
+2015-09-29,UCL,1516,Bayern Munich,EU:dinamo zagreb (CRO),GER,CRO,5,0,H,1,0
+2015-09-29,UCL,1516,EU:bate borisov (BLR),Roma,BLR,ITA,3,2,H,0,1
+2015-09-29,UCL,1516,EU:fc porto (POR),Chelsea,POR,ENG,2,1,H,0,1
+2015-09-29,UCL,1516,EU:maccabi tel aviv (ISR),EU:dinamo kiev (UKR),ISR,UKR,0,2,A,0,0
+2015-09-29,UCL,1516,EU:zenit st. petersburg (RUS),EU:kaa gent (BEL),RUS,BEL,2,1,H,0,0
+2015-09-29,UCL,1516,Lyon,Valencia,FRA,ESP,0,1,A,1,1
+2015-09-30,UCL,1516,Atletico Madrid,EU:sl benfica (POR),ESP,POR,1,2,A,1,0
+2015-09-30,UCL,1516,Borussia Monchengladbach,Manchester City,GER,ENG,1,2,A,1,1
+2015-09-30,UCL,1516,EU:cska moskva (RUS),EU:psv eindhoven (NED),RUS,NED,3,2,H,0,0
+2015-09-30,UCL,1516,EU:fk astana (KAZ),EU:galatasaray (TUR),KAZ,TUR,2,2,D,0,0
+2015-09-30,UCL,1516,EU:malmo ff (SWE),Real Madrid,SWE,ESP,0,2,A,0,1
+2015-09-30,UCL,1516,EU:shakhtar donetsk (UKR),Paris Saint-Germain,UKR,FRA,0,3,A,0,1
+2015-09-30,UCL,1516,Juventus,Sevilla,ITA,ESP,2,0,H,1,1
+2015-09-30,UCL,1516,Manchester United,Wolfsburg,ENG,GER,2,1,H,1,1
+2015-10-20,UCL,1516,Arsenal,Bayern Munich,ENG,GER,2,0,H,1,1
+2015-10-20,UCL,1516,EU:bate borisov (BLR),Barcelona,BLR,ESP,0,2,A,0,1
+2015-10-20,UCL,1516,EU:dinamo kiev (UKR),Chelsea,UKR,ENG,0,0,D,0,1
+2015-10-20,UCL,1516,EU:dinamo zagreb (CRO),EU:olympiakos piraeus (GRE),CRO,GRE,0,1,A,0,0
+2015-10-20,UCL,1516,EU:fc porto (POR),EU:maccabi tel aviv (ISR),POR,ISR,2,0,H,0,0
+2015-10-20,UCL,1516,EU:zenit st. petersburg (RUS),Lyon,RUS,FRA,3,1,H,0,1
+2015-10-20,UCL,1516,Leverkusen,Roma,GER,ITA,4,4,D,1,1
+2015-10-20,UCL,1516,Valencia,EU:kaa gent (BEL),ESP,BEL,2,1,H,1,0
+2015-10-21,UCL,1516,Atletico Madrid,EU:fk astana (KAZ),ESP,KAZ,4,0,H,1,0
+2015-10-21,UCL,1516,EU:cska moskva (RUS),Manchester United,RUS,ENG,1,1,D,0,1
+2015-10-21,UCL,1516,EU:galatasaray (TUR),EU:sl benfica (POR),TUR,POR,2,1,H,0,0
+2015-10-21,UCL,1516,EU:malmo ff (SWE),EU:shakhtar donetsk (UKR),SWE,UKR,1,0,H,0,0
+2015-10-21,UCL,1516,Juventus,Borussia Monchengladbach,ITA,GER,0,0,D,1,1
+2015-10-21,UCL,1516,Manchester City,Sevilla,ENG,ESP,2,1,H,1,1
+2015-10-21,UCL,1516,Paris Saint-Germain,Real Madrid,FRA,ESP,0,0,D,1,1
+2015-10-21,UCL,1516,Wolfsburg,EU:psv eindhoven (NED),GER,NED,2,0,H,1,0
+2015-11-03,UCL,1516,Borussia Monchengladbach,Juventus,GER,ITA,1,1,D,1,1
+2015-11-03,UCL,1516,EU:fk astana (KAZ),Atletico Madrid,KAZ,ESP,0,0,D,0,1
+2015-11-03,UCL,1516,EU:psv eindhoven (NED),Wolfsburg,NED,GER,2,0,H,0,1
+2015-11-03,UCL,1516,EU:shakhtar donetsk (UKR),EU:malmo ff (SWE),UKR,SWE,4,0,H,0,0
+2015-11-03,UCL,1516,EU:sl benfica (POR),EU:galatasaray (TUR),POR,TUR,2,1,H,0,0
+2015-11-03,UCL,1516,Manchester United,EU:cska moskva (RUS),ENG,RUS,1,0,H,1,0
+2015-11-03,UCL,1516,Real Madrid,Paris Saint-Germain,ESP,FRA,1,0,H,1,1
+2015-11-03,UCL,1516,Sevilla,Manchester City,ESP,ENG,1,3,A,1,1
+2015-11-04,UCL,1516,Barcelona,EU:bate borisov (BLR),ESP,BLR,3,0,H,1,0
+2015-11-04,UCL,1516,Bayern Munich,Arsenal,GER,ENG,5,1,H,1,1
+2015-11-04,UCL,1516,Chelsea,EU:dinamo kiev (UKR),ENG,UKR,2,1,H,1,0
+2015-11-04,UCL,1516,EU:kaa gent (BEL),Valencia,BEL,ESP,1,0,H,0,1
+2015-11-04,UCL,1516,EU:maccabi tel aviv (ISR),EU:fc porto (POR),ISR,POR,1,3,A,0,0
+2015-11-04,UCL,1516,EU:olympiakos piraeus (GRE),EU:dinamo zagreb (CRO),GRE,CRO,2,1,H,0,0
+2015-11-04,UCL,1516,Lyon,EU:zenit st. petersburg (RUS),FRA,RUS,0,2,A,1,0
+2015-11-04,UCL,1516,Roma,Leverkusen,ITA,GER,3,2,H,1,1
+2015-11-24,UCL,1516,Arsenal,EU:dinamo zagreb (CRO),ENG,CRO,3,0,H,1,0
+2015-11-24,UCL,1516,Barcelona,Roma,ESP,ITA,6,1,H,1,1
+2015-11-24,UCL,1516,Bayern Munich,EU:olympiakos piraeus (GRE),GER,GRE,4,0,H,1,0
+2015-11-24,UCL,1516,EU:bate borisov (BLR),Leverkusen,BLR,GER,1,1,D,0,1
+2015-11-24,UCL,1516,EU:fc porto (POR),EU:dinamo kiev (UKR),POR,UKR,0,2,A,0,0
+2015-11-24,UCL,1516,EU:maccabi tel aviv (ISR),Chelsea,ISR,ENG,0,4,A,0,1
+2015-11-24,UCL,1516,EU:zenit st. petersburg (RUS),Valencia,RUS,ESP,2,0,H,0,1
+2015-11-24,UCL,1516,Lyon,EU:kaa gent (BEL),FRA,BEL,1,2,A,1,0
+2015-11-25,UCL,1516,Atletico Madrid,EU:galatasaray (TUR),ESP,TUR,2,0,H,1,0
+2015-11-25,UCL,1516,Borussia Monchengladbach,Sevilla,GER,ESP,4,2,H,1,1
+2015-11-25,UCL,1516,EU:cska moskva (RUS),Wolfsburg,RUS,GER,0,2,A,0,1
+2015-11-25,UCL,1516,EU:fk astana (KAZ),EU:sl benfica (POR),KAZ,POR,2,2,D,0,0
+2015-11-25,UCL,1516,EU:malmo ff (SWE),Paris Saint-Germain,SWE,FRA,0,5,A,0,1
+2015-11-25,UCL,1516,EU:shakhtar donetsk (UKR),Real Madrid,UKR,ESP,3,4,A,0,1
+2015-11-25,UCL,1516,Juventus,Manchester City,ITA,ENG,1,0,H,1,1
+2015-11-25,UCL,1516,Manchester United,EU:psv eindhoven (NED),ENG,NED,0,0,D,1,0
+2015-12-08,UCL,1516,EU:galatasaray (TUR),EU:fk astana (KAZ),TUR,KAZ,1,1,D,0,0
+2015-12-08,UCL,1516,EU:psv eindhoven (NED),EU:cska moskva (RUS),NED,RUS,2,1,H,0,0
+2015-12-08,UCL,1516,EU:sl benfica (POR),Atletico Madrid,POR,ESP,1,2,A,0,1
+2015-12-08,UCL,1516,Manchester City,Borussia Monchengladbach,ENG,GER,4,2,H,1,1
+2015-12-08,UCL,1516,Paris Saint-Germain,EU:shakhtar donetsk (UKR),FRA,UKR,2,0,H,1,0
+2015-12-08,UCL,1516,Real Madrid,EU:malmo ff (SWE),ESP,SWE,8,0,H,1,0
+2015-12-08,UCL,1516,Sevilla,Juventus,ESP,ITA,1,0,H,1,1
+2015-12-08,UCL,1516,Wolfsburg,Manchester United,GER,ENG,3,2,H,1,1
+2015-12-09,UCL,1516,Chelsea,EU:fc porto (POR),ENG,POR,2,0,H,1,0
+2015-12-09,UCL,1516,EU:dinamo kiev (UKR),EU:maccabi tel aviv (ISR),UKR,ISR,1,0,H,0,0
+2015-12-09,UCL,1516,EU:dinamo zagreb (CRO),Bayern Munich,CRO,GER,0,2,A,0,1
+2015-12-09,UCL,1516,EU:kaa gent (BEL),EU:zenit st. petersburg (RUS),BEL,RUS,2,1,H,0,0
+2015-12-09,UCL,1516,EU:olympiakos piraeus (GRE),Arsenal,GRE,ENG,0,3,A,0,1
+2015-12-09,UCL,1516,Leverkusen,Barcelona,GER,ESP,1,1,D,1,1
+2015-12-09,UCL,1516,Roma,EU:bate borisov (BLR),ITA,BLR,0,0,D,1,0
+2015-12-09,UCL,1516,Valencia,Lyon,ESP,FRA,0,2,A,1,1
+2016-02-16,UCL,1516,EU:sl benfica (POR),EU:zenit st. petersburg (RUS),POR,RUS,1,0,H,0,0
+2016-02-16,UCL,1516,Paris Saint-Germain,Chelsea,FRA,ENG,2,1,H,1,1
+2016-02-17,UCL,1516,EU:kaa gent (BEL),Wolfsburg,BEL,GER,2,3,A,0,1
+2016-02-17,UCL,1516,Roma,Real Madrid,ITA,ESP,0,2,A,1,1
+2016-02-23,UCL,1516,Arsenal,Barcelona,ENG,ESP,0,2,A,1,1
+2016-02-23,UCL,1516,Juventus,Bayern Munich,ITA,GER,2,2,D,1,1
+2016-02-24,UCL,1516,EU:dinamo kiev (UKR),Manchester City,UKR,ENG,1,3,A,0,1
+2016-02-24,UCL,1516,EU:psv eindhoven (NED),Atletico Madrid,NED,ESP,0,0,D,0,1
+2016-03-08,UCL,1516,Real Madrid,Roma,ESP,ITA,2,0,H,1,1
+2016-03-08,UCL,1516,Wolfsburg,EU:kaa gent (BEL),GER,BEL,1,0,H,1,0
+2016-03-09,UCL,1516,Chelsea,Paris Saint-Germain,ENG,FRA,1,2,A,1,1
+2016-03-09,UCL,1516,EU:zenit st. petersburg (RUS),EU:sl benfica (POR),RUS,POR,1,2,A,0,0
+2016-03-15,UCL,1516,Atletico Madrid,EU:psv eindhoven (NED),ESP,NED,0,0,D,1,0
+2016-03-15,UCL,1516,Manchester City,EU:dinamo kiev (UKR),ENG,UKR,0,0,D,1,0
+2016-03-16,UCL,1516,Barcelona,Arsenal,ESP,ENG,3,1,H,1,1
+2016-03-16,UCL,1516,Bayern Munich,Juventus,GER,ITA,4,2,H,1,1
+2016-04-05,UCL,1516,Barcelona,Atletico Madrid,ESP,ESP,2,1,H,1,1
+2016-04-05,UCL,1516,Bayern Munich,EU:sl benfica (POR),GER,POR,1,0,H,1,0
+2016-04-06,UCL,1516,Paris Saint-Germain,Manchester City,FRA,ENG,2,2,D,1,1
+2016-04-06,UCL,1516,Wolfsburg,Real Madrid,GER,ESP,2,0,H,1,1
+2016-04-12,UCL,1516,Manchester City,Paris Saint-Germain,ENG,FRA,1,0,H,1,1
+2016-04-12,UCL,1516,Real Madrid,Wolfsburg,ESP,GER,3,0,H,1,1
+2016-04-13,UCL,1516,Atletico Madrid,Barcelona,ESP,ESP,2,0,H,1,1
+2016-04-13,UCL,1516,EU:sl benfica (POR),Bayern Munich,POR,GER,2,2,D,0,1
+2016-04-26,UCL,1516,Manchester City,Real Madrid,ENG,ESP,0,0,D,1,1
+2016-04-27,UCL,1516,Atletico Madrid,Bayern Munich,ESP,GER,1,0,H,1,1
+2016-05-03,UCL,1516,Bayern Munich,Atletico Madrid,GER,ESP,2,1,H,1,1
+2016-05-04,UCL,1516,Real Madrid,Manchester City,ESP,ENG,1,0,H,1,1
+2016-05-28,UCL,1516,Real Madrid,Atletico Madrid,ESP,ESP,1,1,D,1,1
+2016-09-13,UCL,1617,Barcelona,EU:celtic fc (SCO),ESP,SCO,7,0,H,1,0
+2016-09-13,UCL,1617,Bayern Munich,EU:fk rostov (RUS),GER,RUS,5,0,H,1,0
+2016-09-13,UCL,1617,EU:dinamo kiev (UKR),Napoli,UKR,ITA,1,2,A,0,1
+2016-09-13,UCL,1617,EU:fc basel 1893 (SUI),EU:pfc ludogorets razgrad (BUL),SUI,BUL,1,1,D,0,0
+2016-09-13,UCL,1617,EU:psv eindhoven (NED),Atletico Madrid,NED,ESP,0,1,A,0,1
+2016-09-13,UCL,1617,EU:sl benfica (POR),EU:besiktas (TUR),POR,TUR,1,1,D,0,0
+2016-09-13,UCL,1617,Paris Saint-Germain,Arsenal,FRA,ENG,1,1,D,1,1
+2016-09-14,UCL,1617,EU:club brugge kv (BEL),Leicester,BEL,ENG,0,3,A,0,1
+2016-09-14,UCL,1617,EU:fc porto (POR),EU:fc kbenhavn (DEN),POR,DEN,1,1,D,0,0
+2016-09-14,UCL,1617,EU:legia warszawa (POL),Dortmund,POL,GER,0,6,A,0,1
+2016-09-14,UCL,1617,Juventus,Sevilla,ITA,ESP,0,0,D,1,1
+2016-09-14,UCL,1617,Leverkusen,EU:cska moskva (RUS),GER,RUS,2,2,D,1,0
+2016-09-14,UCL,1617,Lyon,EU:dinamo zagreb (CRO),FRA,CRO,3,0,H,1,0
+2016-09-14,UCL,1617,Manchester City,Borussia Monchengladbach,ENG,GER,4,0,H,1,1
+2016-09-14,UCL,1617,Real Madrid,EU:sporting cp (POR),ESP,POR,2,1,H,1,0
+2016-09-14,UCL,1617,Tottenham Hotspur,Monaco,ENG,FRA,1,2,A,1,1
+2016-09-27,UCL,1617,Dortmund,Real Madrid,GER,ESP,2,2,D,1,1
+2016-09-27,UCL,1617,EU:cska moskva (RUS),Tottenham Hotspur,RUS,ENG,0,1,A,0,1
+2016-09-27,UCL,1617,EU:dinamo zagreb (CRO),Juventus,CRO,ITA,0,4,A,0,1
+2016-09-27,UCL,1617,EU:fc kbenhavn (DEN),EU:club brugge kv (BEL),DEN,BEL,4,0,H,0,0
+2016-09-27,UCL,1617,EU:sporting cp (POR),EU:legia warszawa (POL),POR,POL,2,0,H,0,0
+2016-09-27,UCL,1617,Leicester,EU:fc porto (POR),ENG,POR,1,0,H,1,0
+2016-09-27,UCL,1617,Monaco,Leverkusen,FRA,GER,1,1,D,1,1
+2016-09-27,UCL,1617,Sevilla,Lyon,ESP,FRA,1,0,H,1,1
+2016-09-28,UCL,1617,Arsenal,EU:fc basel 1893 (SUI),ENG,SUI,2,0,H,1,0
+2016-09-28,UCL,1617,Atletico Madrid,Bayern Munich,ESP,GER,1,0,H,1,1
+2016-09-28,UCL,1617,Borussia Monchengladbach,Barcelona,GER,ESP,1,2,A,1,1
+2016-09-28,UCL,1617,EU:besiktas (TUR),EU:dinamo kiev (UKR),TUR,UKR,1,1,D,0,0
+2016-09-28,UCL,1617,EU:celtic fc (SCO),Manchester City,SCO,ENG,3,3,D,0,1
+2016-09-28,UCL,1617,EU:fk rostov (RUS),EU:psv eindhoven (NED),RUS,NED,2,2,D,0,0
+2016-09-28,UCL,1617,EU:pfc ludogorets razgrad (BUL),Paris Saint-Germain,BUL,FRA,1,3,A,0,1
+2016-09-28,UCL,1617,Napoli,EU:sl benfica (POR),ITA,POR,4,2,H,1,0
+2016-10-18,UCL,1617,EU:club brugge kv (BEL),EU:fc porto (POR),BEL,POR,1,2,A,0,0
+2016-10-18,UCL,1617,EU:cska moskva (RUS),Monaco,RUS,FRA,1,1,D,0,1
+2016-10-18,UCL,1617,EU:dinamo zagreb (CRO),Sevilla,CRO,ESP,0,1,A,0,1
+2016-10-18,UCL,1617,EU:sporting cp (POR),Dortmund,POR,GER,1,2,A,0,1
+2016-10-18,UCL,1617,Leicester,EU:fc kbenhavn (DEN),ENG,DEN,1,0,H,1,0
+2016-10-18,UCL,1617,Leverkusen,Tottenham Hotspur,GER,ENG,0,0,D,1,1
+2016-10-18,UCL,1617,Lyon,Juventus,FRA,ITA,0,1,A,1,1
+2016-10-18,UCL,1617,Real Madrid,EU:legia warszawa (POL),ESP,POL,5,1,H,1,0
+2016-10-19,UCL,1617,Arsenal,EU:pfc ludogorets razgrad (BUL),ENG,BUL,6,0,H,1,0
+2016-10-19,UCL,1617,Barcelona,Manchester City,ESP,ENG,4,0,H,1,1
+2016-10-19,UCL,1617,Bayern Munich,EU:psv eindhoven (NED),GER,NED,4,1,H,1,0
+2016-10-19,UCL,1617,EU:celtic fc (SCO),Borussia Monchengladbach,SCO,GER,0,2,A,0,1
+2016-10-19,UCL,1617,EU:dinamo kiev (UKR),EU:sl benfica (POR),UKR,POR,0,2,A,0,0
+2016-10-19,UCL,1617,EU:fk rostov (RUS),Atletico Madrid,RUS,ESP,0,1,A,0,1
+2016-10-19,UCL,1617,Napoli,EU:besiktas (TUR),ITA,TUR,2,3,A,1,0
+2016-10-19,UCL,1617,Paris Saint-Germain,EU:fc basel 1893 (SUI),FRA,SUI,3,0,H,1,0
+2016-11-01,UCL,1617,Atletico Madrid,EU:fk rostov (RUS),ESP,RUS,2,1,H,1,0
+2016-11-01,UCL,1617,Borussia Monchengladbach,EU:celtic fc (SCO),GER,SCO,1,1,D,1,0
+2016-11-01,UCL,1617,EU:besiktas (TUR),Napoli,TUR,ITA,1,1,D,0,1
+2016-11-01,UCL,1617,EU:fc basel 1893 (SUI),Paris Saint-Germain,SUI,FRA,1,2,A,0,1
+2016-11-01,UCL,1617,EU:pfc ludogorets razgrad (BUL),Arsenal,BUL,ENG,2,3,A,0,1
+2016-11-01,UCL,1617,EU:psv eindhoven (NED),Bayern Munich,NED,GER,1,2,A,0,1
+2016-11-01,UCL,1617,EU:sl benfica (POR),EU:dinamo kiev (UKR),POR,UKR,1,0,H,0,0
+2016-11-01,UCL,1617,Manchester City,Barcelona,ENG,ESP,3,1,H,1,1
+2016-11-02,UCL,1617,Dortmund,EU:sporting cp (POR),GER,POR,1,0,H,1,0
+2016-11-02,UCL,1617,EU:fc kbenhavn (DEN),Leicester,DEN,ENG,0,0,D,0,1
+2016-11-02,UCL,1617,EU:fc porto (POR),EU:club brugge kv (BEL),POR,BEL,1,0,H,0,0
+2016-11-02,UCL,1617,EU:legia warszawa (POL),Real Madrid,POL,ESP,3,3,D,0,1
+2016-11-02,UCL,1617,Juventus,Lyon,ITA,FRA,1,1,D,1,1
+2016-11-02,UCL,1617,Monaco,EU:cska moskva (RUS),FRA,RUS,3,0,H,1,0
+2016-11-02,UCL,1617,Sevilla,EU:dinamo zagreb (CRO),ESP,CRO,4,0,H,1,0
+2016-11-02,UCL,1617,Tottenham Hotspur,Leverkusen,ENG,GER,0,1,A,1,1
+2016-11-22,UCL,1617,Dortmund,EU:legia warszawa (POL),GER,POL,8,4,H,1,0
+2016-11-22,UCL,1617,EU:cska moskva (RUS),Leverkusen,RUS,GER,1,1,D,0,1
+2016-11-22,UCL,1617,EU:dinamo zagreb (CRO),Lyon,CRO,FRA,0,1,A,0,1
+2016-11-22,UCL,1617,EU:fc kbenhavn (DEN),EU:fc porto (POR),DEN,POR,0,0,D,0,0
+2016-11-22,UCL,1617,EU:sporting cp (POR),Real Madrid,POR,ESP,1,2,A,0,1
+2016-11-22,UCL,1617,Leicester,EU:club brugge kv (BEL),ENG,BEL,2,1,H,1,0
+2016-11-22,UCL,1617,Monaco,Tottenham Hotspur,FRA,ENG,2,1,H,1,1
+2016-11-22,UCL,1617,Sevilla,Juventus,ESP,ITA,1,3,A,1,1
+2016-11-23,UCL,1617,Arsenal,Paris Saint-Germain,ENG,FRA,2,2,D,1,1
+2016-11-23,UCL,1617,Atletico Madrid,EU:psv eindhoven (NED),ESP,NED,2,0,H,1,0
+2016-11-23,UCL,1617,Borussia Monchengladbach,Manchester City,GER,ENG,1,1,D,1,1
+2016-11-23,UCL,1617,EU:besiktas (TUR),EU:sl benfica (POR),TUR,POR,3,3,D,0,0
+2016-11-23,UCL,1617,EU:celtic fc (SCO),Barcelona,SCO,ESP,0,2,A,0,1
+2016-11-23,UCL,1617,EU:fk rostov (RUS),Bayern Munich,RUS,GER,3,2,H,0,1
+2016-11-23,UCL,1617,EU:pfc ludogorets razgrad (BUL),EU:fc basel 1893 (SUI),BUL,SUI,0,0,D,0,0
+2016-11-23,UCL,1617,Napoli,EU:dinamo kiev (UKR),ITA,UKR,0,0,D,1,0
+2016-12-06,UCL,1617,Barcelona,Borussia Monchengladbach,ESP,GER,4,0,H,1,1
+2016-12-06,UCL,1617,Bayern Munich,Atletico Madrid,GER,ESP,1,0,H,1,1
+2016-12-06,UCL,1617,EU:dinamo kiev (UKR),EU:besiktas (TUR),UKR,TUR,6,0,H,0,0
+2016-12-06,UCL,1617,EU:fc basel 1893 (SUI),Arsenal,SUI,ENG,1,4,A,0,1
+2016-12-06,UCL,1617,EU:psv eindhoven (NED),EU:fk rostov (RUS),NED,RUS,0,0,D,0,0
+2016-12-06,UCL,1617,EU:sl benfica (POR),Napoli,POR,ITA,1,2,A,0,1
+2016-12-06,UCL,1617,Manchester City,EU:celtic fc (SCO),ENG,SCO,1,1,D,1,0
+2016-12-06,UCL,1617,Paris Saint-Germain,EU:pfc ludogorets razgrad (BUL),FRA,BUL,2,2,D,1,0
+2016-12-07,UCL,1617,EU:club brugge kv (BEL),EU:fc kbenhavn (DEN),BEL,DEN,0,2,A,0,0
+2016-12-07,UCL,1617,EU:fc porto (POR),Leicester,POR,ENG,5,0,H,0,1
+2016-12-07,UCL,1617,EU:legia warszawa (POL),EU:sporting cp (POR),POL,POR,1,0,H,0,0
+2016-12-07,UCL,1617,Juventus,EU:dinamo zagreb (CRO),ITA,CRO,2,0,H,1,0
+2016-12-07,UCL,1617,Leverkusen,Monaco,GER,FRA,3,0,H,1,1
+2016-12-07,UCL,1617,Lyon,Sevilla,FRA,ESP,0,0,D,1,1
+2016-12-07,UCL,1617,Real Madrid,Dortmund,ESP,GER,2,2,D,1,1
+2016-12-07,UCL,1617,Tottenham Hotspur,EU:cska moskva (RUS),ENG,RUS,3,1,H,1,0
+2017-02-14,UCL,1617,EU:sl benfica (POR),Dortmund,POR,GER,1,0,H,0,1
+2017-02-14,UCL,1617,Paris Saint-Germain,Barcelona,FRA,ESP,4,0,H,1,1
+2017-02-15,UCL,1617,Bayern Munich,Arsenal,GER,ENG,5,1,H,1,1
+2017-02-15,UCL,1617,Real Madrid,Napoli,ESP,ITA,3,1,H,1,1
+2017-02-21,UCL,1617,Leverkusen,Atletico Madrid,GER,ESP,2,4,A,1,1
+2017-02-21,UCL,1617,Manchester City,Monaco,ENG,FRA,5,3,H,1,1
+2017-02-22,UCL,1617,EU:fc porto (POR),Juventus,POR,ITA,0,2,A,0,1
+2017-02-22,UCL,1617,Sevilla,Leicester,ESP,ENG,2,1,H,1,1
+2017-03-07,UCL,1617,Arsenal,Bayern Munich,ENG,GER,1,5,A,1,1
+2017-03-07,UCL,1617,Napoli,Real Madrid,ITA,ESP,1,3,A,1,1
+2017-03-08,UCL,1617,Barcelona,Paris Saint-Germain,ESP,FRA,6,1,H,1,1
+2017-03-08,UCL,1617,Dortmund,EU:sl benfica (POR),GER,POR,4,0,H,1,0
+2017-03-14,UCL,1617,Juventus,EU:fc porto (POR),ITA,POR,1,0,H,1,0
+2017-03-14,UCL,1617,Leicester,Sevilla,ENG,ESP,2,0,H,1,1
+2017-03-15,UCL,1617,Atletico Madrid,Leverkusen,ESP,GER,0,0,D,1,1
+2017-03-15,UCL,1617,Monaco,Manchester City,FRA,ENG,3,1,H,1,1
+2017-04-11,UCL,1617,Juventus,Barcelona,ITA,ESP,3,0,H,1,1
+2017-04-12,UCL,1617,Atletico Madrid,Leicester,ESP,ENG,1,0,H,1,1
+2017-04-12,UCL,1617,Bayern Munich,Real Madrid,GER,ESP,1,2,A,1,1
+2017-04-12,UCL,1617,Dortmund,Monaco,GER,FRA,2,3,A,1,1
+2017-04-18,UCL,1617,Leicester,Atletico Madrid,ENG,ESP,1,1,D,1,1
+2017-04-18,UCL,1617,Real Madrid,Bayern Munich,ESP,GER,4,2,H,1,1
+2017-04-19,UCL,1617,Barcelona,Juventus,ESP,ITA,0,0,D,1,1
+2017-04-19,UCL,1617,Monaco,Dortmund,FRA,GER,3,1,H,1,1
+2017-05-02,UCL,1617,Real Madrid,Atletico Madrid,ESP,ESP,3,0,H,1,1
+2017-05-03,UCL,1617,Monaco,Juventus,FRA,ITA,0,2,A,1,1
+2017-05-09,UCL,1617,Juventus,Monaco,ITA,FRA,2,1,H,1,1
+2017-05-10,UCL,1617,Atletico Madrid,Real Madrid,ESP,ESP,2,1,H,1,1
+2017-06-03,UCL,1617,Juventus,Real Madrid,ITA,ESP,1,4,A,1,1
+2017-09-12,UCL,1718,Barcelona,Juventus,ESP,ITA,3,0,H,1,1
+2017-09-12,UCL,1718,Bayern Munich,EU:rsc anderlecht (BEL),GER,BEL,3,0,H,1,0
+2017-09-12,UCL,1718,Chelsea,EU:qarabag fk (AZE),ENG,AZE,6,0,H,1,0
+2017-09-12,UCL,1718,EU:celtic fc (SCO),Paris Saint-Germain,SCO,FRA,0,5,A,0,1
+2017-09-12,UCL,1718,EU:olympiakos piraeus (GRE),EU:sporting cp (POR),GRE,POR,2,3,A,0,0
+2017-09-12,UCL,1718,EU:sl benfica (POR),EU:cska moskva (RUS),POR,RUS,1,2,A,0,0
+2017-09-12,UCL,1718,Manchester United,EU:fc basel 1893 (SUI),ENG,SUI,3,0,H,1,0
+2017-09-12,UCL,1718,Roma,Atletico Madrid,ITA,ESP,0,0,D,1,1
+2017-09-13,UCL,1718,EU:fc porto (POR),EU:besiktas (TUR),POR,TUR,1,3,A,0,0
+2017-09-13,UCL,1718,EU:feyenoord (NED),Manchester City,NED,ENG,0,4,A,0,1
+2017-09-13,UCL,1718,EU:nk maribor (SVN),EU:spartak moskva (RUS),SVN,RUS,1,1,D,0,0
+2017-09-13,UCL,1718,EU:shakhtar donetsk (UKR),Napoli,UKR,ITA,2,1,H,0,1
+2017-09-13,UCL,1718,Liverpool,Sevilla,ENG,ESP,2,2,D,1,1
+2017-09-13,UCL,1718,RB Leipzig,Monaco,GER,FRA,1,1,D,1,1
+2017-09-13,UCL,1718,Real Madrid,EU:apoel nikosia (CYP),ESP,CYP,3,0,H,1,0
+2017-09-13,UCL,1718,Tottenham Hotspur,Dortmund,ENG,GER,3,1,H,1,1
+2017-09-26,UCL,1718,Dortmund,Real Madrid,GER,ESP,1,3,A,1,1
+2017-09-26,UCL,1718,EU:apoel nikosia (CYP),Tottenham Hotspur,CYP,ENG,0,3,A,0,1
+2017-09-26,UCL,1718,EU:besiktas (TUR),RB Leipzig,TUR,GER,2,0,H,0,1
+2017-09-26,UCL,1718,EU:spartak moskva (RUS),Liverpool,RUS,ENG,1,1,D,0,1
+2017-09-26,UCL,1718,Manchester City,EU:shakhtar donetsk (UKR),ENG,UKR,2,0,H,1,0
+2017-09-26,UCL,1718,Monaco,EU:fc porto (POR),FRA,POR,0,3,A,1,0
+2017-09-26,UCL,1718,Napoli,EU:feyenoord (NED),ITA,NED,3,1,H,1,0
+2017-09-26,UCL,1718,Sevilla,EU:nk maribor (SVN),ESP,SVN,3,0,H,1,0
+2017-09-27,UCL,1718,Atletico Madrid,Chelsea,ESP,ENG,1,2,A,1,1
+2017-09-27,UCL,1718,EU:cska moskva (RUS),Manchester United,RUS,ENG,1,4,A,0,1
+2017-09-27,UCL,1718,EU:fc basel 1893 (SUI),EU:sl benfica (POR),SUI,POR,5,0,H,0,0
+2017-09-27,UCL,1718,EU:qarabag fk (AZE),Roma,AZE,ITA,1,2,A,0,1
+2017-09-27,UCL,1718,EU:rsc anderlecht (BEL),EU:celtic fc (SCO),BEL,SCO,0,3,A,0,0
+2017-09-27,UCL,1718,EU:sporting cp (POR),Barcelona,POR,ESP,0,1,A,0,1
+2017-09-27,UCL,1718,Juventus,EU:olympiakos piraeus (GRE),ITA,GRE,2,0,H,1,0
+2017-09-27,UCL,1718,Paris Saint-Germain,Bayern Munich,FRA,GER,3,0,H,1,1
+2017-10-17,UCL,1718,EU:apoel nikosia (CYP),Dortmund,CYP,GER,1,1,D,0,1
+2017-10-17,UCL,1718,EU:feyenoord (NED),EU:shakhtar donetsk (UKR),NED,UKR,1,2,A,0,0
+2017-10-17,UCL,1718,EU:nk maribor (SVN),Liverpool,SVN,ENG,0,7,A,0,1
+2017-10-17,UCL,1718,EU:spartak moskva (RUS),Sevilla,RUS,ESP,5,1,H,0,1
+2017-10-17,UCL,1718,Manchester City,Napoli,ENG,ITA,2,1,H,1,1
+2017-10-17,UCL,1718,Monaco,EU:besiktas (TUR),FRA,TUR,1,2,A,1,0
+2017-10-17,UCL,1718,RB Leipzig,EU:fc porto (POR),GER,POR,3,2,H,1,0
+2017-10-17,UCL,1718,Real Madrid,Tottenham Hotspur,ESP,ENG,1,1,D,1,1
+2017-10-18,UCL,1718,Barcelona,EU:olympiakos piraeus (GRE),ESP,GRE,3,1,H,1,0
+2017-10-18,UCL,1718,Bayern Munich,EU:celtic fc (SCO),GER,SCO,3,0,H,1,0
+2017-10-18,UCL,1718,Chelsea,Roma,ENG,ITA,3,3,D,1,1
+2017-10-18,UCL,1718,EU:cska moskva (RUS),EU:fc basel 1893 (SUI),RUS,SUI,0,2,A,0,0
+2017-10-18,UCL,1718,EU:qarabag fk (AZE),Atletico Madrid,AZE,ESP,0,0,D,0,1
+2017-10-18,UCL,1718,EU:rsc anderlecht (BEL),Paris Saint-Germain,BEL,FRA,0,4,A,0,1
+2017-10-18,UCL,1718,EU:sl benfica (POR),Manchester United,POR,ENG,0,1,A,0,1
+2017-10-18,UCL,1718,Juventus,EU:sporting cp (POR),ITA,POR,2,1,H,1,0
+2017-10-31,UCL,1718,Atletico Madrid,EU:qarabag fk (AZE),ESP,AZE,1,1,D,1,0
+2017-10-31,UCL,1718,EU:celtic fc (SCO),Bayern Munich,SCO,GER,1,2,A,0,1
+2017-10-31,UCL,1718,EU:fc basel 1893 (SUI),EU:cska moskva (RUS),SUI,RUS,1,2,A,0,0
+2017-10-31,UCL,1718,EU:olympiakos piraeus (GRE),Barcelona,GRE,ESP,0,0,D,0,1
+2017-10-31,UCL,1718,EU:sporting cp (POR),Juventus,POR,ITA,1,1,D,0,1
+2017-10-31,UCL,1718,Manchester United,EU:sl benfica (POR),ENG,POR,2,0,H,1,0
+2017-10-31,UCL,1718,Paris Saint-Germain,EU:rsc anderlecht (BEL),FRA,BEL,5,0,H,1,0
+2017-10-31,UCL,1718,Roma,Chelsea,ITA,ENG,3,0,H,1,1
+2017-11-01,UCL,1718,Dortmund,EU:apoel nikosia (CYP),GER,CYP,1,1,D,1,0
+2017-11-01,UCL,1718,EU:besiktas (TUR),Monaco,TUR,FRA,1,1,D,0,1
+2017-11-01,UCL,1718,EU:fc porto (POR),RB Leipzig,POR,GER,3,1,H,0,1
+2017-11-01,UCL,1718,EU:shakhtar donetsk (UKR),EU:feyenoord (NED),UKR,NED,3,1,H,0,0
+2017-11-01,UCL,1718,Liverpool,EU:nk maribor (SVN),ENG,SVN,3,0,H,1,0
+2017-11-01,UCL,1718,Napoli,Manchester City,ITA,ENG,2,4,A,1,1
+2017-11-01,UCL,1718,Sevilla,EU:spartak moskva (RUS),ESP,RUS,2,1,H,1,0
+2017-11-01,UCL,1718,Tottenham Hotspur,Real Madrid,ENG,ESP,3,1,H,1,1
+2017-11-21,UCL,1718,Dortmund,Tottenham Hotspur,GER,ENG,1,2,A,1,1
+2017-11-21,UCL,1718,EU:apoel nikosia (CYP),Real Madrid,CYP,ESP,0,6,A,0,1
+2017-11-21,UCL,1718,EU:besiktas (TUR),EU:fc porto (POR),TUR,POR,1,1,D,0,0
+2017-11-21,UCL,1718,EU:spartak moskva (RUS),EU:nk maribor (SVN),RUS,SVN,1,1,D,0,0
+2017-11-21,UCL,1718,Manchester City,EU:feyenoord (NED),ENG,NED,1,0,H,1,0
+2017-11-21,UCL,1718,Monaco,RB Leipzig,FRA,GER,1,4,A,1,1
+2017-11-21,UCL,1718,Napoli,EU:shakhtar donetsk (UKR),ITA,UKR,3,0,H,1,0
+2017-11-21,UCL,1718,Sevilla,Liverpool,ESP,ENG,3,3,D,1,1
+2017-11-22,UCL,1718,Atletico Madrid,Roma,ESP,ITA,2,0,H,1,1
+2017-11-22,UCL,1718,EU:cska moskva (RUS),EU:sl benfica (POR),RUS,POR,2,0,H,0,0
+2017-11-22,UCL,1718,EU:fc basel 1893 (SUI),Manchester United,SUI,ENG,1,0,H,0,1
+2017-11-22,UCL,1718,EU:qarabag fk (AZE),Chelsea,AZE,ENG,0,4,A,0,1
+2017-11-22,UCL,1718,EU:rsc anderlecht (BEL),Bayern Munich,BEL,GER,1,2,A,0,1
+2017-11-22,UCL,1718,EU:sporting cp (POR),EU:olympiakos piraeus (GRE),POR,GRE,3,1,H,0,0
+2017-11-22,UCL,1718,Juventus,Barcelona,ITA,ESP,0,0,D,1,1
+2017-11-22,UCL,1718,Paris Saint-Germain,EU:celtic fc (SCO),FRA,SCO,7,1,H,1,0
+2017-12-05,UCL,1718,Barcelona,EU:sporting cp (POR),ESP,POR,2,0,H,1,0
+2017-12-05,UCL,1718,Bayern Munich,Paris Saint-Germain,GER,FRA,3,1,H,1,1
+2017-12-05,UCL,1718,Chelsea,Atletico Madrid,ENG,ESP,1,1,D,1,1
+2017-12-05,UCL,1718,EU:celtic fc (SCO),EU:rsc anderlecht (BEL),SCO,BEL,0,1,A,0,0
+2017-12-05,UCL,1718,EU:olympiakos piraeus (GRE),Juventus,GRE,ITA,0,2,A,0,1
+2017-12-05,UCL,1718,EU:sl benfica (POR),EU:fc basel 1893 (SUI),POR,SUI,0,2,A,0,0
+2017-12-05,UCL,1718,Manchester United,EU:cska moskva (RUS),ENG,RUS,2,1,H,1,0
+2017-12-05,UCL,1718,Roma,EU:qarabag fk (AZE),ITA,AZE,1,0,H,1,0
+2017-12-06,UCL,1718,EU:fc porto (POR),Monaco,POR,FRA,5,2,H,0,1
+2017-12-06,UCL,1718,EU:feyenoord (NED),Napoli,NED,ITA,2,1,H,0,1
+2017-12-06,UCL,1718,EU:nk maribor (SVN),Sevilla,SVN,ESP,1,1,D,0,1
+2017-12-06,UCL,1718,EU:shakhtar donetsk (UKR),Manchester City,UKR,ENG,2,1,H,0,1
+2017-12-06,UCL,1718,Liverpool,EU:spartak moskva (RUS),ENG,RUS,7,0,H,1,0
+2017-12-06,UCL,1718,RB Leipzig,EU:besiktas (TUR),GER,TUR,1,2,A,1,0
+2017-12-06,UCL,1718,Real Madrid,Dortmund,ESP,GER,3,2,H,1,1
+2017-12-06,UCL,1718,Tottenham Hotspur,EU:apoel nikosia (CYP),ENG,CYP,3,0,H,1,0
+2018-02-13,UCL,1718,EU:fc basel 1893 (SUI),Manchester City,SUI,ENG,0,4,A,0,1
+2018-02-13,UCL,1718,Juventus,Tottenham Hotspur,ITA,ENG,2,2,D,1,1
+2018-02-14,UCL,1718,EU:fc porto (POR),Liverpool,POR,ENG,0,5,A,0,1
+2018-02-14,UCL,1718,Real Madrid,Paris Saint-Germain,ESP,FRA,3,1,H,1,1
+2018-02-20,UCL,1718,Bayern Munich,EU:besiktas (TUR),GER,TUR,5,0,H,1,0
+2018-02-20,UCL,1718,Chelsea,Barcelona,ENG,ESP,1,1,D,1,1
+2018-02-21,UCL,1718,EU:shakhtar donetsk (UKR),Roma,UKR,ITA,2,1,H,0,1
+2018-02-21,UCL,1718,Sevilla,Manchester United,ESP,ENG,0,0,D,1,1
+2018-03-06,UCL,1718,Liverpool,EU:fc porto (POR),ENG,POR,0,0,D,1,0
+2018-03-06,UCL,1718,Paris Saint-Germain,Real Madrid,FRA,ESP,1,2,A,1,1
+2018-03-07,UCL,1718,Manchester City,EU:fc basel 1893 (SUI),ENG,SUI,1,2,A,1,0
+2018-03-07,UCL,1718,Tottenham Hotspur,Juventus,ENG,ITA,1,2,A,1,1
+2018-03-13,UCL,1718,Manchester United,Sevilla,ENG,ESP,1,2,A,1,1
+2018-03-13,UCL,1718,Roma,EU:shakhtar donetsk (UKR),ITA,UKR,1,0,H,1,0
+2018-03-14,UCL,1718,Barcelona,Chelsea,ESP,ENG,3,0,H,1,1
+2018-03-14,UCL,1718,EU:besiktas (TUR),Bayern Munich,TUR,GER,1,3,A,0,1
+2018-04-03,UCL,1718,Juventus,Real Madrid,ITA,ESP,0,3,A,1,1
+2018-04-03,UCL,1718,Sevilla,Bayern Munich,ESP,GER,1,2,A,1,1
+2018-04-04,UCL,1718,Barcelona,Roma,ESP,ITA,4,1,H,1,1
+2018-04-04,UCL,1718,Liverpool,Manchester City,ENG,ENG,3,0,H,1,1
+2018-04-10,UCL,1718,Manchester City,Liverpool,ENG,ENG,1,2,A,1,1
+2018-04-10,UCL,1718,Roma,Barcelona,ITA,ESP,3,0,H,1,1
+2018-04-11,UCL,1718,Bayern Munich,Sevilla,GER,ESP,0,0,D,1,1
+2018-04-11,UCL,1718,Real Madrid,Juventus,ESP,ITA,1,3,A,1,1
+2018-04-24,UCL,1718,Liverpool,Roma,ENG,ITA,5,2,H,1,1
+2018-04-25,UCL,1718,Bayern Munich,Real Madrid,GER,ESP,1,2,A,1,1
+2018-05-01,UCL,1718,Real Madrid,Bayern Munich,ESP,GER,2,2,D,1,1
+2018-05-02,UCL,1718,Roma,Liverpool,ITA,ENG,4,2,H,1,1
+2018-05-26,UCL,1718,Real Madrid,Liverpool,ESP,ENG,3,1,H,1,1
+2018-09-18,UCL,1819,Barcelona,EU:psv eindhoven (NED),ESP,NED,4,0,H,1,0
+2018-09-18,UCL,1819,EU:club brugge kv (BEL),Dortmund,BEL,GER,0,1,A,0,1
+2018-09-18,UCL,1819,EU:crvena zvezda (SRB),Napoli,SRB,ITA,0,0,D,0,1
+2018-09-18,UCL,1819,EU:galatasaray (TUR),EU:lokomotiv moskva (RUS),TUR,RUS,3,0,H,0,0
+2018-09-18,UCL,1819,Inter,Tottenham Hotspur,ITA,ENG,2,1,H,1,1
+2018-09-18,UCL,1819,Liverpool,Paris Saint-Germain,ENG,FRA,3,2,H,1,1
+2018-09-18,UCL,1819,Monaco,Atletico Madrid,FRA,ESP,1,2,A,1,1
+2018-09-18,UCL,1819,Schalke 04,EU:fc porto (POR),GER,POR,1,1,D,1,0
+2018-09-19,UCL,1819,EU:afc ajax (NED),EU:aek athen (GRE),NED,GRE,3,0,H,0,0
+2018-09-19,UCL,1819,EU:bsc young boys (SUI),Manchester United,SUI,ENG,0,3,A,0,1
+2018-09-19,UCL,1819,EU:shakhtar donetsk (UKR),Hoffenheim,UKR,GER,2,2,D,0,1
+2018-09-19,UCL,1819,EU:sl benfica (POR),Bayern Munich,POR,GER,0,2,A,0,1
+2018-09-19,UCL,1819,EU:viktoria plzen (CZE),EU:cska moskva (RUS),CZE,RUS,2,2,D,0,0
+2018-09-19,UCL,1819,Manchester City,Lyon,ENG,FRA,1,2,A,1,1
+2018-09-19,UCL,1819,Real Madrid,Roma,ESP,ITA,3,0,H,1,1
+2018-09-19,UCL,1819,Valencia,Juventus,ESP,ITA,0,2,A,1,1
+2018-10-02,UCL,1819,Bayern Munich,EU:afc ajax (NED),GER,NED,1,1,D,1,0
+2018-10-02,UCL,1819,EU:aek athen (GRE),EU:sl benfica (POR),GRE,POR,2,3,A,0,0
+2018-10-02,UCL,1819,EU:cska moskva (RUS),Real Madrid,RUS,ESP,1,0,H,0,1
+2018-10-02,UCL,1819,Hoffenheim,Manchester City,GER,ENG,1,2,A,1,1
+2018-10-02,UCL,1819,Juventus,EU:bsc young boys (SUI),ITA,SUI,3,0,H,1,0
+2018-10-02,UCL,1819,Lyon,EU:shakhtar donetsk (UKR),FRA,UKR,2,2,D,1,0
+2018-10-02,UCL,1819,Manchester United,Valencia,ENG,ESP,0,0,D,1,1
+2018-10-02,UCL,1819,Roma,EU:viktoria plzen (CZE),ITA,CZE,5,0,H,1,0
+2018-10-03,UCL,1819,Atletico Madrid,EU:club brugge kv (BEL),ESP,BEL,3,1,H,1,0
+2018-10-03,UCL,1819,Dortmund,Monaco,GER,FRA,3,0,H,1,1
+2018-10-03,UCL,1819,EU:fc porto (POR),EU:galatasaray (TUR),POR,TUR,1,0,H,0,0
+2018-10-03,UCL,1819,EU:lokomotiv moskva (RUS),Schalke 04,RUS,GER,0,1,A,0,1
+2018-10-03,UCL,1819,EU:psv eindhoven (NED),Inter,NED,ITA,1,2,A,0,1
+2018-10-03,UCL,1819,Napoli,Liverpool,ITA,ENG,1,0,H,1,1
+2018-10-03,UCL,1819,Paris Saint-Germain,EU:crvena zvezda (SRB),FRA,SRB,6,1,H,1,0
+2018-10-03,UCL,1819,Tottenham Hotspur,Barcelona,ENG,ESP,2,4,A,1,1
+2018-10-23,UCL,1819,EU:aek athen (GRE),Bayern Munich,GRE,GER,0,2,A,0,1
+2018-10-23,UCL,1819,EU:afc ajax (NED),EU:sl benfica (POR),NED,POR,1,0,H,0,0
+2018-10-23,UCL,1819,EU:bsc young boys (SUI),Valencia,SUI,ESP,1,1,D,0,1
+2018-10-23,UCL,1819,EU:shakhtar donetsk (UKR),Manchester City,UKR,ENG,0,3,A,0,1
+2018-10-23,UCL,1819,Hoffenheim,Lyon,GER,FRA,3,3,D,1,1
+2018-10-23,UCL,1819,Manchester United,Juventus,ENG,ITA,0,1,A,1,1
+2018-10-23,UCL,1819,Real Madrid,EU:viktoria plzen (CZE),ESP,CZE,2,1,H,1,0
+2018-10-23,UCL,1819,Roma,EU:cska moskva (RUS),ITA,RUS,3,0,H,1,0
+2018-10-24,UCL,1819,Barcelona,Inter,ESP,ITA,2,0,H,1,1
+2018-10-24,UCL,1819,Dortmund,Atletico Madrid,GER,ESP,4,0,H,1,1
+2018-10-24,UCL,1819,EU:club brugge kv (BEL),Monaco,BEL,FRA,1,1,D,0,1
+2018-10-24,UCL,1819,EU:galatasaray (TUR),Schalke 04,TUR,GER,0,0,D,0,1
+2018-10-24,UCL,1819,EU:lokomotiv moskva (RUS),EU:fc porto (POR),RUS,POR,1,3,A,0,0
+2018-10-24,UCL,1819,EU:psv eindhoven (NED),Tottenham Hotspur,NED,ENG,2,2,D,0,1
+2018-10-24,UCL,1819,Liverpool,EU:crvena zvezda (SRB),ENG,SRB,4,0,H,1,0
+2018-10-24,UCL,1819,Paris Saint-Germain,Napoli,FRA,ITA,2,2,D,1,1
+2018-11-06,UCL,1819,Atletico Madrid,Dortmund,ESP,GER,2,0,H,1,1
+2018-11-06,UCL,1819,EU:crvena zvezda (SRB),Liverpool,SRB,ENG,2,0,H,0,1
+2018-11-06,UCL,1819,EU:fc porto (POR),EU:lokomotiv moskva (RUS),POR,RUS,4,1,H,0,0
+2018-11-06,UCL,1819,Inter,Barcelona,ITA,ESP,1,1,D,1,1
+2018-11-06,UCL,1819,Monaco,EU:club brugge kv (BEL),FRA,BEL,0,4,A,1,0
+2018-11-06,UCL,1819,Napoli,Paris Saint-Germain,ITA,FRA,1,1,D,1,1
+2018-11-06,UCL,1819,Schalke 04,EU:galatasaray (TUR),GER,TUR,2,0,H,1,0
+2018-11-06,UCL,1819,Tottenham Hotspur,EU:psv eindhoven (NED),ENG,NED,2,1,H,1,0
+2018-11-07,UCL,1819,Bayern Munich,EU:aek athen (GRE),GER,GRE,2,0,H,1,0
+2018-11-07,UCL,1819,EU:cska moskva (RUS),Roma,RUS,ITA,1,2,A,0,1
+2018-11-07,UCL,1819,EU:sl benfica (POR),EU:afc ajax (NED),POR,NED,1,1,D,0,0
+2018-11-07,UCL,1819,EU:viktoria plzen (CZE),Real Madrid,CZE,ESP,0,5,A,0,1
+2018-11-07,UCL,1819,Juventus,Manchester United,ITA,ENG,1,2,A,1,1
+2018-11-07,UCL,1819,Lyon,Hoffenheim,FRA,GER,2,2,D,1,1
+2018-11-07,UCL,1819,Manchester City,EU:shakhtar donetsk (UKR),ENG,UKR,6,0,H,1,0
+2018-11-07,UCL,1819,Valencia,EU:bsc young boys (SUI),ESP,SUI,3,1,H,1,0
+2018-11-27,UCL,1819,Bayern Munich,EU:sl benfica (POR),GER,POR,5,1,H,1,0
+2018-11-27,UCL,1819,EU:aek athen (GRE),EU:afc ajax (NED),GRE,NED,0,2,A,0,0
+2018-11-27,UCL,1819,EU:cska moskva (RUS),EU:viktoria plzen (CZE),RUS,CZE,1,2,A,0,0
+2018-11-27,UCL,1819,Hoffenheim,EU:shakhtar donetsk (UKR),GER,UKR,2,3,A,1,0
+2018-11-27,UCL,1819,Juventus,Valencia,ITA,ESP,1,0,H,1,1
+2018-11-27,UCL,1819,Lyon,Manchester City,FRA,ENG,2,2,D,1,1
+2018-11-27,UCL,1819,Manchester United,EU:bsc young boys (SUI),ENG,SUI,1,0,H,1,0
+2018-11-27,UCL,1819,Roma,Real Madrid,ITA,ESP,0,2,A,1,1
+2018-11-28,UCL,1819,Atletico Madrid,Monaco,ESP,FRA,2,0,H,1,1
+2018-11-28,UCL,1819,Dortmund,EU:club brugge kv (BEL),GER,BEL,0,0,D,1,0
+2018-11-28,UCL,1819,EU:fc porto (POR),Schalke 04,POR,GER,3,1,H,0,1
+2018-11-28,UCL,1819,EU:lokomotiv moskva (RUS),EU:galatasaray (TUR),RUS,TUR,2,0,H,0,0
+2018-11-28,UCL,1819,EU:psv eindhoven (NED),Barcelona,NED,ESP,1,2,A,0,1
+2018-11-28,UCL,1819,Napoli,EU:crvena zvezda (SRB),ITA,SRB,3,1,H,1,0
+2018-11-28,UCL,1819,Paris Saint-Germain,Liverpool,FRA,ENG,2,1,H,1,1
+2018-11-28,UCL,1819,Tottenham Hotspur,Inter,ENG,ITA,1,0,H,1,1
+2018-12-11,UCL,1819,Barcelona,Tottenham Hotspur,ESP,ENG,1,1,D,1,1
+2018-12-11,UCL,1819,EU:club brugge kv (BEL),Atletico Madrid,BEL,ESP,0,0,D,0,1
+2018-12-11,UCL,1819,EU:crvena zvezda (SRB),Paris Saint-Germain,SRB,FRA,1,4,A,0,1
+2018-12-11,UCL,1819,EU:galatasaray (TUR),EU:fc porto (POR),TUR,POR,2,3,A,0,0
+2018-12-11,UCL,1819,Inter,EU:psv eindhoven (NED),ITA,NED,1,1,D,1,0
+2018-12-11,UCL,1819,Liverpool,Napoli,ENG,ITA,1,0,H,1,1
+2018-12-11,UCL,1819,Monaco,Dortmund,FRA,GER,0,2,A,1,1
+2018-12-11,UCL,1819,Schalke 04,EU:lokomotiv moskva (RUS),GER,RUS,1,0,H,1,0
+2018-12-12,UCL,1819,EU:afc ajax (NED),Bayern Munich,NED,GER,3,3,D,0,1
+2018-12-12,UCL,1819,EU:bsc young boys (SUI),Juventus,SUI,ITA,2,1,H,0,1
+2018-12-12,UCL,1819,EU:shakhtar donetsk (UKR),Lyon,UKR,FRA,1,1,D,0,1
+2018-12-12,UCL,1819,EU:sl benfica (POR),EU:aek athen (GRE),POR,GRE,1,0,H,0,0
+2018-12-12,UCL,1819,EU:viktoria plzen (CZE),Roma,CZE,ITA,2,1,H,0,1
+2018-12-12,UCL,1819,Manchester City,Hoffenheim,ENG,GER,2,1,H,1,1
+2018-12-12,UCL,1819,Real Madrid,EU:cska moskva (RUS),ESP,RUS,0,3,A,1,0
+2018-12-12,UCL,1819,Valencia,Manchester United,ESP,ENG,2,1,H,1,1
+2019-02-12,UCL,1819,Manchester United,Paris Saint-Germain,ENG,FRA,0,2,A,1,1
+2019-02-12,UCL,1819,Roma,EU:fc porto (POR),ITA,POR,2,1,H,1,0
+2019-02-13,UCL,1819,EU:afc ajax (NED),Real Madrid,NED,ESP,1,2,A,0,1
+2019-02-13,UCL,1819,Tottenham Hotspur,Dortmund,ENG,GER,3,0,H,1,1
+2019-02-19,UCL,1819,Liverpool,Bayern Munich,ENG,GER,0,0,D,1,1
+2019-02-19,UCL,1819,Lyon,Barcelona,FRA,ESP,0,0,D,1,1
+2019-02-20,UCL,1819,Atletico Madrid,Juventus,ESP,ITA,2,0,H,1,1
+2019-02-20,UCL,1819,Schalke 04,Manchester City,GER,ENG,2,3,A,1,1
+2019-03-05,UCL,1819,Dortmund,Tottenham Hotspur,GER,ENG,0,1,A,1,1
+2019-03-05,UCL,1819,Real Madrid,EU:afc ajax (NED),ESP,NED,1,4,A,1,0
+2019-03-06,UCL,1819,EU:fc porto (POR),Roma,POR,ITA,3,1,H,0,1
+2019-03-06,UCL,1819,Paris Saint-Germain,Manchester United,FRA,ENG,1,3,A,1,1
+2019-03-12,UCL,1819,Juventus,Atletico Madrid,ITA,ESP,3,0,H,1,1
+2019-03-12,UCL,1819,Manchester City,Schalke 04,ENG,GER,7,0,H,1,1
+2019-03-13,UCL,1819,Barcelona,Lyon,ESP,FRA,5,1,H,1,1
+2019-03-13,UCL,1819,Bayern Munich,Liverpool,GER,ENG,1,3,A,1,1
+2019-04-09,UCL,1819,Liverpool,EU:fc porto (POR),ENG,POR,2,0,H,1,0
+2019-04-09,UCL,1819,Tottenham Hotspur,Manchester City,ENG,ENG,1,0,H,1,1
+2019-04-10,UCL,1819,EU:afc ajax (NED),Juventus,NED,ITA,1,1,D,0,1
+2019-04-10,UCL,1819,Manchester United,Barcelona,ENG,ESP,0,1,A,1,1
+2019-04-16,UCL,1819,Barcelona,Manchester United,ESP,ENG,3,0,H,1,1
+2019-04-16,UCL,1819,Juventus,EU:afc ajax (NED),ITA,NED,1,2,A,1,0
+2019-04-17,UCL,1819,EU:fc porto (POR),Liverpool,POR,ENG,1,4,A,0,1
+2019-04-17,UCL,1819,Manchester City,Tottenham Hotspur,ENG,ENG,4,3,H,1,1
+2019-04-30,UCL,1819,Tottenham Hotspur,EU:afc ajax (NED),ENG,NED,0,1,A,1,0
+2019-05-01,UCL,1819,Barcelona,Liverpool,ESP,ENG,3,0,H,1,1
+2019-05-07,UCL,1819,Liverpool,Barcelona,ENG,ESP,4,0,H,1,1
+2019-05-08,UCL,1819,EU:afc ajax (NED),Tottenham Hotspur,NED,ENG,2,3,A,0,1
+2019-06-01,UCL,1819,Tottenham Hotspur,Liverpool,ENG,ENG,0,2,A,1,1
+2019-08-07,UCL,1920,Juventus,Lyon,ITA,FRA,2,1,H,1,1
+2019-08-07,UCL,1920,Manchester City,Real Madrid,ENG,ESP,2,1,H,1,1
+2019-08-08,UCL,1920,Barcelona,Napoli,ESP,ITA,3,1,H,1,1
+2019-08-08,UCL,1920,Bayern Munich,Chelsea,GER,ENG,4,1,H,1,1
+2019-08-12,UCL,1920,Atalanta,Paris Saint-Germain,ITA,FRA,1,2,A,1,1
+2019-08-13,UCL,1920,RB Leipzig,Atletico Madrid,GER,ESP,2,1,H,1,1
+2019-08-14,UCL,1920,Barcelona,Bayern Munich,ESP,GER,2,8,A,1,1
+2019-08-15,UCL,1920,Manchester City,Lyon,ENG,FRA,1,3,A,1,1
+2019-08-18,UCL,1920,RB Leipzig,Paris Saint-Germain,GER,FRA,0,3,A,1,1
+2019-08-19,UCL,1920,Lyon,Bayern Munich,FRA,GER,0,3,A,1,1
+2019-08-23,UCL,1920,Paris Saint-Germain,Bayern Munich,FRA,GER,0,1,A,1,1
+2019-09-17,UCL,1920,Chelsea,Valencia,ENG,ESP,0,1,A,1,1
+2019-09-17,UCL,1920,Dortmund,Barcelona,GER,ESP,0,0,D,1,1
+2019-09-17,UCL,1920,EU:afc ajax (NED),Lille,NED,FRA,3,0,H,0,1
+2019-09-17,UCL,1920,EU:rb salzburg (AUT),EU:krc genk (BEL),AUT,BEL,6,2,H,0,0
+2019-09-17,UCL,1920,EU:sl benfica (POR),RB Leipzig,POR,GER,1,2,A,0,1
+2019-09-17,UCL,1920,Inter,EU:slavia praha (CZE),ITA,CZE,1,1,D,1,0
+2019-09-17,UCL,1920,Lyon,EU:zenit st. petersburg (RUS),FRA,RUS,1,1,D,1,0
+2019-09-17,UCL,1920,Napoli,Liverpool,ITA,ENG,2,0,H,1,1
+2019-09-18,UCL,1920,Atletico Madrid,Juventus,ESP,ITA,2,2,D,1,1
+2019-09-18,UCL,1920,Bayern Munich,EU:crvena zvezda (SRB),GER,SRB,3,0,H,1,0
+2019-09-18,UCL,1920,EU:club brugge kv (BEL),EU:galatasaray (TUR),BEL,TUR,0,0,D,0,0
+2019-09-18,UCL,1920,EU:dinamo zagreb (CRO),Atalanta,CRO,ITA,4,0,H,0,1
+2019-09-18,UCL,1920,EU:olympiakos piraeus (GRE),Tottenham Hotspur,GRE,ENG,2,2,D,0,1
+2019-09-18,UCL,1920,EU:shakhtar donetsk (UKR),Manchester City,UKR,ENG,0,3,A,0,1
+2019-09-18,UCL,1920,Leverkusen,EU:lokomotiv moskva (RUS),GER,RUS,1,2,A,1,0
+2019-09-18,UCL,1920,Paris Saint-Germain,Real Madrid,FRA,ESP,3,0,H,1,1
+2019-10-01,UCL,1920,Atalanta,EU:shakhtar donetsk (UKR),ITA,UKR,1,2,A,1,0
+2019-10-01,UCL,1920,EU:crvena zvezda (SRB),EU:olympiakos piraeus (GRE),SRB,GRE,3,1,H,0,0
+2019-10-01,UCL,1920,EU:galatasaray (TUR),Paris Saint-Germain,TUR,FRA,0,1,A,0,1
+2019-10-01,UCL,1920,EU:lokomotiv moskva (RUS),Atletico Madrid,RUS,ESP,0,2,A,0,1
+2019-10-01,UCL,1920,Juventus,Leverkusen,ITA,GER,3,0,H,1,1
+2019-10-01,UCL,1920,Manchester City,EU:dinamo zagreb (CRO),ENG,CRO,2,0,H,1,0
+2019-10-01,UCL,1920,Real Madrid,EU:club brugge kv (BEL),ESP,BEL,2,2,D,1,0
+2019-10-01,UCL,1920,Tottenham Hotspur,Bayern Munich,ENG,GER,2,7,A,1,1
+2019-10-02,UCL,1920,Barcelona,Inter,ESP,ITA,2,1,H,1,1
+2019-10-02,UCL,1920,EU:krc genk (BEL),Napoli,BEL,ITA,0,0,D,0,1
+2019-10-02,UCL,1920,EU:slavia praha (CZE),Dortmund,CZE,GER,0,2,A,0,1
+2019-10-02,UCL,1920,EU:zenit st. petersburg (RUS),EU:sl benfica (POR),RUS,POR,3,1,H,0,0
+2019-10-02,UCL,1920,Lille,Chelsea,FRA,ENG,1,2,A,1,1
+2019-10-02,UCL,1920,Liverpool,EU:rb salzburg (AUT),ENG,AUT,4,3,H,1,0
+2019-10-02,UCL,1920,RB Leipzig,Lyon,GER,FRA,0,2,A,1,1
+2019-10-02,UCL,1920,Valencia,EU:afc ajax (NED),ESP,NED,0,3,A,1,0
+2019-10-22,UCL,1920,Atletico Madrid,Leverkusen,ESP,GER,1,0,H,1,1
+2019-10-22,UCL,1920,EU:club brugge kv (BEL),Paris Saint-Germain,BEL,FRA,0,5,A,0,1
+2019-10-22,UCL,1920,EU:galatasaray (TUR),Real Madrid,TUR,ESP,0,1,A,0,1
+2019-10-22,UCL,1920,EU:olympiakos piraeus (GRE),Bayern Munich,GRE,GER,2,3,A,0,1
+2019-10-22,UCL,1920,EU:shakhtar donetsk (UKR),EU:dinamo zagreb (CRO),UKR,CRO,2,2,D,0,0
+2019-10-22,UCL,1920,Juventus,EU:lokomotiv moskva (RUS),ITA,RUS,2,1,H,1,0
+2019-10-22,UCL,1920,Manchester City,Atalanta,ENG,ITA,5,1,H,1,1
+2019-10-22,UCL,1920,Tottenham Hotspur,EU:crvena zvezda (SRB),ENG,SRB,5,0,H,1,0
+2019-10-23,UCL,1920,EU:afc ajax (NED),Chelsea,NED,ENG,0,1,A,0,1
+2019-10-23,UCL,1920,EU:krc genk (BEL),Liverpool,BEL,ENG,1,4,A,0,1
+2019-10-23,UCL,1920,EU:rb salzburg (AUT),Napoli,AUT,ITA,2,3,A,0,1
+2019-10-23,UCL,1920,EU:sl benfica (POR),Lyon,POR,FRA,2,1,H,0,1
+2019-10-23,UCL,1920,EU:slavia praha (CZE),Barcelona,CZE,ESP,1,2,A,0,1
+2019-10-23,UCL,1920,Inter,Dortmund,ITA,GER,2,0,H,1,1
+2019-10-23,UCL,1920,Lille,Valencia,FRA,ESP,1,1,D,1,1
+2019-10-23,UCL,1920,RB Leipzig,EU:zenit st. petersburg (RUS),GER,RUS,2,1,H,1,0
+2019-11-05,UCL,1920,Barcelona,EU:slavia praha (CZE),ESP,CZE,0,0,D,1,0
+2019-11-05,UCL,1920,Chelsea,EU:afc ajax (NED),ENG,NED,4,4,D,1,0
+2019-11-05,UCL,1920,Dortmund,Inter,GER,ITA,3,2,H,1,1
+2019-11-05,UCL,1920,EU:zenit st. petersburg (RUS),RB Leipzig,RUS,GER,0,2,A,0,1
+2019-11-05,UCL,1920,Liverpool,EU:krc genk (BEL),ENG,BEL,2,1,H,1,0
+2019-11-05,UCL,1920,Lyon,EU:sl benfica (POR),FRA,POR,3,1,H,1,0
+2019-11-05,UCL,1920,Napoli,EU:rb salzburg (AUT),ITA,AUT,1,1,D,1,0
+2019-11-05,UCL,1920,Valencia,Lille,ESP,FRA,4,1,H,1,1
+2019-11-06,UCL,1920,Atalanta,Manchester City,ITA,ENG,1,1,D,1,1
+2019-11-06,UCL,1920,Bayern Munich,EU:olympiakos piraeus (GRE),GER,GRE,2,0,H,1,0
+2019-11-06,UCL,1920,EU:crvena zvezda (SRB),Tottenham Hotspur,SRB,ENG,0,4,A,0,1
+2019-11-06,UCL,1920,EU:dinamo zagreb (CRO),EU:shakhtar donetsk (UKR),CRO,UKR,3,3,D,0,0
+2019-11-06,UCL,1920,EU:lokomotiv moskva (RUS),Juventus,RUS,ITA,1,2,A,0,1
+2019-11-06,UCL,1920,Leverkusen,Atletico Madrid,GER,ESP,2,1,H,1,1
+2019-11-06,UCL,1920,Paris Saint-Germain,EU:club brugge kv (BEL),FRA,BEL,1,0,H,1,0
+2019-11-06,UCL,1920,Real Madrid,EU:galatasaray (TUR),ESP,TUR,6,0,H,1,0
+2019-11-26,UCL,1920,Atalanta,EU:dinamo zagreb (CRO),ITA,CRO,2,0,H,1,0
+2019-11-26,UCL,1920,EU:crvena zvezda (SRB),Bayern Munich,SRB,GER,0,6,A,0,1
+2019-11-26,UCL,1920,EU:galatasaray (TUR),EU:club brugge kv (BEL),TUR,BEL,1,1,D,0,0
+2019-11-26,UCL,1920,EU:lokomotiv moskva (RUS),Leverkusen,RUS,GER,0,2,A,0,1
+2019-11-26,UCL,1920,Juventus,Atletico Madrid,ITA,ESP,1,0,H,1,1
+2019-11-26,UCL,1920,Manchester City,EU:shakhtar donetsk (UKR),ENG,UKR,1,1,D,1,0
+2019-11-26,UCL,1920,Real Madrid,Paris Saint-Germain,ESP,FRA,2,2,D,1,1
+2019-11-26,UCL,1920,Tottenham Hotspur,EU:olympiakos piraeus (GRE),ENG,GRE,4,2,H,1,0
+2019-11-27,UCL,1920,Barcelona,Dortmund,ESP,GER,3,1,H,1,1
+2019-11-27,UCL,1920,EU:krc genk (BEL),EU:rb salzburg (AUT),BEL,AUT,1,4,A,0,0
+2019-11-27,UCL,1920,EU:slavia praha (CZE),Inter,CZE,ITA,1,3,A,0,1
+2019-11-27,UCL,1920,EU:zenit st. petersburg (RUS),Lyon,RUS,FRA,2,0,H,0,1
+2019-11-27,UCL,1920,Lille,EU:afc ajax (NED),FRA,NED,0,2,A,1,0
+2019-11-27,UCL,1920,Liverpool,Napoli,ENG,ITA,1,1,D,1,1
+2019-11-27,UCL,1920,RB Leipzig,EU:sl benfica (POR),GER,POR,2,2,D,1,0
+2019-11-27,UCL,1920,Valencia,Chelsea,ESP,ENG,2,2,D,1,1
+2019-12-10,UCL,1920,Chelsea,Lille,ENG,FRA,2,1,H,1,1
+2019-12-10,UCL,1920,Dortmund,EU:slavia praha (CZE),GER,CZE,2,1,H,1,0
+2019-12-10,UCL,1920,EU:afc ajax (NED),Valencia,NED,ESP,0,1,A,0,1
+2019-12-10,UCL,1920,EU:rb salzburg (AUT),Liverpool,AUT,ENG,0,2,A,0,1
+2019-12-10,UCL,1920,EU:sl benfica (POR),EU:zenit st. petersburg (RUS),POR,RUS,3,0,H,0,0
+2019-12-10,UCL,1920,Inter,Barcelona,ITA,ESP,1,2,A,1,1
+2019-12-10,UCL,1920,Lyon,RB Leipzig,FRA,GER,2,2,D,1,1
+2019-12-10,UCL,1920,Napoli,EU:krc genk (BEL),ITA,BEL,4,0,H,1,0
+2019-12-11,UCL,1920,Atletico Madrid,EU:lokomotiv moskva (RUS),ESP,RUS,2,0,H,1,0
+2019-12-11,UCL,1920,Bayern Munich,Tottenham Hotspur,GER,ENG,3,1,H,1,1
+2019-12-11,UCL,1920,EU:club brugge kv (BEL),Real Madrid,BEL,ESP,1,3,A,0,1
+2019-12-11,UCL,1920,EU:dinamo zagreb (CRO),Manchester City,CRO,ENG,1,4,A,0,1
+2019-12-11,UCL,1920,EU:olympiakos piraeus (GRE),EU:crvena zvezda (SRB),GRE,SRB,1,0,H,0,0
+2019-12-11,UCL,1920,EU:shakhtar donetsk (UKR),Atalanta,UKR,ITA,0,3,A,0,1
+2019-12-11,UCL,1920,Leverkusen,Juventus,GER,ITA,0,2,A,1,1
+2019-12-11,UCL,1920,Paris Saint-Germain,EU:galatasaray (TUR),FRA,TUR,5,0,H,1,0
+2020-02-18,UCL,1920,Atletico Madrid,Liverpool,ESP,ENG,1,0,H,1,1
+2020-02-18,UCL,1920,Dortmund,Paris Saint-Germain,GER,FRA,2,1,H,1,1
+2020-02-19,UCL,1920,Atalanta,Valencia,ITA,ESP,4,1,H,1,1
+2020-02-19,UCL,1920,Tottenham Hotspur,RB Leipzig,ENG,GER,0,1,A,1,1
+2020-02-25,UCL,1920,Chelsea,Bayern Munich,ENG,GER,0,3,A,1,1
+2020-02-25,UCL,1920,Napoli,Barcelona,ITA,ESP,1,1,D,1,1
+2020-02-26,UCL,1920,Lyon,Juventus,FRA,ITA,1,0,H,1,1
+2020-02-26,UCL,1920,Real Madrid,Manchester City,ESP,ENG,1,2,A,1,1
+2020-03-10,UCL,1920,RB Leipzig,Tottenham Hotspur,GER,ENG,3,0,H,1,1
+2020-03-10,UCL,1920,Valencia,Atalanta,ESP,ITA,3,4,A,1,1
+2020-03-11,UCL,1920,Liverpool,Atletico Madrid,ENG,ESP,2,3,A,1,1
+2020-03-11,UCL,1920,Paris Saint-Germain,Dortmund,FRA,GER,2,0,H,1,1
+2020-10-20,UCL,2021,Barcelona,EU:ferencvarosi tc (HUN),ESP,HUN,5,1,H,1,0
+2020-10-20,UCL,2021,Chelsea,Sevilla,ENG,ESP,0,0,D,1,1
+2020-10-20,UCL,2021,EU:dinamo kiev (UKR),Juventus,UKR,ITA,0,2,A,0,1
+2020-10-20,UCL,2021,EU:zenit st. petersburg (RUS),EU:club brugge kv (BEL),RUS,BEL,1,2,A,0,0
+2020-10-20,UCL,2021,Lazio,Dortmund,ITA,GER,3,1,H,1,1
+2020-10-20,UCL,2021,Paris Saint-Germain,Manchester United,FRA,ENG,1,2,A,1,1
+2020-10-20,UCL,2021,RB Leipzig,EU:istanbul basaksehir (TUR),GER,TUR,2,0,H,1,0
+2020-10-20,UCL,2021,Rennes,EU:fk krasnodar (RUS),FRA,RUS,1,1,D,1,0
+2020-10-21,UCL,2021,Bayern Munich,Atletico Madrid,GER,ESP,4,0,H,1,1
+2020-10-21,UCL,2021,EU:afc ajax (NED),Liverpool,NED,ENG,0,1,A,0,1
+2020-10-21,UCL,2021,EU:fc midtjylland (DEN),Atalanta,DEN,ITA,0,4,A,0,1
+2020-10-21,UCL,2021,EU:olympiakos piraeus (GRE),Marseille,GRE,FRA,1,0,H,0,1
+2020-10-21,UCL,2021,EU:rb salzburg (AUT),EU:lokomotiv moskva (RUS),AUT,RUS,2,2,D,0,0
+2020-10-21,UCL,2021,Inter,Borussia Monchengladbach,ITA,GER,2,2,D,1,1
+2020-10-21,UCL,2021,Manchester City,EU:fc porto (POR),ENG,POR,3,1,H,1,0
+2020-10-21,UCL,2021,Real Madrid,EU:shakhtar donetsk (UKR),ESP,UKR,2,3,A,1,0
+2020-10-22,UEL,2021,EU:ac sparta praha (CZE),Lille,CZE,FRA,1,4,A,0,1
+2020-10-22,UEL,2021,EU:bsc young boys (SUI),Roma,SUI,ITA,1,2,A,0,1
+2020-10-22,UEL,2021,EU:celtic fc (SCO),Milan,SCO,ITA,1,3,A,0,1
+2020-10-22,UEL,2021,EU:cska sofia (BUL),EU:cfr cluj (ROU),BUL,ROU,0,2,A,0,0
+2020-10-22,UEL,2021,EU:dinamo zagreb (CRO),EU:feyenoord (NED),CRO,NED,0,0,D,0,0
+2020-10-22,UEL,2021,EU:dundalk fc (IRL),EU:molde fk (NOR),IRL,NOR,1,2,A,0,0
+2020-10-22,UEL,2021,EU:hapoel be'er sheva (ISR),EU:slavia praha (CZE),ISR,CZE,3,1,H,0,0
+2020-10-22,UEL,2021,EU:hnk rijeka (CRO),Real Sociedad,CRO,ESP,0,1,A,0,1
+2020-10-22,UEL,2021,EU:lech poznan (POL),EU:sl benfica (POR),POL,POR,2,4,A,0,0
+2020-10-22,UEL,2021,EU:maccabi tel aviv (ISR),EU:qarabag fk (AZE),ISR,AZE,1,0,H,0,0
+2020-10-22,UEL,2021,EU:paok saloniki (GRE),EU:omonia nikosia (CYP),GRE,CYP,1,1,D,0,0
+2020-10-22,UEL,2021,EU:pfc ludogorets razgrad (BUL),EU:royal antwerp fc (BEL),BUL,BEL,1,2,A,0,0
+2020-10-22,UEL,2021,EU:psv eindhoven (NED),Granada,NED,ESP,1,2,A,0,1
+2020-10-22,UEL,2021,EU:rapid wien (AUT),Arsenal,AUT,ENG,1,2,A,0,1
+2020-10-22,UEL,2021,EU:slovan liberec (CZE),EU:kaa gent (BEL),CZE,BEL,1,0,H,0,0
+2020-10-22,UEL,2021,EU:sporting braga (POR),EU:aek athen (GRE),POR,GRE,3,0,H,0,0
+2020-10-22,UEL,2021,EU:standard liege (BEL),EU:rangers fc (SCO),BEL,SCO,0,2,A,0,0
+2020-10-22,UEL,2021,EU:wolfsberger ac (AUT),EU:cska moskva (RUS),AUT,RUS,1,1,D,0,0
+2020-10-22,UEL,2021,Hoffenheim,EU:crvena zvezda (SRB),GER,SRB,2,0,H,1,0
+2020-10-22,UEL,2021,Leicester,EU:zorya lugansk (UKR),ENG,UKR,3,0,H,1,0
+2020-10-22,UEL,2021,Leverkusen,Nice,GER,FRA,6,2,H,1,1
+2020-10-22,UEL,2021,Napoli,EU:az alkmaar (NED),ITA,NED,0,1,A,1,0
+2020-10-22,UEL,2021,Tottenham Hotspur,EU:lask (AUT),ENG,AUT,3,0,H,1,0
+2020-10-22,UEL,2021,Villarreal,EU:sivasspor (TUR),ESP,TUR,5,3,H,1,0
+2020-10-27,UCL,2021,Atalanta,EU:afc ajax (NED),ITA,NED,2,2,D,1,0
+2020-10-27,UCL,2021,Atletico Madrid,EU:rb salzburg (AUT),ESP,AUT,3,2,H,1,0
+2020-10-27,UCL,2021,Borussia Monchengladbach,Real Madrid,GER,ESP,2,2,D,1,1
+2020-10-27,UCL,2021,EU:fc porto (POR),EU:olympiakos piraeus (GRE),POR,GRE,2,0,H,0,0
+2020-10-27,UCL,2021,EU:lokomotiv moskva (RUS),Bayern Munich,RUS,GER,1,2,A,0,1
+2020-10-27,UCL,2021,EU:shakhtar donetsk (UKR),Inter,UKR,ITA,0,0,D,0,1
+2020-10-27,UCL,2021,Liverpool,EU:fc midtjylland (DEN),ENG,DEN,2,0,H,1,0
+2020-10-27,UCL,2021,Marseille,Manchester City,FRA,ENG,0,3,A,1,1
+2020-10-28,UCL,2021,Dortmund,EU:zenit st. petersburg (RUS),GER,RUS,2,0,H,1,0
+2020-10-28,UCL,2021,EU:club brugge kv (BEL),Lazio,BEL,ITA,1,1,D,0,1
+2020-10-28,UCL,2021,EU:ferencvarosi tc (HUN),EU:dinamo kiev (UKR),HUN,UKR,2,2,D,0,0
+2020-10-28,UCL,2021,EU:fk krasnodar (RUS),Chelsea,RUS,ENG,0,4,A,0,1
+2020-10-28,UCL,2021,EU:istanbul basaksehir (TUR),Paris Saint-Germain,TUR,FRA,0,2,A,0,1
+2020-10-28,UCL,2021,Juventus,Barcelona,ITA,ESP,0,2,A,1,1
+2020-10-28,UCL,2021,Manchester United,RB Leipzig,ENG,GER,5,0,H,1,1
+2020-10-28,UCL,2021,Sevilla,Rennes,ESP,FRA,1,0,H,1,1
+2020-10-29,UEL,2021,Arsenal,EU:dundalk fc (IRL),ENG,IRL,3,0,H,1,0
+2020-10-29,UEL,2021,EU:aek athen (GRE),Leicester,GRE,ENG,1,2,A,0,1
+2020-10-29,UEL,2021,EU:az alkmaar (NED),EU:hnk rijeka (CRO),NED,CRO,4,1,H,0,0
+2020-10-29,UEL,2021,EU:cfr cluj (ROU),EU:bsc young boys (SUI),ROU,SUI,1,1,D,0,0
+2020-10-29,UEL,2021,EU:crvena zvezda (SRB),EU:slovan liberec (CZE),SRB,CZE,5,1,H,0,0
+2020-10-29,UEL,2021,EU:cska moskva (RUS),EU:dinamo zagreb (CRO),RUS,CRO,0,0,D,0,0
+2020-10-29,UEL,2021,EU:feyenoord (NED),EU:wolfsberger ac (AUT),NED,AUT,1,4,A,0,0
+2020-10-29,UEL,2021,EU:kaa gent (BEL),Hoffenheim,BEL,GER,1,4,A,0,1
+2020-10-29,UEL,2021,EU:lask (AUT),EU:pfc ludogorets razgrad (BUL),AUT,BUL,4,3,H,0,0
+2020-10-29,UEL,2021,EU:molde fk (NOR),EU:rapid wien (AUT),NOR,AUT,1,0,H,0,0
+2020-10-29,UEL,2021,EU:omonia nikosia (CYP),EU:psv eindhoven (NED),CYP,NED,1,2,A,0,0
+2020-10-29,UEL,2021,EU:qarabag fk (AZE),Villarreal,AZE,ESP,1,3,A,0,1
+2020-10-29,UEL,2021,EU:rangers fc (SCO),EU:lech poznan (POL),SCO,POL,1,0,H,0,0
+2020-10-29,UEL,2021,EU:royal antwerp fc (BEL),Tottenham Hotspur,BEL,ENG,1,0,H,0,1
+2020-10-29,UEL,2021,EU:sivasspor (TUR),EU:maccabi tel aviv (ISR),TUR,ISR,1,2,A,0,0
+2020-10-29,UEL,2021,EU:sl benfica (POR),EU:standard liege (BEL),POR,BEL,3,0,H,0,0
+2020-10-29,UEL,2021,EU:slavia praha (CZE),Leverkusen,CZE,GER,1,0,H,0,1
+2020-10-29,UEL,2021,EU:zorya lugansk (UKR),EU:sporting braga (POR),UKR,POR,1,2,A,0,0
+2020-10-29,UEL,2021,Granada,EU:paok saloniki (GRE),ESP,GRE,0,0,D,1,0
+2020-10-29,UEL,2021,Lille,EU:celtic fc (SCO),FRA,SCO,2,2,D,1,0
+2020-10-29,UEL,2021,Milan,EU:ac sparta praha (CZE),ITA,CZE,3,0,H,1,0
+2020-10-29,UEL,2021,Nice,EU:hapoel be'er sheva (ISR),FRA,ISR,1,0,H,1,0
+2020-10-29,UEL,2021,Real Sociedad,Napoli,ESP,ITA,0,1,A,1,1
+2020-10-29,UEL,2021,Roma,EU:cska sofia (BUL),ITA,BUL,0,0,D,1,0
+2020-11-03,UCL,2021,Atalanta,Liverpool,ITA,ENG,0,5,A,1,1
+2020-11-03,UCL,2021,EU:fc midtjylland (DEN),EU:afc ajax (NED),DEN,NED,1,2,A,0,0
+2020-11-03,UCL,2021,EU:fc porto (POR),Marseille,POR,FRA,3,0,H,0,1
+2020-11-03,UCL,2021,EU:lokomotiv moskva (RUS),Atletico Madrid,RUS,ESP,1,1,D,0,1
+2020-11-03,UCL,2021,EU:rb salzburg (AUT),Bayern Munich,AUT,GER,2,6,A,0,1
+2020-11-03,UCL,2021,EU:shakhtar donetsk (UKR),Borussia Monchengladbach,UKR,GER,0,6,A,0,1
+2020-11-03,UCL,2021,Manchester City,EU:olympiakos piraeus (GRE),ENG,GRE,3,0,H,1,0
+2020-11-03,UCL,2021,Real Madrid,Inter,ESP,ITA,3,2,H,1,1
+2020-11-04,UCL,2021,Barcelona,EU:dinamo kiev (UKR),ESP,UKR,2,1,H,1,0
+2020-11-04,UCL,2021,Chelsea,Rennes,ENG,FRA,3,0,H,1,1
+2020-11-04,UCL,2021,EU:club brugge kv (BEL),Dortmund,BEL,GER,0,3,A,0,1
+2020-11-04,UCL,2021,EU:ferencvarosi tc (HUN),Juventus,HUN,ITA,1,4,A,0,1
+2020-11-04,UCL,2021,EU:istanbul basaksehir (TUR),Manchester United,TUR,ENG,2,1,H,0,1
+2020-11-04,UCL,2021,EU:zenit st. petersburg (RUS),Lazio,RUS,ITA,1,1,D,0,1
+2020-11-04,UCL,2021,RB Leipzig,Paris Saint-Germain,GER,FRA,2,1,H,1,1
+2020-11-04,UCL,2021,Sevilla,EU:fk krasnodar (RUS),ESP,RUS,3,2,H,1,0
+2020-11-05,UEL,2021,Arsenal,EU:molde fk (NOR),ENG,NOR,4,1,H,1,0
+2020-11-05,UEL,2021,EU:bsc young boys (SUI),EU:cska sofia (BUL),SUI,BUL,3,0,H,0,0
+2020-11-05,UEL,2021,EU:celtic fc (SCO),EU:ac sparta praha (CZE),SCO,CZE,1,4,A,0,0
+2020-11-05,UEL,2021,EU:crvena zvezda (SRB),EU:kaa gent (BEL),SRB,BEL,2,1,H,0,0
+2020-11-05,UEL,2021,EU:dinamo zagreb (CRO),EU:wolfsberger ac (AUT),CRO,AUT,1,0,H,0,0
+2020-11-05,UEL,2021,EU:feyenoord (NED),EU:cska moskva (RUS),NED,RUS,3,1,H,0,0
+2020-11-05,UEL,2021,EU:hapoel be'er sheva (ISR),Leverkusen,ISR,GER,2,4,A,0,1
+2020-11-05,UEL,2021,EU:hnk rijeka (CRO),Napoli,CRO,ITA,1,2,A,0,1
+2020-11-05,UEL,2021,EU:lech poznan (POL),EU:standard liege (BEL),POL,BEL,3,1,H,0,0
+2020-11-05,UEL,2021,EU:omonia nikosia (CYP),Granada,CYP,ESP,0,2,A,0,1
+2020-11-05,UEL,2021,EU:paok saloniki (GRE),EU:psv eindhoven (NED),GRE,NED,4,1,H,0,0
+2020-11-05,UEL,2021,EU:pfc ludogorets razgrad (BUL),Tottenham Hotspur,BUL,ENG,1,3,A,0,1
+2020-11-05,UEL,2021,EU:rapid wien (AUT),EU:dundalk fc (IRL),AUT,IRL,4,3,H,0,0
+2020-11-05,UEL,2021,EU:royal antwerp fc (BEL),EU:lask (AUT),BEL,AUT,0,1,A,0,0
+2020-11-05,UEL,2021,EU:sivasspor (TUR),EU:qarabag fk (AZE),TUR,AZE,2,0,H,0,0
+2020-11-05,UEL,2021,EU:sl benfica (POR),EU:rangers fc (SCO),POR,SCO,3,3,D,0,0
+2020-11-05,UEL,2021,EU:slavia praha (CZE),Nice,CZE,FRA,3,2,H,0,1
+2020-11-05,UEL,2021,EU:zorya lugansk (UKR),EU:aek athen (GRE),UKR,GRE,1,4,A,0,0
+2020-11-05,UEL,2021,Hoffenheim,EU:slovan liberec (CZE),GER,CZE,5,0,H,1,0
+2020-11-05,UEL,2021,Leicester,EU:sporting braga (POR),ENG,POR,4,0,H,1,0
+2020-11-05,UEL,2021,Milan,Lille,ITA,FRA,0,3,A,1,1
+2020-11-05,UEL,2021,Real Sociedad,EU:az alkmaar (NED),ESP,NED,1,0,H,1,0
+2020-11-05,UEL,2021,Roma,EU:cfr cluj (ROU),ITA,ROU,5,0,H,1,0
+2020-11-05,UEL,2021,Villarreal,EU:maccabi tel aviv (ISR),ESP,ISR,4,0,H,1,0
+2020-11-24,UCL,2021,Dortmund,EU:club brugge kv (BEL),GER,BEL,3,0,H,1,0
+2020-11-24,UCL,2021,EU:dinamo kiev (UKR),Barcelona,UKR,ESP,0,4,A,0,1
+2020-11-24,UCL,2021,EU:fk krasnodar (RUS),Sevilla,RUS,ESP,1,2,A,0,1
+2020-11-24,UCL,2021,Juventus,EU:ferencvarosi tc (HUN),ITA,HUN,2,1,H,1,0
+2020-11-24,UCL,2021,Lazio,EU:zenit st. petersburg (RUS),ITA,RUS,3,1,H,1,0
+2020-11-24,UCL,2021,Manchester United,EU:istanbul basaksehir (TUR),ENG,TUR,4,1,H,1,0
+2020-11-24,UCL,2021,Paris Saint-Germain,RB Leipzig,FRA,GER,1,0,H,1,1
+2020-11-24,UCL,2021,Rennes,Chelsea,FRA,ENG,1,2,A,1,1
+2020-11-25,UCL,2021,Atletico Madrid,EU:lokomotiv moskva (RUS),ESP,RUS,0,0,D,1,0
+2020-11-25,UCL,2021,Bayern Munich,EU:rb salzburg (AUT),GER,AUT,3,1,H,1,0
+2020-11-25,UCL,2021,Borussia Monchengladbach,EU:shakhtar donetsk (UKR),GER,UKR,4,0,H,1,0
+2020-11-25,UCL,2021,EU:afc ajax (NED),EU:fc midtjylland (DEN),NED,DEN,3,1,H,0,0
+2020-11-25,UCL,2021,EU:olympiakos piraeus (GRE),Manchester City,GRE,ENG,0,1,A,0,1
+2020-11-25,UCL,2021,Inter,Real Madrid,ITA,ESP,0,2,A,1,1
+2020-11-25,UCL,2021,Liverpool,Atalanta,ENG,ITA,0,2,A,1,1
+2020-11-25,UCL,2021,Marseille,EU:fc porto (POR),FRA,POR,0,2,A,1,0
+2020-11-26,UEL,2021,EU:ac sparta praha (CZE),EU:celtic fc (SCO),CZE,SCO,4,1,H,0,0
+2020-11-26,UEL,2021,EU:aek athen (GRE),EU:zorya lugansk (UKR),GRE,UKR,0,3,A,0,0
+2020-11-26,UEL,2021,EU:az alkmaar (NED),Real Sociedad,NED,ESP,0,0,D,0,1
+2020-11-26,UEL,2021,EU:cfr cluj (ROU),Roma,ROU,ITA,0,2,A,0,1
+2020-11-26,UEL,2021,EU:cska moskva (RUS),EU:feyenoord (NED),RUS,NED,0,0,D,0,0
+2020-11-26,UEL,2021,EU:cska sofia (BUL),EU:bsc young boys (SUI),BUL,SUI,0,1,A,0,0
+2020-11-26,UEL,2021,EU:dundalk fc (IRL),EU:rapid wien (AUT),IRL,AUT,1,3,A,0,0
+2020-11-26,UEL,2021,EU:kaa gent (BEL),EU:crvena zvezda (SRB),BEL,SRB,0,2,A,0,0
+2020-11-26,UEL,2021,EU:lask (AUT),EU:royal antwerp fc (BEL),AUT,BEL,0,2,A,0,0
+2020-11-26,UEL,2021,EU:maccabi tel aviv (ISR),Villarreal,ISR,ESP,1,1,D,0,1
+2020-11-26,UEL,2021,EU:molde fk (NOR),Arsenal,NOR,ENG,0,3,A,0,1
+2020-11-26,UEL,2021,EU:psv eindhoven (NED),EU:paok saloniki (GRE),NED,GRE,3,2,H,0,0
+2020-11-26,UEL,2021,EU:qarabag fk (AZE),EU:sivasspor (TUR),AZE,TUR,2,3,A,0,0
+2020-11-26,UEL,2021,EU:rangers fc (SCO),EU:sl benfica (POR),SCO,POR,2,2,D,0,0
+2020-11-26,UEL,2021,EU:slovan liberec (CZE),Hoffenheim,CZE,GER,0,2,A,0,1
+2020-11-26,UEL,2021,EU:sporting braga (POR),Leicester,POR,ENG,3,3,D,0,1
+2020-11-26,UEL,2021,EU:standard liege (BEL),EU:lech poznan (POL),BEL,POL,2,1,H,0,0
+2020-11-26,UEL,2021,EU:wolfsberger ac (AUT),EU:dinamo zagreb (CRO),AUT,CRO,0,3,A,0,0
+2020-11-26,UEL,2021,Granada,EU:omonia nikosia (CYP),ESP,CYP,2,1,H,1,0
+2020-11-26,UEL,2021,Leverkusen,EU:hapoel be'er sheva (ISR),GER,ISR,4,1,H,1,0
+2020-11-26,UEL,2021,Lille,Milan,FRA,ITA,1,1,D,1,1
+2020-11-26,UEL,2021,Napoli,EU:hnk rijeka (CRO),ITA,CRO,2,0,H,1,0
+2020-11-26,UEL,2021,Nice,EU:slavia praha (CZE),FRA,CZE,1,3,A,1,0
+2020-11-26,UEL,2021,Tottenham Hotspur,EU:pfc ludogorets razgrad (BUL),ENG,BUL,4,0,H,1,0
+2020-12-01,UCL,2021,Atalanta,EU:fc midtjylland (DEN),ITA,DEN,1,1,D,1,0
+2020-12-01,UCL,2021,Atletico Madrid,Bayern Munich,ESP,GER,1,1,D,1,1
+2020-12-01,UCL,2021,Borussia Monchengladbach,Inter,GER,ITA,2,3,A,1,1
+2020-12-01,UCL,2021,EU:fc porto (POR),Manchester City,POR,ENG,0,0,D,0,1
+2020-12-01,UCL,2021,EU:lokomotiv moskva (RUS),EU:rb salzburg (AUT),RUS,AUT,1,3,A,0,0
+2020-12-01,UCL,2021,EU:shakhtar donetsk (UKR),Real Madrid,UKR,ESP,2,0,H,0,1
+2020-12-01,UCL,2021,Liverpool,EU:afc ajax (NED),ENG,NED,1,0,H,1,0
+2020-12-01,UCL,2021,Marseille,EU:olympiakos piraeus (GRE),FRA,GRE,2,1,H,1,0
+2020-12-02,UCL,2021,Dortmund,Lazio,GER,ITA,1,1,D,1,1
+2020-12-02,UCL,2021,EU:club brugge kv (BEL),EU:zenit st. petersburg (RUS),BEL,RUS,3,0,H,0,0
+2020-12-02,UCL,2021,EU:ferencvarosi tc (HUN),Barcelona,HUN,ESP,0,3,A,0,1
+2020-12-02,UCL,2021,EU:fk krasnodar (RUS),Rennes,RUS,FRA,1,0,H,0,1
+2020-12-02,UCL,2021,EU:istanbul basaksehir (TUR),RB Leipzig,TUR,GER,3,4,A,0,1
+2020-12-02,UCL,2021,Juventus,EU:dinamo kiev (UKR),ITA,UKR,3,0,H,1,0
+2020-12-02,UCL,2021,Manchester United,Paris Saint-Germain,ENG,FRA,1,3,A,1,1
+2020-12-02,UCL,2021,Sevilla,Chelsea,ESP,ENG,0,4,A,1,1
+2020-12-03,UEL,2021,Arsenal,EU:rapid wien (AUT),ENG,AUT,4,1,H,1,0
+2020-12-03,UEL,2021,EU:aek athen (GRE),EU:sporting braga (POR),GRE,POR,2,4,A,0,0
+2020-12-03,UEL,2021,EU:az alkmaar (NED),Napoli,NED,ITA,1,1,D,0,1
+2020-12-03,UEL,2021,EU:cfr cluj (ROU),EU:cska sofia (BUL),ROU,BUL,0,0,D,0,0
+2020-12-03,UEL,2021,EU:crvena zvezda (SRB),Hoffenheim,SRB,GER,0,0,D,0,1
+2020-12-03,UEL,2021,EU:cska moskva (RUS),EU:wolfsberger ac (AUT),RUS,AUT,0,1,A,0,0
+2020-12-03,UEL,2021,EU:feyenoord (NED),EU:dinamo zagreb (CRO),NED,CRO,0,2,A,0,0
+2020-12-03,UEL,2021,EU:kaa gent (BEL),EU:slovan liberec (CZE),BEL,CZE,1,2,A,0,0
+2020-12-03,UEL,2021,EU:lask (AUT),Tottenham Hotspur,AUT,ENG,3,3,D,0,1
+2020-12-03,UEL,2021,EU:molde fk (NOR),EU:dundalk fc (IRL),NOR,IRL,3,1,H,0,0
+2020-12-03,UEL,2021,EU:omonia nikosia (CYP),EU:paok saloniki (GRE),CYP,GRE,2,1,H,0,0
+2020-12-03,UEL,2021,EU:qarabag fk (AZE),EU:maccabi tel aviv (ISR),AZE,ISR,1,1,D,0,0
+2020-12-03,UEL,2021,EU:rangers fc (SCO),EU:standard liege (BEL),SCO,BEL,3,2,H,0,0
+2020-12-03,UEL,2021,EU:royal antwerp fc (BEL),EU:pfc ludogorets razgrad (BUL),BEL,BUL,3,1,H,0,0
+2020-12-03,UEL,2021,EU:sivasspor (TUR),Villarreal,TUR,ESP,0,1,A,0,1
+2020-12-03,UEL,2021,EU:sl benfica (POR),EU:lech poznan (POL),POR,POL,4,0,H,0,0
+2020-12-03,UEL,2021,EU:slavia praha (CZE),EU:hapoel be'er sheva (ISR),CZE,ISR,3,0,H,0,0
+2020-12-03,UEL,2021,EU:zorya lugansk (UKR),Leicester,UKR,ENG,1,0,H,0,1
+2020-12-03,UEL,2021,Granada,EU:psv eindhoven (NED),ESP,NED,0,1,A,1,0
+2020-12-03,UEL,2021,Lille,EU:ac sparta praha (CZE),FRA,CZE,2,1,H,1,0
+2020-12-03,UEL,2021,Milan,EU:celtic fc (SCO),ITA,SCO,4,2,H,1,0
+2020-12-03,UEL,2021,Nice,Leverkusen,FRA,GER,2,3,A,1,1
+2020-12-03,UEL,2021,Real Sociedad,EU:hnk rijeka (CRO),ESP,CRO,2,2,D,1,0
+2020-12-03,UEL,2021,Roma,EU:bsc young boys (SUI),ITA,SUI,3,1,H,1,0
+2020-12-08,UCL,2021,Barcelona,Juventus,ESP,ITA,0,3,A,1,1
+2020-12-08,UCL,2021,Chelsea,EU:fk krasnodar (RUS),ENG,RUS,1,1,D,1,0
+2020-12-08,UCL,2021,EU:dinamo kiev (UKR),EU:ferencvarosi tc (HUN),UKR,HUN,1,0,H,0,0
+2020-12-08,UCL,2021,EU:zenit st. petersburg (RUS),Dortmund,RUS,GER,1,2,A,0,1
+2020-12-08,UCL,2021,Lazio,EU:club brugge kv (BEL),ITA,BEL,2,2,D,1,0
+2020-12-08,UCL,2021,RB Leipzig,Manchester United,GER,ENG,3,2,H,1,1
+2020-12-08,UCL,2021,Rennes,Sevilla,FRA,ESP,1,3,A,1,1
+2020-12-09,UCL,2021,Bayern Munich,EU:lokomotiv moskva (RUS),GER,RUS,2,0,H,1,0
+2020-12-09,UCL,2021,EU:afc ajax (NED),Atalanta,NED,ITA,0,1,A,0,1
+2020-12-09,UCL,2021,EU:fc midtjylland (DEN),Liverpool,DEN,ENG,1,1,D,0,1
+2020-12-09,UCL,2021,EU:olympiakos piraeus (GRE),EU:fc porto (POR),GRE,POR,0,2,A,0,0
+2020-12-09,UCL,2021,EU:rb salzburg (AUT),Atletico Madrid,AUT,ESP,0,2,A,0,1
+2020-12-09,UCL,2021,Inter,EU:shakhtar donetsk (UKR),ITA,UKR,0,0,D,1,0
+2020-12-09,UCL,2021,Manchester City,Marseille,ENG,FRA,3,0,H,1,1
+2020-12-09,UCL,2021,Paris Saint-Germain,EU:istanbul basaksehir (TUR),FRA,TUR,5,1,H,1,0
+2020-12-09,UCL,2021,Real Madrid,Borussia Monchengladbach,ESP,GER,2,0,H,1,1
+2020-12-10,UEL,2021,EU:ac sparta praha (CZE),Milan,CZE,ITA,0,1,A,0,1
+2020-12-10,UEL,2021,EU:bsc young boys (SUI),EU:cfr cluj (ROU),SUI,ROU,2,1,H,0,0
+2020-12-10,UEL,2021,EU:celtic fc (SCO),Lille,SCO,FRA,3,2,H,0,1
+2020-12-10,UEL,2021,EU:cska sofia (BUL),Roma,BUL,ITA,3,1,H,0,1
+2020-12-10,UEL,2021,EU:dinamo zagreb (CRO),EU:cska moskva (RUS),CRO,RUS,3,1,H,0,0
+2020-12-10,UEL,2021,EU:dundalk fc (IRL),Arsenal,IRL,ENG,2,4,A,0,1
+2020-12-10,UEL,2021,EU:hapoel be'er sheva (ISR),Nice,ISR,FRA,1,0,H,0,1
+2020-12-10,UEL,2021,EU:hnk rijeka (CRO),EU:az alkmaar (NED),CRO,NED,2,1,H,0,0
+2020-12-10,UEL,2021,EU:lech poznan (POL),EU:rangers fc (SCO),POL,SCO,0,2,A,0,0
+2020-12-10,UEL,2021,EU:maccabi tel aviv (ISR),EU:sivasspor (TUR),ISR,TUR,1,0,H,0,0
+2020-12-10,UEL,2021,EU:paok saloniki (GRE),Granada,GRE,ESP,0,0,D,0,1
+2020-12-10,UEL,2021,EU:pfc ludogorets razgrad (BUL),EU:lask (AUT),BUL,AUT,1,3,A,0,0
+2020-12-10,UEL,2021,EU:psv eindhoven (NED),EU:omonia nikosia (CYP),NED,CYP,4,0,H,0,0
+2020-12-10,UEL,2021,EU:rapid wien (AUT),EU:molde fk (NOR),AUT,NOR,2,2,D,0,0
+2020-12-10,UEL,2021,EU:slovan liberec (CZE),EU:crvena zvezda (SRB),CZE,SRB,0,0,D,0,0
+2020-12-10,UEL,2021,EU:sporting braga (POR),EU:zorya lugansk (UKR),POR,UKR,2,0,H,0,0
+2020-12-10,UEL,2021,EU:standard liege (BEL),EU:sl benfica (POR),BEL,POR,2,2,D,0,0
+2020-12-10,UEL,2021,EU:wolfsberger ac (AUT),EU:feyenoord (NED),AUT,NED,1,0,H,0,0
+2020-12-10,UEL,2021,Hoffenheim,EU:kaa gent (BEL),GER,BEL,4,1,H,1,0
+2020-12-10,UEL,2021,Leicester,EU:aek athen (GRE),ENG,GRE,2,0,H,1,0
+2020-12-10,UEL,2021,Leverkusen,EU:slavia praha (CZE),GER,CZE,4,0,H,1,0
+2020-12-10,UEL,2021,Napoli,Real Sociedad,ITA,ESP,1,1,D,1,1
+2020-12-10,UEL,2021,Tottenham Hotspur,EU:royal antwerp fc (BEL),ENG,BEL,2,0,H,1,0
+2020-12-10,UEL,2021,Villarreal,EU:qarabag fk (AZE),ESP,AZE,3,0,H,1,0
+2021-02-16,UCL,2021,Barcelona,Paris Saint-Germain,ESP,FRA,1,4,A,1,1
+2021-02-16,UCL,2021,RB Leipzig,Liverpool,GER,ENG,0,2,A,1,1
+2021-02-17,UCL,2021,EU:fc porto (POR),Juventus,POR,ITA,2,1,H,0,1
+2021-02-17,UCL,2021,Sevilla,Dortmund,ESP,GER,2,3,A,1,1
+2021-02-18,UEL,2021,EU:bsc young boys (SUI),Leverkusen,SUI,GER,4,3,H,0,1
+2021-02-18,UEL,2021,EU:crvena zvezda (SRB),Milan,SRB,ITA,2,2,D,0,1
+2021-02-18,UEL,2021,EU:dinamo kiev (UKR),EU:club brugge kv (BEL),UKR,BEL,1,1,D,0,0
+2021-02-18,UEL,2021,EU:fk krasnodar (RUS),EU:dinamo zagreb (CRO),RUS,CRO,2,3,A,0,0
+2021-02-18,UEL,2021,EU:maccabi tel aviv (ISR),EU:shakhtar donetsk (UKR),ISR,UKR,0,2,A,0,0
+2021-02-18,UEL,2021,EU:molde fk (NOR),Hoffenheim,NOR,GER,3,3,D,0,1
+2021-02-18,UEL,2021,EU:olympiakos piraeus (GRE),EU:psv eindhoven (NED),GRE,NED,4,2,H,0,0
+2021-02-18,UEL,2021,EU:rb salzburg (AUT),Villarreal,AUT,ESP,0,2,A,0,1
+2021-02-18,UEL,2021,EU:royal antwerp fc (BEL),EU:rangers fc (SCO),BEL,SCO,3,4,A,0,0
+2021-02-18,UEL,2021,EU:sl benfica (POR),Arsenal,POR,ENG,1,1,D,0,1
+2021-02-18,UEL,2021,EU:slavia praha (CZE),Leicester,CZE,ENG,0,0,D,0,1
+2021-02-18,UEL,2021,EU:sporting braga (POR),Roma,POR,ITA,0,2,A,0,1
+2021-02-18,UEL,2021,EU:wolfsberger ac (AUT),Tottenham Hotspur,AUT,ENG,1,4,A,0,1
+2021-02-18,UEL,2021,Granada,Napoli,ESP,ITA,2,0,H,1,1
+2021-02-18,UEL,2021,Lille,EU:afc ajax (NED),FRA,NED,1,2,A,1,0
+2021-02-18,UEL,2021,Real Sociedad,Manchester United,ESP,ENG,0,4,A,1,1
+2021-02-23,UCL,2021,Atletico Madrid,Chelsea,ESP,ENG,0,1,A,1,1
+2021-02-23,UCL,2021,Lazio,Bayern Munich,ITA,GER,1,4,A,1,1
+2021-02-24,UCL,2021,Atalanta,Real Madrid,ITA,ESP,0,1,A,1,1
+2021-02-24,UCL,2021,Borussia Monchengladbach,Manchester City,GER,ENG,0,2,A,1,1
+2021-02-24,UEL,2021,Tottenham Hotspur,EU:wolfsberger ac (AUT),ENG,AUT,4,0,H,1,0
+2021-02-25,UEL,2021,Arsenal,EU:sl benfica (POR),ENG,POR,3,2,H,1,0
+2021-02-25,UEL,2021,EU:afc ajax (NED),Lille,NED,FRA,2,1,H,0,1
+2021-02-25,UEL,2021,EU:club brugge kv (BEL),EU:dinamo kiev (UKR),BEL,UKR,0,1,A,0,0
+2021-02-25,UEL,2021,EU:dinamo zagreb (CRO),EU:fk krasnodar (RUS),CRO,RUS,1,0,H,0,0
+2021-02-25,UEL,2021,EU:psv eindhoven (NED),EU:olympiakos piraeus (GRE),NED,GRE,2,1,H,0,0
+2021-02-25,UEL,2021,EU:rangers fc (SCO),EU:royal antwerp fc (BEL),SCO,BEL,5,2,H,0,0
+2021-02-25,UEL,2021,EU:shakhtar donetsk (UKR),EU:maccabi tel aviv (ISR),UKR,ISR,1,0,H,0,0
+2021-02-25,UEL,2021,Hoffenheim,EU:molde fk (NOR),GER,NOR,0,2,A,1,0
+2021-02-25,UEL,2021,Leicester,EU:slavia praha (CZE),ENG,CZE,0,2,A,1,0
+2021-02-25,UEL,2021,Leverkusen,EU:bsc young boys (SUI),GER,SUI,0,2,A,1,0
+2021-02-25,UEL,2021,Manchester United,Real Sociedad,ENG,ESP,0,0,D,1,1
+2021-02-25,UEL,2021,Milan,EU:crvena zvezda (SRB),ITA,SRB,1,1,D,1,0
+2021-02-25,UEL,2021,Napoli,Granada,ITA,ESP,2,1,H,1,1
+2021-02-25,UEL,2021,Roma,EU:sporting braga (POR),ITA,POR,3,1,H,1,0
+2021-02-25,UEL,2021,Villarreal,EU:rb salzburg (AUT),ESP,AUT,2,1,H,1,0
+2021-03-09,UCL,2021,Dortmund,Sevilla,GER,ESP,2,2,D,1,1
+2021-03-09,UCL,2021,Juventus,EU:fc porto (POR),ITA,POR,3,2,H,1,0
+2021-03-10,UCL,2021,Liverpool,RB Leipzig,ENG,GER,2,0,H,1,1
+2021-03-10,UCL,2021,Paris Saint-Germain,Barcelona,FRA,ESP,1,1,D,1,1
+2021-03-11,UEL,2021,EU:afc ajax (NED),EU:bsc young boys (SUI),NED,SUI,3,0,H,0,0
+2021-03-11,UEL,2021,EU:dinamo kiev (UKR),Villarreal,UKR,ESP,0,2,A,0,1
+2021-03-11,UEL,2021,EU:olympiakos piraeus (GRE),Arsenal,GRE,ENG,1,3,A,0,1
+2021-03-11,UEL,2021,EU:slavia praha (CZE),EU:rangers fc (SCO),CZE,SCO,1,1,D,0,0
+2021-03-11,UEL,2021,Granada,EU:molde fk (NOR),ESP,NOR,2,0,H,1,0
+2021-03-11,UEL,2021,Manchester United,Milan,ENG,ITA,1,1,D,1,1
+2021-03-11,UEL,2021,Roma,EU:shakhtar donetsk (UKR),ITA,UKR,3,0,H,1,0
+2021-03-11,UEL,2021,Tottenham Hotspur,EU:dinamo zagreb (CRO),ENG,CRO,2,0,H,1,0
+2021-03-16,UCL,2021,Manchester City,Borussia Monchengladbach,ENG,GER,2,0,H,1,1
+2021-03-16,UCL,2021,Real Madrid,Atalanta,ESP,ITA,3,1,H,1,1
+2021-03-17,UCL,2021,Bayern Munich,Lazio,GER,ITA,2,1,H,1,1
+2021-03-17,UCL,2021,Chelsea,Atletico Madrid,ENG,ESP,2,0,H,1,1
+2021-03-18,UEL,2021,Arsenal,EU:olympiakos piraeus (GRE),ENG,GRE,0,1,A,1,0
+2021-03-18,UEL,2021,EU:bsc young boys (SUI),EU:afc ajax (NED),SUI,NED,0,2,A,0,0
+2021-03-18,UEL,2021,EU:dinamo zagreb (CRO),Tottenham Hotspur,CRO,ENG,3,0,H,0,1
+2021-03-18,UEL,2021,EU:molde fk (NOR),Granada,NOR,ESP,2,1,H,0,1
+2021-03-18,UEL,2021,EU:rangers fc (SCO),EU:slavia praha (CZE),SCO,CZE,0,2,A,0,0
+2021-03-18,UEL,2021,EU:shakhtar donetsk (UKR),Roma,UKR,ITA,1,2,A,0,1
+2021-03-18,UEL,2021,Milan,Manchester United,ITA,ENG,0,1,A,1,1
+2021-03-18,UEL,2021,Villarreal,EU:dinamo kiev (UKR),ESP,UKR,2,0,H,1,0
+2021-04-06,UCL,2021,Manchester City,Dortmund,ENG,GER,2,1,H,1,1
+2021-04-06,UCL,2021,Real Madrid,Liverpool,ESP,ENG,3,1,H,1,1
+2021-04-07,UCL,2021,Bayern Munich,Paris Saint-Germain,GER,FRA,2,3,A,1,1
+2021-04-07,UCL,2021,EU:fc porto (POR),Chelsea,POR,ENG,0,2,A,0,1
+2021-04-08,UEL,2021,Arsenal,EU:slavia praha (CZE),ENG,CZE,1,1,D,1,0
+2021-04-08,UEL,2021,EU:afc ajax (NED),Roma,NED,ITA,1,2,A,0,1
+2021-04-08,UEL,2021,EU:dinamo zagreb (CRO),Villarreal,CRO,ESP,0,1,A,0,1
+2021-04-08,UEL,2021,Granada,Manchester United,ESP,ENG,0,2,A,1,1
+2021-04-13,UCL,2021,Chelsea,EU:fc porto (POR),ENG,POR,0,1,A,1,0
+2021-04-13,UCL,2021,Paris Saint-Germain,Bayern Munich,FRA,GER,0,1,A,1,1
+2021-04-14,UCL,2021,Dortmund,Manchester City,GER,ENG,1,2,A,1,1
+2021-04-14,UCL,2021,Liverpool,Real Madrid,ENG,ESP,0,0,D,1,1
+2021-04-15,UEL,2021,EU:slavia praha (CZE),Arsenal,CZE,ENG,0,4,A,0,1
+2021-04-15,UEL,2021,Manchester United,Granada,ENG,ESP,2,0,H,1,1
+2021-04-15,UEL,2021,Roma,EU:afc ajax (NED),ITA,NED,1,1,D,1,0
+2021-04-15,UEL,2021,Villarreal,EU:dinamo zagreb (CRO),ESP,CRO,2,1,H,1,0
+2021-04-27,UCL,2021,Real Madrid,Chelsea,ESP,ENG,1,1,D,1,1
+2021-04-28,UCL,2021,Paris Saint-Germain,Manchester City,FRA,ENG,1,2,A,1,1
+2021-04-29,UEL,2021,Manchester United,Roma,ENG,ITA,6,2,H,1,1
+2021-04-29,UEL,2021,Villarreal,Arsenal,ESP,ENG,2,1,H,1,1
+2021-05-04,UCL,2021,Manchester City,Paris Saint-Germain,ENG,FRA,2,0,H,1,1
+2021-05-05,UCL,2021,Chelsea,Real Madrid,ENG,ESP,2,0,H,1,1
+2021-05-06,UEL,2021,Arsenal,Villarreal,ENG,ESP,0,0,D,1,1
+2021-05-06,UEL,2021,Roma,Manchester United,ITA,ENG,3,2,H,1,1
+2021-05-26,UEL,2021,Villarreal,Manchester United,ESP,ENG,1,1,D,1,1
+2021-05-29,UCL,2021,Manchester City,Chelsea,ENG,ENG,0,1,A,1,1
+2021-09-14,UCL,2122,Barcelona,Bayern Munich,ESP,GER,0,3,A,1,1
+2021-09-14,UCL,2122,Chelsea,EU:zenit st. petersburg (RUS),ENG,RUS,1,0,H,1,0
+2021-09-14,UCL,2122,EU:bsc young boys (SUI),Manchester United,SUI,ENG,2,1,H,0,1
+2021-09-14,UCL,2122,EU:dinamo kiev (UKR),EU:sl benfica (POR),UKR,POR,0,0,D,0,0
+2021-09-14,UCL,2122,EU:malmo ff (SWE),Juventus,SWE,ITA,0,3,A,0,1
+2021-09-14,UCL,2122,Lille,Wolfsburg,FRA,GER,0,0,D,1,1
+2021-09-14,UCL,2122,Sevilla,EU:rb salzburg (AUT),ESP,AUT,1,1,D,1,0
+2021-09-14,UCL,2122,Villarreal,Atalanta,ESP,ITA,2,2,D,1,1
+2021-09-15,UCL,2122,Atletico Madrid,EU:fc porto (POR),ESP,POR,0,0,D,1,0
+2021-09-15,UCL,2122,EU:besiktas (TUR),Dortmund,TUR,GER,1,2,A,0,1
+2021-09-15,UCL,2122,EU:club brugge kv (BEL),Paris Saint-Germain,BEL,FRA,1,1,D,0,1
+2021-09-15,UCL,2122,EU:fc sheriff (MDA),EU:shakhtar donetsk (UKR),MDA,UKR,2,0,H,0,0
+2021-09-15,UCL,2122,EU:sporting cp (POR),EU:afc ajax (NED),POR,NED,1,5,A,0,0
+2021-09-15,UCL,2122,Inter,Real Madrid,ITA,ESP,0,1,A,1,1
+2021-09-15,UCL,2122,Liverpool,Milan,ENG,ITA,3,2,H,1,1
+2021-09-15,UCL,2122,Manchester City,RB Leipzig,ENG,GER,6,3,H,1,1
+2021-09-15,UEL,2122,EU:spartak moskva (RUS),EU:legia warszawa (POL),RUS,POL,0,1,A,0,0
+2021-09-16,UEL,2122,Betis,EU:celtic fc (SCO),ESP,SCO,4,3,H,1,0
+2021-09-16,UEL,2122,EU:brndby if (DEN),EU:ac sparta praha (CZE),DEN,CZE,0,0,D,0,0
+2021-09-16,UEL,2122,EU:crvena zvezda (SRB),EU:sporting braga (POR),SRB,POR,2,1,H,0,0
+2021-09-16,UEL,2122,EU:dinamo zagreb (CRO),West Ham United,CRO,ENG,0,2,A,0,1
+2021-09-16,UEL,2122,EU:fc midtjylland (DEN),EU:pfc ludogorets razgrad (BUL),DEN,BUL,1,1,D,0,0
+2021-09-16,UEL,2122,EU:galatasaray (TUR),Lazio,TUR,ITA,1,0,H,0,1
+2021-09-16,UEL,2122,EU:lokomotiv moskva (RUS),Marseille,RUS,FRA,1,1,D,0,1
+2021-09-16,UEL,2122,EU:olympiakos piraeus (GRE),EU:royal antwerp fc (BEL),GRE,BEL,2,1,H,0,0
+2021-09-16,UEL,2122,EU:psv eindhoven (NED),Real Sociedad,NED,ESP,2,2,D,0,1
+2021-09-16,UEL,2122,EU:rangers fc (SCO),Lyon,SCO,FRA,0,2,A,0,1
+2021-09-16,UEL,2122,EU:rapid wien (AUT),EU:krc genk (BEL),AUT,BEL,0,1,A,0,0
+2021-09-16,UEL,2122,Eintracht Frankfurt,EU:fenerbahce (TUR),GER,TUR,1,1,D,1,0
+2021-09-16,UEL,2122,Leicester,Napoli,ENG,ITA,2,2,D,1,1
+2021-09-16,UEL,2122,Leverkusen,EU:ferencvarosi tc (HUN),GER,HUN,2,1,H,1,0
+2021-09-16,UEL,2122,Monaco,EU:sturm graz (AUT),FRA,AUT,1,0,H,1,0
+2021-09-28,UCL,2122,Dortmund,EU:sporting cp (POR),GER,POR,1,0,H,1,0
+2021-09-28,UCL,2122,EU:afc ajax (NED),EU:besiktas (TUR),NED,TUR,2,0,H,0,0
+2021-09-28,UCL,2122,EU:fc porto (POR),Liverpool,POR,ENG,1,5,A,0,1
+2021-09-28,UCL,2122,EU:shakhtar donetsk (UKR),Inter,UKR,ITA,0,0,D,0,1
+2021-09-28,UCL,2122,Milan,Atletico Madrid,ITA,ESP,1,2,A,1,1
+2021-09-28,UCL,2122,Paris Saint-Germain,Manchester City,FRA,ENG,2,0,H,1,1
+2021-09-28,UCL,2122,RB Leipzig,EU:club brugge kv (BEL),GER,BEL,1,2,A,1,0
+2021-09-28,UCL,2122,Real Madrid,EU:fc sheriff (MDA),ESP,MDA,1,2,A,1,0
+2021-09-29,UCL,2122,Atalanta,EU:bsc young boys (SUI),ITA,SUI,1,0,H,1,0
+2021-09-29,UCL,2122,Bayern Munich,EU:dinamo kiev (UKR),GER,UKR,5,0,H,1,0
+2021-09-29,UCL,2122,EU:rb salzburg (AUT),Lille,AUT,FRA,2,1,H,0,1
+2021-09-29,UCL,2122,EU:sl benfica (POR),Barcelona,POR,ESP,3,0,H,0,1
+2021-09-29,UCL,2122,EU:zenit st. petersburg (RUS),EU:malmo ff (SWE),RUS,SWE,4,0,H,0,0
+2021-09-29,UCL,2122,Juventus,Chelsea,ITA,ENG,1,0,H,1,1
+2021-09-29,UCL,2122,Manchester United,Villarreal,ENG,ESP,2,1,H,1,1
+2021-09-29,UCL,2122,Wolfsburg,Sevilla,GER,ESP,1,1,D,1,1
+2021-09-30,UEL,2122,EU:ac sparta praha (CZE),EU:rangers fc (SCO),CZE,SCO,1,0,H,0,0
+2021-09-30,UEL,2122,EU:celtic fc (SCO),Leverkusen,SCO,GER,0,4,A,0,1
+2021-09-30,UEL,2122,EU:fenerbahce (TUR),EU:olympiakos piraeus (GRE),TUR,GRE,0,3,A,0,0
+2021-09-30,UEL,2122,EU:ferencvarosi tc (HUN),Betis,HUN,ESP,1,3,A,0,1
+2021-09-30,UEL,2122,EU:krc genk (BEL),EU:dinamo zagreb (CRO),BEL,CRO,0,3,A,0,0
+2021-09-30,UEL,2122,EU:legia warszawa (POL),Leicester,POL,ENG,1,0,H,0,1
+2021-09-30,UEL,2122,EU:pfc ludogorets razgrad (BUL),EU:crvena zvezda (SRB),BUL,SRB,0,1,A,0,0
+2021-09-30,UEL,2122,EU:royal antwerp fc (BEL),Eintracht Frankfurt,BEL,GER,0,1,A,0,1
+2021-09-30,UEL,2122,EU:sporting braga (POR),EU:fc midtjylland (DEN),POR,DEN,3,1,H,0,0
+2021-09-30,UEL,2122,EU:sturm graz (AUT),EU:psv eindhoven (NED),AUT,NED,1,4,A,0,0
+2021-09-30,UEL,2122,Lazio,EU:lokomotiv moskva (RUS),ITA,RUS,2,0,H,1,0
+2021-09-30,UEL,2122,Lyon,EU:brndby if (DEN),FRA,DEN,3,0,H,1,0
+2021-09-30,UEL,2122,Marseille,EU:galatasaray (TUR),FRA,TUR,0,0,D,1,0
+2021-09-30,UEL,2122,Napoli,EU:spartak moskva (RUS),ITA,RUS,2,3,A,1,0
+2021-09-30,UEL,2122,Real Sociedad,Monaco,ESP,FRA,1,1,D,1,1
+2021-09-30,UEL,2122,West Ham United,EU:rapid wien (AUT),ENG,AUT,2,0,H,1,0
+2021-10-19,UCL,2122,Atletico Madrid,Liverpool,ESP,ENG,2,3,A,1,1
+2021-10-19,UCL,2122,EU:afc ajax (NED),Dortmund,NED,GER,4,0,H,0,1
+2021-10-19,UCL,2122,EU:besiktas (TUR),EU:sporting cp (POR),TUR,POR,1,4,A,0,0
+2021-10-19,UCL,2122,EU:club brugge kv (BEL),Manchester City,BEL,ENG,1,5,A,0,1
+2021-10-19,UCL,2122,EU:fc porto (POR),Milan,POR,ITA,1,0,H,0,1
+2021-10-19,UCL,2122,EU:shakhtar donetsk (UKR),Real Madrid,UKR,ESP,0,5,A,0,1
+2021-10-19,UCL,2122,Inter,EU:fc sheriff (MDA),ITA,MDA,3,1,H,1,0
+2021-10-19,UCL,2122,Paris Saint-Germain,RB Leipzig,FRA,GER,3,2,H,1,1
+2021-10-19,UEL,2122,EU:celtic fc (SCO),EU:ferencvarosi tc (HUN),SCO,HUN,2,0,H,0,0
+2021-10-20,UCL,2122,Barcelona,EU:dinamo kiev (UKR),ESP,UKR,1,0,H,1,0
+2021-10-20,UCL,2122,Chelsea,EU:malmo ff (SWE),ENG,SWE,4,0,H,1,0
+2021-10-20,UCL,2122,EU:bsc young boys (SUI),Villarreal,SUI,ESP,1,4,A,0,1
+2021-10-20,UCL,2122,EU:rb salzburg (AUT),Wolfsburg,AUT,GER,3,1,H,0,1
+2021-10-20,UCL,2122,EU:sl benfica (POR),Bayern Munich,POR,GER,0,4,A,0,1
+2021-10-20,UCL,2122,EU:zenit st. petersburg (RUS),Juventus,RUS,ITA,0,1,A,0,1
+2021-10-20,UCL,2122,Lille,Sevilla,FRA,ESP,0,0,D,1,1
+2021-10-20,UCL,2122,Manchester United,Atalanta,ENG,ITA,3,2,H,1,1
+2021-10-20,UEL,2122,EU:spartak moskva (RUS),Leicester,RUS,ENG,3,4,A,0,1
+2021-10-21,UEL,2122,Betis,Leverkusen,ESP,GER,1,1,D,1,1
+2021-10-21,UEL,2122,EU:ac sparta praha (CZE),Lyon,CZE,FRA,3,4,A,0,1
+2021-10-21,UEL,2122,EU:fc midtjylland (DEN),EU:crvena zvezda (SRB),DEN,SRB,1,1,D,0,0
+2021-10-21,UEL,2122,EU:fenerbahce (TUR),EU:royal antwerp fc (BEL),TUR,BEL,2,2,D,0,0
+2021-10-21,UEL,2122,EU:lokomotiv moskva (RUS),EU:galatasaray (TUR),RUS,TUR,0,1,A,0,0
+2021-10-21,UEL,2122,EU:pfc ludogorets razgrad (BUL),EU:sporting braga (POR),BUL,POR,0,1,A,0,0
+2021-10-21,UEL,2122,EU:psv eindhoven (NED),Monaco,NED,FRA,1,2,A,0,1
+2021-10-21,UEL,2122,EU:rangers fc (SCO),EU:brndby if (DEN),SCO,DEN,2,0,H,0,0
+2021-10-21,UEL,2122,EU:rapid wien (AUT),EU:dinamo zagreb (CRO),AUT,CRO,2,1,H,0,0
+2021-10-21,UEL,2122,EU:sturm graz (AUT),Real Sociedad,AUT,ESP,0,1,A,0,1
+2021-10-21,UEL,2122,Eintracht Frankfurt,EU:olympiakos piraeus (GRE),GER,GRE,3,1,H,1,0
+2021-10-21,UEL,2122,Lazio,Marseille,ITA,FRA,0,0,D,1,1
+2021-10-21,UEL,2122,Napoli,EU:legia warszawa (POL),ITA,POL,3,0,H,1,0
+2021-10-21,UEL,2122,West Ham United,EU:krc genk (BEL),ENG,BEL,3,0,H,1,0
+2021-11-02,UCL,2122,Atalanta,Manchester United,ITA,ENG,2,2,D,1,1
+2021-11-02,UCL,2122,Bayern Munich,EU:sl benfica (POR),GER,POR,5,2,H,1,0
+2021-11-02,UCL,2122,EU:dinamo kiev (UKR),Barcelona,UKR,ESP,0,1,A,0,1
+2021-11-02,UCL,2122,EU:malmo ff (SWE),Chelsea,SWE,ENG,0,1,A,0,1
+2021-11-02,UCL,2122,Juventus,EU:zenit st. petersburg (RUS),ITA,RUS,4,2,H,1,0
+2021-11-02,UCL,2122,Sevilla,Lille,ESP,FRA,1,2,A,1,1
+2021-11-02,UCL,2122,Villarreal,EU:bsc young boys (SUI),ESP,SUI,2,0,H,1,0
+2021-11-02,UCL,2122,Wolfsburg,EU:rb salzburg (AUT),GER,AUT,2,1,H,1,0
+2021-11-03,UCL,2122,Dortmund,EU:afc ajax (NED),GER,NED,1,3,A,1,0
+2021-11-03,UCL,2122,EU:fc sheriff (MDA),Inter,MDA,ITA,1,3,A,0,1
+2021-11-03,UCL,2122,EU:sporting cp (POR),EU:besiktas (TUR),POR,TUR,4,0,H,0,0
+2021-11-03,UCL,2122,Liverpool,Atletico Madrid,ENG,ESP,2,0,H,1,1
+2021-11-03,UCL,2122,Manchester City,EU:club brugge kv (BEL),ENG,BEL,4,1,H,1,0
+2021-11-03,UCL,2122,Milan,EU:fc porto (POR),ITA,POR,1,1,D,1,0
+2021-11-03,UCL,2122,RB Leipzig,Paris Saint-Germain,GER,FRA,2,2,D,1,1
+2021-11-03,UCL,2122,Real Madrid,EU:shakhtar donetsk (UKR),ESP,UKR,2,1,H,1,0
+2021-11-04,UEL,2122,EU:brndby if (DEN),EU:rangers fc (SCO),DEN,SCO,1,1,D,0,0
+2021-11-04,UEL,2122,EU:crvena zvezda (SRB),EU:fc midtjylland (DEN),SRB,DEN,0,1,A,0,0
+2021-11-04,UEL,2122,EU:dinamo zagreb (CRO),EU:rapid wien (AUT),CRO,AUT,3,1,H,0,0
+2021-11-04,UEL,2122,EU:ferencvarosi tc (HUN),EU:celtic fc (SCO),HUN,SCO,2,3,A,0,0
+2021-11-04,UEL,2122,EU:galatasaray (TUR),EU:lokomotiv moskva (RUS),TUR,RUS,1,1,D,0,0
+2021-11-04,UEL,2122,EU:krc genk (BEL),West Ham United,BEL,ENG,2,2,D,0,1
+2021-11-04,UEL,2122,EU:legia warszawa (POL),Napoli,POL,ITA,1,4,A,0,1
+2021-11-04,UEL,2122,EU:olympiakos piraeus (GRE),Eintracht Frankfurt,GRE,GER,1,2,A,0,1
+2021-11-04,UEL,2122,EU:royal antwerp fc (BEL),EU:fenerbahce (TUR),BEL,TUR,0,3,A,0,0
+2021-11-04,UEL,2122,EU:sporting braga (POR),EU:pfc ludogorets razgrad (BUL),POR,BUL,4,2,H,0,0
+2021-11-04,UEL,2122,Leicester,EU:spartak moskva (RUS),ENG,RUS,1,1,D,1,0
+2021-11-04,UEL,2122,Leverkusen,Betis,GER,ESP,4,0,H,1,1
+2021-11-04,UEL,2122,Lyon,EU:ac sparta praha (CZE),FRA,CZE,3,0,H,1,0
+2021-11-04,UEL,2122,Marseille,Lazio,FRA,ITA,2,2,D,1,1
+2021-11-04,UEL,2122,Monaco,EU:psv eindhoven (NED),FRA,NED,0,0,D,1,0
+2021-11-04,UEL,2122,Real Sociedad,EU:sturm graz (AUT),ESP,AUT,1,1,D,1,0
+2021-11-23,UCL,2122,Barcelona,EU:sl benfica (POR),ESP,POR,0,0,D,1,0
+2021-11-23,UCL,2122,Chelsea,Juventus,ENG,ITA,4,0,H,1,1
+2021-11-23,UCL,2122,EU:bsc young boys (SUI),Atalanta,SUI,ITA,3,3,D,0,1
+2021-11-23,UCL,2122,EU:dinamo kiev (UKR),Bayern Munich,UKR,GER,1,2,A,0,1
+2021-11-23,UCL,2122,EU:malmo ff (SWE),EU:zenit st. petersburg (RUS),SWE,RUS,1,1,D,0,0
+2021-11-23,UCL,2122,Lille,EU:rb salzburg (AUT),FRA,AUT,1,0,H,1,0
+2021-11-23,UCL,2122,Sevilla,Wolfsburg,ESP,GER,2,0,H,1,1
+2021-11-23,UCL,2122,Villarreal,Manchester United,ESP,ENG,0,2,A,1,1
+2021-11-24,UCL,2122,Atletico Madrid,Milan,ESP,ITA,0,1,A,1,1
+2021-11-24,UCL,2122,EU:besiktas (TUR),EU:afc ajax (NED),TUR,NED,1,2,A,0,0
+2021-11-24,UCL,2122,EU:club brugge kv (BEL),RB Leipzig,BEL,GER,0,5,A,0,1
+2021-11-24,UCL,2122,EU:fc sheriff (MDA),Real Madrid,MDA,ESP,0,3,A,0,1
+2021-11-24,UCL,2122,EU:sporting cp (POR),Dortmund,POR,GER,3,1,H,0,1
+2021-11-24,UCL,2122,Inter,EU:shakhtar donetsk (UKR),ITA,UKR,2,0,H,1,0
+2021-11-24,UCL,2122,Liverpool,EU:fc porto (POR),ENG,POR,2,0,H,1,0
+2021-11-24,UCL,2122,Manchester City,Paris Saint-Germain,ENG,FRA,2,1,H,1,1
+2021-11-24,UEL,2122,EU:spartak moskva (RUS),Napoli,RUS,ITA,2,1,H,0,1
+2021-11-25,UEL,2122,Betis,EU:ferencvarosi tc (HUN),ESP,HUN,2,0,H,1,0
+2021-11-25,UEL,2122,EU:brndby if (DEN),Lyon,DEN,FRA,1,3,A,0,1
+2021-11-25,UEL,2122,EU:crvena zvezda (SRB),EU:pfc ludogorets razgrad (BUL),SRB,BUL,1,0,H,0,0
+2021-11-25,UEL,2122,EU:dinamo zagreb (CRO),EU:krc genk (BEL),CRO,BEL,1,1,D,0,0
+2021-11-25,UEL,2122,EU:fc midtjylland (DEN),EU:sporting braga (POR),DEN,POR,3,2,H,0,0
+2021-11-25,UEL,2122,EU:galatasaray (TUR),Marseille,TUR,FRA,4,2,H,0,1
+2021-11-25,UEL,2122,EU:lokomotiv moskva (RUS),Lazio,RUS,ITA,0,3,A,0,1
+2021-11-25,UEL,2122,EU:olympiakos piraeus (GRE),EU:fenerbahce (TUR),GRE,TUR,1,0,H,0,0
+2021-11-25,UEL,2122,EU:psv eindhoven (NED),EU:sturm graz (AUT),NED,AUT,2,0,H,0,0
+2021-11-25,UEL,2122,EU:rangers fc (SCO),EU:ac sparta praha (CZE),SCO,CZE,2,0,H,0,0
+2021-11-25,UEL,2122,EU:rapid wien (AUT),West Ham United,AUT,ENG,0,2,A,0,1
+2021-11-25,UEL,2122,Eintracht Frankfurt,EU:royal antwerp fc (BEL),GER,BEL,2,2,D,1,0
+2021-11-25,UEL,2122,Leicester,EU:legia warszawa (POL),ENG,POL,3,1,H,1,0
+2021-11-25,UEL,2122,Leverkusen,EU:celtic fc (SCO),GER,SCO,3,2,H,1,0
+2021-11-25,UEL,2122,Monaco,Real Sociedad,FRA,ESP,2,1,H,1,1
+2021-12-07,UCL,2122,Dortmund,EU:besiktas (TUR),GER,TUR,5,0,H,1,0
+2021-12-07,UCL,2122,EU:afc ajax (NED),EU:sporting cp (POR),NED,POR,4,2,H,0,0
+2021-12-07,UCL,2122,EU:fc porto (POR),Atletico Madrid,POR,ESP,1,3,A,0,1
+2021-12-07,UCL,2122,EU:shakhtar donetsk (UKR),EU:fc sheriff (MDA),UKR,MDA,1,1,D,0,0
+2021-12-07,UCL,2122,Milan,Liverpool,ITA,ENG,1,2,A,1,1
+2021-12-07,UCL,2122,Paris Saint-Germain,EU:club brugge kv (BEL),FRA,BEL,4,1,H,1,0
+2021-12-07,UCL,2122,RB Leipzig,Manchester City,GER,ENG,2,1,H,1,1
+2021-12-07,UCL,2122,Real Madrid,Inter,ESP,ITA,2,0,H,1,1
+2021-12-08,UCL,2122,Bayern Munich,Barcelona,GER,ESP,3,0,H,1,1
+2021-12-08,UCL,2122,EU:rb salzburg (AUT),Sevilla,AUT,ESP,1,0,H,0,1
+2021-12-08,UCL,2122,EU:sl benfica (POR),EU:dinamo kiev (UKR),POR,UKR,2,0,H,0,0
+2021-12-08,UCL,2122,EU:zenit st. petersburg (RUS),Chelsea,RUS,ENG,3,3,D,0,1
+2021-12-08,UCL,2122,Juventus,EU:malmo ff (SWE),ITA,SWE,1,0,H,1,0
+2021-12-08,UCL,2122,Manchester United,EU:bsc young boys (SUI),ENG,SUI,1,1,D,1,0
+2021-12-08,UCL,2122,Wolfsburg,Lille,GER,FRA,1,3,A,1,1
+2021-12-09,UCL,2122,Atalanta,Villarreal,ITA,ESP,2,3,A,1,1
+2021-12-09,UEL,2122,EU:ac sparta praha (CZE),EU:brndby if (DEN),CZE,DEN,2,0,H,0,0
+2021-12-09,UEL,2122,EU:celtic fc (SCO),Betis,SCO,ESP,3,2,H,0,1
+2021-12-09,UEL,2122,EU:fenerbahce (TUR),Eintracht Frankfurt,TUR,GER,1,1,D,0,1
+2021-12-09,UEL,2122,EU:ferencvarosi tc (HUN),Leverkusen,HUN,GER,1,0,H,0,1
+2021-12-09,UEL,2122,EU:krc genk (BEL),EU:rapid wien (AUT),BEL,AUT,0,1,A,0,0
+2021-12-09,UEL,2122,EU:legia warszawa (POL),EU:spartak moskva (RUS),POL,RUS,0,1,A,0,0
+2021-12-09,UEL,2122,EU:pfc ludogorets razgrad (BUL),EU:fc midtjylland (DEN),BUL,DEN,0,0,D,0,0
+2021-12-09,UEL,2122,EU:royal antwerp fc (BEL),EU:olympiakos piraeus (GRE),BEL,GRE,1,0,H,0,0
+2021-12-09,UEL,2122,EU:sporting braga (POR),EU:crvena zvezda (SRB),POR,SRB,1,1,D,0,0
+2021-12-09,UEL,2122,EU:sturm graz (AUT),Monaco,AUT,FRA,1,1,D,0,1
+2021-12-09,UEL,2122,Lazio,EU:galatasaray (TUR),ITA,TUR,0,0,D,1,0
+2021-12-09,UEL,2122,Lyon,EU:rangers fc (SCO),FRA,SCO,1,1,D,1,0
+2021-12-09,UEL,2122,Marseille,EU:lokomotiv moskva (RUS),FRA,RUS,1,0,H,1,0
+2021-12-09,UEL,2122,Napoli,Leicester,ITA,ENG,3,2,H,1,1
+2021-12-09,UEL,2122,Real Sociedad,EU:psv eindhoven (NED),ESP,NED,3,0,H,1,0
+2021-12-09,UEL,2122,West Ham United,EU:dinamo zagreb (CRO),ENG,CRO,0,1,A,1,0
+2022-02-15,UCL,2122,EU:sporting cp (POR),Manchester City,POR,ENG,0,5,A,0,1
+2022-02-15,UCL,2122,Paris Saint-Germain,Real Madrid,FRA,ESP,1,0,H,1,1
+2022-02-16,UCL,2122,EU:rb salzburg (AUT),Bayern Munich,AUT,GER,1,1,D,0,1
+2022-02-16,UCL,2122,Inter,Liverpool,ITA,ENG,0,2,A,1,1
+2022-02-17,UEL,2122,Atalanta,EU:olympiakos piraeus (GRE),ITA,GRE,2,1,H,1,0
+2022-02-17,UEL,2122,Barcelona,Napoli,ESP,ITA,1,1,D,1,1
+2022-02-17,UEL,2122,Dortmund,EU:rangers fc (SCO),GER,SCO,2,4,A,1,0
+2022-02-17,UEL,2122,EU:fc porto (POR),Lazio,POR,ITA,2,1,H,0,1
+2022-02-17,UEL,2122,EU:fc sheriff (MDA),EU:sporting braga (POR),MDA,POR,2,0,H,0,0
+2022-02-17,UEL,2122,EU:zenit st. petersburg (RUS),Betis,RUS,ESP,2,3,A,0,1
+2022-02-17,UEL,2122,RB Leipzig,Real Sociedad,GER,ESP,2,2,D,1,1
+2022-02-17,UEL,2122,Sevilla,EU:dinamo zagreb (CRO),ESP,CRO,3,1,H,1,0
+2022-02-22,UCL,2122,Chelsea,Lille,ENG,FRA,2,0,H,1,1
+2022-02-22,UCL,2122,Villarreal,Juventus,ESP,ITA,1,1,D,1,1
+2022-02-23,UCL,2122,Atletico Madrid,Manchester United,ESP,ENG,1,1,D,1,1
+2022-02-23,UCL,2122,EU:sl benfica (POR),EU:afc ajax (NED),POR,NED,2,2,D,0,0
+2022-02-24,UEL,2122,Betis,EU:zenit st. petersburg (RUS),ESP,RUS,0,0,D,1,0
+2022-02-24,UEL,2122,EU:dinamo zagreb (CRO),Sevilla,CRO,ESP,1,0,H,0,1
+2022-02-24,UEL,2122,EU:olympiakos piraeus (GRE),Atalanta,GRE,ITA,0,3,A,0,1
+2022-02-24,UEL,2122,EU:rangers fc (SCO),Dortmund,SCO,GER,2,2,D,0,1
+2022-02-24,UEL,2122,EU:sporting braga (POR),EU:fc sheriff (MDA),POR,MDA,2,0,H,0,0
+2022-02-24,UEL,2122,Lazio,EU:fc porto (POR),ITA,POR,2,2,D,1,0
+2022-02-24,UEL,2122,Napoli,Barcelona,ITA,ESP,2,4,A,1,1
+2022-02-24,UEL,2122,Real Sociedad,RB Leipzig,ESP,GER,1,3,A,1,1
+2022-03-08,UCL,2122,Bayern Munich,EU:rb salzburg (AUT),GER,AUT,7,1,H,1,0
+2022-03-08,UCL,2122,Liverpool,Inter,ENG,ITA,0,1,A,1,1
+2022-03-09,UCL,2122,Manchester City,EU:sporting cp (POR),ENG,POR,0,0,D,1,0
+2022-03-09,UCL,2122,Real Madrid,Paris Saint-Germain,ESP,FRA,3,1,H,1,1
+2022-03-09,UEL,2122,Betis,Eintracht Frankfurt,ESP,GER,1,2,A,1,1
+2022-03-09,UEL,2122,EU:fc porto (POR),Lyon,POR,FRA,0,1,A,0,1
+2022-03-10,UEL,2122,Atalanta,Leverkusen,ITA,GER,3,2,H,1,1
+2022-03-10,UEL,2122,Barcelona,EU:galatasaray (TUR),ESP,TUR,0,0,D,1,0
+2022-03-10,UEL,2122,EU:rangers fc (SCO),EU:crvena zvezda (SRB),SCO,SRB,3,0,H,0,0
+2022-03-10,UEL,2122,EU:sporting braga (POR),Monaco,POR,FRA,2,0,H,0,1
+2022-03-10,UEL,2122,Sevilla,West Ham United,ESP,ENG,1,0,H,1,1
+2022-03-15,UCL,2122,EU:afc ajax (NED),EU:sl benfica (POR),NED,POR,0,1,A,0,0
+2022-03-15,UCL,2122,Manchester United,Atletico Madrid,ENG,ESP,0,1,A,1,1
+2022-03-16,UCL,2122,Juventus,Villarreal,ITA,ESP,0,3,A,1,1
+2022-03-16,UCL,2122,Lille,Chelsea,FRA,ENG,1,2,A,1,1
+2022-03-17,UEL,2122,EU:crvena zvezda (SRB),EU:rangers fc (SCO),SRB,SCO,2,1,H,0,0
+2022-03-17,UEL,2122,EU:galatasaray (TUR),Barcelona,TUR,ESP,1,2,A,0,1
+2022-03-17,UEL,2122,Eintracht Frankfurt,Betis,GER,ESP,1,1,D,1,1
+2022-03-17,UEL,2122,Leverkusen,Atalanta,GER,ITA,0,1,A,1,1
+2022-03-17,UEL,2122,Lyon,EU:fc porto (POR),FRA,POR,1,1,D,1,0
+2022-03-17,UEL,2122,Monaco,EU:sporting braga (POR),FRA,POR,1,1,D,1,0
+2022-03-17,UEL,2122,West Ham United,Sevilla,ENG,ESP,2,0,H,1,1
+2022-04-05,UCL,2122,EU:sl benfica (POR),Liverpool,POR,ENG,1,3,A,0,1
+2022-04-05,UCL,2122,Manchester City,Atletico Madrid,ENG,ESP,1,0,H,1,1
+2022-04-06,UCL,2122,Chelsea,Real Madrid,ENG,ESP,1,3,A,1,1
+2022-04-06,UCL,2122,Villarreal,Bayern Munich,ESP,GER,1,0,H,1,1
+2022-04-07,UEL,2122,EU:sporting braga (POR),EU:rangers fc (SCO),POR,SCO,1,0,H,0,0
+2022-04-07,UEL,2122,Eintracht Frankfurt,Barcelona,GER,ESP,1,1,D,1,1
+2022-04-07,UEL,2122,RB Leipzig,Atalanta,GER,ITA,1,1,D,1,1
+2022-04-07,UEL,2122,West Ham United,Lyon,ENG,FRA,1,1,D,1,1
+2022-04-12,UCL,2122,Bayern Munich,Villarreal,GER,ESP,1,1,D,1,1
+2022-04-12,UCL,2122,Real Madrid,Chelsea,ESP,ENG,2,3,A,1,1
+2022-04-13,UCL,2122,Atletico Madrid,Manchester City,ESP,ENG,0,0,D,1,1
+2022-04-13,UCL,2122,Liverpool,EU:sl benfica (POR),ENG,POR,3,3,D,1,0
+2022-04-14,UEL,2122,Atalanta,RB Leipzig,ITA,GER,0,2,A,1,1
+2022-04-14,UEL,2122,Barcelona,Eintracht Frankfurt,ESP,GER,2,3,A,1,1
+2022-04-14,UEL,2122,EU:rangers fc (SCO),EU:sporting braga (POR),SCO,POR,3,1,H,0,0
+2022-04-14,UEL,2122,Lyon,West Ham United,FRA,ENG,0,3,A,1,1
+2022-04-26,UCL,2122,Manchester City,Real Madrid,ENG,ESP,4,3,H,1,1
+2022-04-27,UCL,2122,Liverpool,Villarreal,ENG,ESP,2,0,H,1,1
+2022-04-28,UEL,2122,RB Leipzig,EU:rangers fc (SCO),GER,SCO,1,0,H,1,0
+2022-04-28,UEL,2122,West Ham United,Eintracht Frankfurt,ENG,GER,1,2,A,1,1
+2022-05-03,UCL,2122,Villarreal,Liverpool,ESP,ENG,2,3,A,1,1
+2022-05-04,UCL,2122,Real Madrid,Manchester City,ESP,ENG,3,1,H,1,1
+2022-05-05,UEL,2122,EU:rangers fc (SCO),RB Leipzig,SCO,GER,3,1,H,0,1
+2022-05-05,UEL,2122,Eintracht Frankfurt,West Ham United,GER,ENG,1,0,H,1,1
+2022-05-18,UEL,2122,Eintracht Frankfurt,EU:rangers fc (SCO),GER,SCO,1,1,D,1,0
+2022-05-28,UCL,2122,Liverpool,Real Madrid,ENG,ESP,0,1,A,1,1
+2022-09-06,UCL,2223,Dortmund,EU:fc kbenhavn (DEN),GER,DEN,3,0,H,1,0
+2022-09-06,UCL,2223,EU:celtic fc (SCO),Real Madrid,SCO,ESP,0,3,A,0,1
+2022-09-06,UCL,2223,EU:dinamo zagreb (CRO),Chelsea,CRO,ENG,1,0,H,0,1
+2022-09-06,UCL,2223,EU:rb salzburg (AUT),Milan,AUT,ITA,1,1,D,0,1
+2022-09-06,UCL,2223,EU:sl benfica (POR),EU:maccabi haifa (ISR),POR,ISR,2,0,H,0,0
+2022-09-06,UCL,2223,Paris Saint-Germain,Juventus,FRA,ITA,2,1,H,1,1
+2022-09-06,UCL,2223,RB Leipzig,EU:shakhtar donetsk (UKR),GER,UKR,1,4,A,1,0
+2022-09-06,UCL,2223,Sevilla,Manchester City,ESP,ENG,0,4,A,1,1
+2022-09-07,UCL,2223,Atletico Madrid,EU:fc porto (POR),ESP,POR,2,1,H,1,0
+2022-09-07,UCL,2223,Barcelona,EU:viktoria plzen (CZE),ESP,CZE,5,1,H,1,0
+2022-09-07,UCL,2223,EU:afc ajax (NED),EU:rangers fc (SCO),NED,SCO,4,0,H,0,0
+2022-09-07,UCL,2223,EU:club brugge kv (BEL),Leverkusen,BEL,GER,1,0,H,0,1
+2022-09-07,UCL,2223,Eintracht Frankfurt,EU:sporting cp (POR),GER,POR,0,3,A,1,0
+2022-09-07,UCL,2223,Inter,Bayern Munich,ITA,GER,0,2,A,1,1
+2022-09-07,UCL,2223,Napoli,Liverpool,ITA,ENG,4,1,H,1,1
+2022-09-07,UCL,2223,Tottenham Hotspur,Marseille,ENG,FRA,2,0,H,1,1
+2022-09-08,UEL,2223,EU:aek larnaca (CYP),Rennes,CYP,FRA,1,2,A,0,1
+2022-09-08,UEL,2223,EU:crvena zvezda (SRB),Monaco,SRB,FRA,0,1,A,0,1
+2022-09-08,UEL,2223,EU:fc zurich (SUI),Arsenal,SUI,ENG,1,2,A,0,1
+2022-09-08,UEL,2223,EU:fenerbahce (TUR),EU:dinamo kiev (UKR),TUR,UKR,2,1,H,0,0
+2022-09-08,UEL,2223,EU:ferencvarosi tc (HUN),EU:trabzonspor (TUR),HUN,TUR,3,2,H,0,0
+2022-09-08,UEL,2223,EU:hjk helsinki (FIN),Betis,FIN,ESP,0,2,A,0,1
+2022-09-08,UEL,2223,EU:malmo ff (SWE),EU:sporting braga (POR),SWE,POR,0,2,A,0,0
+2022-09-08,UEL,2223,EU:omonia nikosia (CYP),EU:fc sheriff (MDA),CYP,MDA,0,3,A,0,0
+2022-09-08,UEL,2223,EU:pfc ludogorets razgrad (BUL),Roma,BUL,ITA,2,1,H,0,1
+2022-09-08,UEL,2223,EU:psv eindhoven (NED),EU:fk bod/glimt (NOR),NED,NOR,1,1,D,0,0
+2022-09-08,UEL,2223,EU:sturm graz (AUT),EU:fc midtjylland (DEN),AUT,DEN,1,0,H,0,0
+2022-09-08,UEL,2223,Freiburg,EU:qarabag fk (AZE),GER,AZE,2,1,H,1,0
+2022-09-08,UEL,2223,Lazio,EU:feyenoord (NED),ITA,NED,4,2,H,1,0
+2022-09-08,UEL,2223,Manchester United,Real Sociedad,ENG,ESP,0,1,A,1,1
+2022-09-08,UEL,2223,Nantes,EU:olympiakos piraeus (GRE),FRA,GRE,2,1,H,1,0
+2022-09-08,UEL,2223,Union Berlin,EU:union saint-gilloise (BEL),GER,BEL,0,1,A,1,0
+2022-09-13,UCL,2223,Bayern Munich,Barcelona,GER,ESP,2,0,H,1,1
+2022-09-13,UCL,2223,EU:fc porto (POR),EU:club brugge kv (BEL),POR,BEL,0,4,A,0,0
+2022-09-13,UCL,2223,EU:sporting cp (POR),Tottenham Hotspur,POR,ENG,2,0,H,0,1
+2022-09-13,UCL,2223,EU:viktoria plzen (CZE),Inter,CZE,ITA,0,2,A,0,1
+2022-09-13,UCL,2223,Leverkusen,Atletico Madrid,GER,ESP,2,0,H,1,1
+2022-09-13,UCL,2223,Liverpool,EU:afc ajax (NED),ENG,NED,2,1,H,1,0
+2022-09-13,UCL,2223,Marseille,Eintracht Frankfurt,FRA,GER,0,1,A,1,1
+2022-09-14,UCL,2223,Chelsea,EU:rb salzburg (AUT),ENG,AUT,1,1,D,1,0
+2022-09-14,UCL,2223,EU:fc kbenhavn (DEN),Sevilla,DEN,ESP,0,0,D,0,1
+2022-09-14,UCL,2223,EU:maccabi haifa (ISR),Paris Saint-Germain,ISR,FRA,1,3,A,0,1
+2022-09-14,UCL,2223,EU:rangers fc (SCO),Napoli,SCO,ITA,0,3,A,0,1
+2022-09-14,UCL,2223,EU:shakhtar donetsk (UKR),EU:celtic fc (SCO),UKR,SCO,1,1,D,0,0
+2022-09-14,UCL,2223,Juventus,EU:sl benfica (POR),ITA,POR,1,2,A,1,0
+2022-09-14,UCL,2223,Manchester City,Dortmund,ENG,GER,2,1,H,1,1
+2022-09-14,UCL,2223,Milan,EU:dinamo zagreb (CRO),ITA,CRO,3,1,H,1,0
+2022-09-14,UCL,2223,Real Madrid,RB Leipzig,ESP,GER,2,0,H,1,1
+2022-09-15,UEL,2223,Betis,EU:pfc ludogorets razgrad (BUL),ESP,BUL,3,2,H,1,0
+2022-09-15,UEL,2223,EU:dinamo kiev (UKR),EU:aek larnaca (CYP),UKR,CYP,0,1,A,0,0
+2022-09-15,UEL,2223,EU:fc midtjylland (DEN),Lazio,DEN,ITA,5,1,H,0,1
+2022-09-15,UEL,2223,EU:fc sheriff (MDA),Manchester United,MDA,ENG,0,2,A,0,1
+2022-09-15,UEL,2223,EU:feyenoord (NED),EU:sturm graz (AUT),NED,AUT,6,0,H,0,0
+2022-09-15,UEL,2223,EU:fk bod/glimt (NOR),EU:fc zurich (SUI),NOR,SUI,2,1,H,0,0
+2022-09-15,UEL,2223,EU:olympiakos piraeus (GRE),Freiburg,GRE,GER,0,3,A,0,1
+2022-09-15,UEL,2223,EU:qarabag fk (AZE),Nantes,AZE,FRA,3,0,H,0,1
+2022-09-15,UEL,2223,EU:sporting braga (POR),Union Berlin,POR,GER,1,0,H,0,1
+2022-09-15,UEL,2223,EU:trabzonspor (TUR),EU:crvena zvezda (SRB),TUR,SRB,2,1,H,0,0
+2022-09-15,UEL,2223,EU:union saint-gilloise (BEL),EU:malmo ff (SWE),BEL,SWE,3,2,H,0,0
+2022-09-15,UEL,2223,Monaco,EU:ferencvarosi tc (HUN),FRA,HUN,0,1,A,1,0
+2022-09-15,UEL,2223,Real Sociedad,EU:omonia nikosia (CYP),ESP,CYP,2,1,H,1,0
+2022-09-15,UEL,2223,Rennes,EU:fenerbahce (TUR),FRA,TUR,2,2,D,1,0
+2022-09-15,UEL,2223,Roma,EU:hjk helsinki (FIN),ITA,FIN,3,0,H,1,0
+2022-10-04,UCL,2223,Bayern Munich,EU:viktoria plzen (CZE),GER,CZE,5,0,H,1,0
+2022-10-04,UCL,2223,EU:afc ajax (NED),Napoli,NED,ITA,1,6,A,0,1
+2022-10-04,UCL,2223,EU:club brugge kv (BEL),Atletico Madrid,BEL,ESP,2,0,H,0,1
+2022-10-04,UCL,2223,EU:fc porto (POR),Leverkusen,POR,GER,2,0,H,0,1
+2022-10-04,UCL,2223,Eintracht Frankfurt,Tottenham Hotspur,GER,ENG,0,0,D,1,1
+2022-10-04,UCL,2223,Inter,Barcelona,ITA,ESP,1,0,H,1,1
+2022-10-04,UCL,2223,Liverpool,EU:rangers fc (SCO),ENG,SCO,2,0,H,1,0
+2022-10-04,UCL,2223,Marseille,EU:sporting cp (POR),FRA,POR,4,1,H,1,0
+2022-10-05,UCL,2223,Chelsea,Milan,ENG,ITA,3,0,H,1,1
+2022-10-05,UCL,2223,EU:rb salzburg (AUT),EU:dinamo zagreb (CRO),AUT,CRO,1,0,H,0,0
+2022-10-05,UCL,2223,EU:sl benfica (POR),Paris Saint-Germain,POR,FRA,1,1,D,0,1
+2022-10-05,UCL,2223,Juventus,EU:maccabi haifa (ISR),ITA,ISR,3,1,H,1,0
+2022-10-05,UCL,2223,Manchester City,EU:fc kbenhavn (DEN),ENG,DEN,5,0,H,1,0
+2022-10-05,UCL,2223,RB Leipzig,EU:celtic fc (SCO),GER,SCO,3,1,H,1,0
+2022-10-05,UCL,2223,Real Madrid,EU:shakhtar donetsk (UKR),ESP,UKR,2,1,H,1,0
+2022-10-05,UCL,2223,Sevilla,Dortmund,ESP,GER,1,4,A,1,1
+2022-10-06,UEL,2223,Arsenal,EU:fk bod/glimt (NOR),ENG,NOR,3,0,H,1,0
+2022-10-06,UEL,2223,EU:crvena zvezda (SRB),EU:ferencvarosi tc (HUN),SRB,HUN,4,1,H,0,0
+2022-10-06,UEL,2223,EU:fc midtjylland (DEN),EU:feyenoord (NED),DEN,NED,2,2,D,0,0
+2022-10-06,UEL,2223,EU:fc sheriff (MDA),Real Sociedad,MDA,ESP,0,2,A,0,1
+2022-10-06,UEL,2223,EU:fc zurich (SUI),EU:psv eindhoven (NED),SUI,NED,1,5,A,0,0
+2022-10-06,UEL,2223,EU:fenerbahce (TUR),EU:aek larnaca (CYP),TUR,CYP,2,0,H,0,0
+2022-10-06,UEL,2223,EU:hjk helsinki (FIN),EU:pfc ludogorets razgrad (BUL),FIN,BUL,1,1,D,0,0
+2022-10-06,UEL,2223,EU:malmo ff (SWE),Union Berlin,SWE,GER,0,1,A,0,1
+2022-10-06,UEL,2223,EU:olympiakos piraeus (GRE),EU:qarabag fk (AZE),GRE,AZE,0,3,A,0,0
+2022-10-06,UEL,2223,EU:omonia nikosia (CYP),Manchester United,CYP,ENG,2,3,A,0,1
+2022-10-06,UEL,2223,EU:sporting braga (POR),EU:union saint-gilloise (BEL),POR,BEL,1,2,A,0,0
+2022-10-06,UEL,2223,EU:sturm graz (AUT),Lazio,AUT,ITA,0,0,D,0,1
+2022-10-06,UEL,2223,Freiburg,Nantes,GER,FRA,2,0,H,1,1
+2022-10-06,UEL,2223,Monaco,EU:trabzonspor (TUR),FRA,TUR,3,1,H,1,0
+2022-10-06,UEL,2223,Rennes,EU:dinamo kiev (UKR),FRA,UKR,2,1,H,1,0
+2022-10-06,UEL,2223,Roma,Betis,ITA,ESP,1,2,A,1,1
+2022-10-11,UCL,2223,Dortmund,Sevilla,GER,ESP,1,1,D,1,1
+2022-10-11,UCL,2223,EU:celtic fc (SCO),RB Leipzig,SCO,GER,0,2,A,0,1
+2022-10-11,UCL,2223,EU:dinamo zagreb (CRO),EU:rb salzburg (AUT),CRO,AUT,1,1,D,0,0
+2022-10-11,UCL,2223,EU:fc kbenhavn (DEN),Manchester City,DEN,ENG,0,0,D,0,1
+2022-10-11,UCL,2223,EU:maccabi haifa (ISR),Juventus,ISR,ITA,2,0,H,0,1
+2022-10-11,UCL,2223,EU:shakhtar donetsk (UKR),Real Madrid,UKR,ESP,1,1,D,0,1
+2022-10-11,UCL,2223,Milan,Chelsea,ITA,ENG,0,2,A,1,1
+2022-10-11,UCL,2223,Paris Saint-Germain,EU:sl benfica (POR),FRA,POR,1,1,D,1,0
+2022-10-12,UCL,2223,Atletico Madrid,EU:club brugge kv (BEL),ESP,BEL,0,0,D,1,0
+2022-10-12,UCL,2223,Barcelona,Inter,ESP,ITA,3,3,D,1,1
+2022-10-12,UCL,2223,EU:rangers fc (SCO),Liverpool,SCO,ENG,1,7,A,0,1
+2022-10-12,UCL,2223,EU:sporting cp (POR),Marseille,POR,FRA,0,2,A,0,1
+2022-10-12,UCL,2223,EU:viktoria plzen (CZE),Bayern Munich,CZE,GER,2,4,A,0,1
+2022-10-12,UCL,2223,Leverkusen,EU:fc porto (POR),GER,POR,0,3,A,1,0
+2022-10-12,UCL,2223,Napoli,EU:afc ajax (NED),ITA,NED,4,2,H,1,0
+2022-10-12,UCL,2223,Tottenham Hotspur,Eintracht Frankfurt,ENG,GER,3,2,H,1,1
+2022-10-13,UEL,2223,Betis,Roma,ESP,ITA,1,1,D,1,1
+2022-10-13,UEL,2223,EU:aek larnaca (CYP),EU:fenerbahce (TUR),CYP,TUR,1,2,A,0,0
+2022-10-13,UEL,2223,EU:dinamo kiev (UKR),Rennes,UKR,FRA,0,1,A,0,1
+2022-10-13,UEL,2223,EU:ferencvarosi tc (HUN),EU:crvena zvezda (SRB),HUN,SRB,2,1,H,0,0
+2022-10-13,UEL,2223,EU:feyenoord (NED),EU:fc midtjylland (DEN),NED,DEN,2,2,D,0,0
+2022-10-13,UEL,2223,EU:fk bod/glimt (NOR),Arsenal,NOR,ENG,0,1,A,0,1
+2022-10-13,UEL,2223,EU:pfc ludogorets razgrad (BUL),EU:hjk helsinki (FIN),BUL,FIN,2,0,H,0,0
+2022-10-13,UEL,2223,EU:psv eindhoven (NED),EU:fc zurich (SUI),NED,SUI,5,0,H,0,0
+2022-10-13,UEL,2223,EU:qarabag fk (AZE),EU:olympiakos piraeus (GRE),AZE,GRE,0,0,D,0,0
+2022-10-13,UEL,2223,EU:trabzonspor (TUR),Monaco,TUR,FRA,4,0,H,0,1
+2022-10-13,UEL,2223,EU:union saint-gilloise (BEL),EU:sporting braga (POR),BEL,POR,3,3,D,0,0
+2022-10-13,UEL,2223,Lazio,EU:sturm graz (AUT),ITA,AUT,2,2,D,1,0
+2022-10-13,UEL,2223,Manchester United,EU:omonia nikosia (CYP),ENG,CYP,1,0,H,1,0
+2022-10-13,UEL,2223,Nantes,Freiburg,FRA,GER,0,4,A,1,1
+2022-10-13,UEL,2223,Real Sociedad,EU:fc sheriff (MDA),ESP,MDA,3,0,H,1,0
+2022-10-13,UEL,2223,Union Berlin,EU:malmo ff (SWE),GER,SWE,1,0,H,1,0
+2022-10-20,UEL,2223,Arsenal,EU:psv eindhoven (NED),ENG,NED,1,0,H,1,0
+2022-10-25,UCL,2223,Dortmund,Manchester City,GER,ENG,0,0,D,1,1
+2022-10-25,UCL,2223,EU:celtic fc (SCO),EU:shakhtar donetsk (UKR),SCO,UKR,1,1,D,0,0
+2022-10-25,UCL,2223,EU:dinamo zagreb (CRO),Milan,CRO,ITA,0,4,A,0,1
+2022-10-25,UCL,2223,EU:rb salzburg (AUT),Chelsea,AUT,ENG,1,2,A,0,1
+2022-10-25,UCL,2223,EU:sl benfica (POR),Juventus,POR,ITA,4,3,H,0,1
+2022-10-25,UCL,2223,Paris Saint-Germain,EU:maccabi haifa (ISR),FRA,ISR,7,2,H,1,0
+2022-10-25,UCL,2223,RB Leipzig,Real Madrid,GER,ESP,3,2,H,1,1
+2022-10-25,UCL,2223,Sevilla,EU:fc kbenhavn (DEN),ESP,DEN,3,0,H,1,0
+2022-10-26,UCL,2223,Atletico Madrid,Leverkusen,ESP,GER,2,2,D,1,1
+2022-10-26,UCL,2223,Barcelona,Bayern Munich,ESP,GER,0,3,A,1,1
+2022-10-26,UCL,2223,EU:afc ajax (NED),Liverpool,NED,ENG,0,3,A,0,1
+2022-10-26,UCL,2223,EU:club brugge kv (BEL),EU:fc porto (POR),BEL,POR,0,4,A,0,0
+2022-10-26,UCL,2223,Eintracht Frankfurt,Marseille,GER,FRA,2,1,H,1,1
+2022-10-26,UCL,2223,Inter,EU:viktoria plzen (CZE),ITA,CZE,4,0,H,1,0
+2022-10-26,UCL,2223,Napoli,EU:rangers fc (SCO),ITA,SCO,3,0,H,1,0
+2022-10-26,UCL,2223,Tottenham Hotspur,EU:sporting cp (POR),ENG,POR,1,1,D,1,0
+2022-10-27,UEL,2223,EU:aek larnaca (CYP),EU:dinamo kiev (UKR),CYP,UKR,3,3,D,0,0
+2022-10-27,UEL,2223,EU:crvena zvezda (SRB),EU:trabzonspor (TUR),SRB,TUR,2,1,H,0,0
+2022-10-27,UEL,2223,EU:fc zurich (SUI),EU:fk bod/glimt (NOR),SUI,NOR,2,1,H,0,0
+2022-10-27,UEL,2223,EU:fenerbahce (TUR),Rennes,TUR,FRA,3,3,D,0,1
+2022-10-27,UEL,2223,EU:ferencvarosi tc (HUN),Monaco,HUN,FRA,1,1,D,0,1
+2022-10-27,UEL,2223,EU:hjk helsinki (FIN),Roma,FIN,ITA,1,2,A,0,1
+2022-10-27,UEL,2223,EU:malmo ff (SWE),EU:union saint-gilloise (BEL),SWE,BEL,0,2,A,0,0
+2022-10-27,UEL,2223,EU:omonia nikosia (CYP),Real Sociedad,CYP,ESP,0,2,A,0,1
+2022-10-27,UEL,2223,EU:pfc ludogorets razgrad (BUL),Betis,BUL,ESP,0,1,A,0,1
+2022-10-27,UEL,2223,EU:psv eindhoven (NED),Arsenal,NED,ENG,2,0,H,0,1
+2022-10-27,UEL,2223,EU:sturm graz (AUT),EU:feyenoord (NED),AUT,NED,1,0,H,0,0
+2022-10-27,UEL,2223,Freiburg,EU:olympiakos piraeus (GRE),GER,GRE,1,1,D,1,0
+2022-10-27,UEL,2223,Lazio,EU:fc midtjylland (DEN),ITA,DEN,2,1,H,1,0
+2022-10-27,UEL,2223,Manchester United,EU:fc sheriff (MDA),ENG,MDA,3,0,H,1,0
+2022-10-27,UEL,2223,Nantes,EU:qarabag fk (AZE),FRA,AZE,2,1,H,1,0
+2022-10-27,UEL,2223,Union Berlin,EU:sporting braga (POR),GER,POR,1,0,H,1,0
+2022-11-01,UCL,2223,Bayern Munich,Inter,GER,ITA,2,0,H,1,1
+2022-11-01,UCL,2223,EU:fc porto (POR),Atletico Madrid,POR,ESP,2,1,H,0,1
+2022-11-01,UCL,2223,EU:rangers fc (SCO),EU:afc ajax (NED),SCO,NED,1,3,A,0,0
+2022-11-01,UCL,2223,EU:sporting cp (POR),Eintracht Frankfurt,POR,GER,1,2,A,0,1
+2022-11-01,UCL,2223,EU:viktoria plzen (CZE),Barcelona,CZE,ESP,2,4,A,0,1
+2022-11-01,UCL,2223,Leverkusen,EU:club brugge kv (BEL),GER,BEL,0,0,D,1,0
+2022-11-01,UCL,2223,Liverpool,Napoli,ENG,ITA,2,0,H,1,1
+2022-11-01,UCL,2223,Marseille,Tottenham Hotspur,FRA,ENG,1,2,A,1,1
+2022-11-02,UCL,2223,Chelsea,EU:dinamo zagreb (CRO),ENG,CRO,2,1,H,1,0
+2022-11-02,UCL,2223,EU:fc kbenhavn (DEN),Dortmund,DEN,GER,1,1,D,0,1
+2022-11-02,UCL,2223,EU:maccabi haifa (ISR),EU:sl benfica (POR),ISR,POR,1,6,A,0,0
+2022-11-02,UCL,2223,EU:shakhtar donetsk (UKR),RB Leipzig,UKR,GER,0,4,A,0,1
+2022-11-02,UCL,2223,Juventus,Paris Saint-Germain,ITA,FRA,1,2,A,1,1
+2022-11-02,UCL,2223,Manchester City,Sevilla,ENG,ESP,3,1,H,1,1
+2022-11-02,UCL,2223,Milan,EU:rb salzburg (AUT),ITA,AUT,4,0,H,1,0
+2022-11-02,UCL,2223,Real Madrid,EU:celtic fc (SCO),ESP,SCO,5,1,H,1,0
+2022-11-03,UEL,2223,Arsenal,EU:fc zurich (SUI),ENG,SUI,1,0,H,1,0
+2022-11-03,UEL,2223,Betis,EU:hjk helsinki (FIN),ESP,FIN,3,0,H,1,0
+2022-11-03,UEL,2223,EU:dinamo kiev (UKR),EU:fenerbahce (TUR),UKR,TUR,0,2,A,0,0
+2022-11-03,UEL,2223,EU:fc midtjylland (DEN),EU:sturm graz (AUT),DEN,AUT,2,0,H,0,0
+2022-11-03,UEL,2223,EU:fc sheriff (MDA),EU:omonia nikosia (CYP),MDA,CYP,1,0,H,0,0
+2022-11-03,UEL,2223,EU:feyenoord (NED),Lazio,NED,ITA,1,0,H,0,1
+2022-11-03,UEL,2223,EU:fk bod/glimt (NOR),EU:psv eindhoven (NED),NOR,NED,1,2,A,0,0
+2022-11-03,UEL,2223,EU:olympiakos piraeus (GRE),Nantes,GRE,FRA,0,2,A,0,1
+2022-11-03,UEL,2223,EU:qarabag fk (AZE),Freiburg,AZE,GER,1,1,D,0,1
+2022-11-03,UEL,2223,EU:sporting braga (POR),EU:malmo ff (SWE),POR,SWE,2,1,H,0,0
+2022-11-03,UEL,2223,EU:trabzonspor (TUR),EU:ferencvarosi tc (HUN),TUR,HUN,1,0,H,0,0
+2022-11-03,UEL,2223,EU:union saint-gilloise (BEL),Union Berlin,BEL,GER,0,1,A,0,1
+2022-11-03,UEL,2223,Monaco,EU:crvena zvezda (SRB),FRA,SRB,4,1,H,1,0
+2022-11-03,UEL,2223,Real Sociedad,Manchester United,ESP,ENG,0,1,A,1,1
+2022-11-03,UEL,2223,Rennes,EU:aek larnaca (CYP),FRA,CYP,1,1,D,1,0
+2022-11-03,UEL,2223,Roma,EU:pfc ludogorets razgrad (BUL),ITA,BUL,3,1,H,1,0
+2023-02-14,UCL,2223,Milan,Tottenham Hotspur,ITA,ENG,1,0,H,1,1
+2023-02-14,UCL,2223,Paris Saint-Germain,Bayern Munich,FRA,GER,0,1,A,1,1
+2023-02-15,UCL,2223,Dortmund,Chelsea,GER,ENG,1,0,H,1,1
+2023-02-15,UCL,2223,EU:club brugge kv (BEL),EU:sl benfica (POR),BEL,POR,0,2,A,0,0
+2023-02-16,UEL,2223,Barcelona,Manchester United,ESP,ENG,2,2,D,1,1
+2023-02-16,UEL,2223,EU:afc ajax (NED),Union Berlin,NED,GER,0,0,D,0,1
+2023-02-16,UEL,2223,EU:rb salzburg (AUT),Roma,AUT,ITA,1,0,H,0,1
+2023-02-16,UEL,2223,EU:shakhtar donetsk (UKR),Rennes,UKR,FRA,2,1,H,0,1
+2023-02-16,UEL,2223,EU:sporting cp (POR),EU:fc midtjylland (DEN),POR,DEN,1,1,D,0,0
+2023-02-16,UEL,2223,Juventus,Nantes,ITA,FRA,1,1,D,1,1
+2023-02-16,UEL,2223,Leverkusen,Monaco,GER,FRA,2,3,A,1,1
+2023-02-16,UEL,2223,Sevilla,EU:psv eindhoven (NED),ESP,NED,3,0,H,1,0
+2023-02-21,UCL,2223,Eintracht Frankfurt,Napoli,GER,ITA,0,2,A,1,1
+2023-02-21,UCL,2223,Liverpool,Real Madrid,ENG,ESP,2,5,A,1,1
+2023-02-22,UCL,2223,Inter,EU:fc porto (POR),ITA,POR,1,0,H,1,0
+2023-02-22,UCL,2223,RB Leipzig,Manchester City,GER,ENG,1,1,D,1,1
+2023-02-23,UEL,2223,EU:fc midtjylland (DEN),EU:sporting cp (POR),DEN,POR,0,4,A,0,0
+2023-02-23,UEL,2223,EU:psv eindhoven (NED),Sevilla,NED,ESP,2,0,H,0,1
+2023-02-23,UEL,2223,Manchester United,Barcelona,ENG,ESP,2,1,H,1,1
+2023-02-23,UEL,2223,Monaco,Leverkusen,FRA,GER,2,3,A,1,1
+2023-02-23,UEL,2223,Nantes,Juventus,FRA,ITA,0,3,A,1,1
+2023-02-23,UEL,2223,Rennes,EU:shakhtar donetsk (UKR),FRA,UKR,2,1,H,1,0
+2023-02-23,UEL,2223,Roma,EU:rb salzburg (AUT),ITA,AUT,2,0,H,1,0
+2023-02-23,UEL,2223,Union Berlin,EU:afc ajax (NED),GER,NED,3,1,H,1,0
+2023-03-07,UCL,2223,Chelsea,Dortmund,ENG,GER,2,0,H,1,1
+2023-03-07,UCL,2223,EU:sl benfica (POR),EU:club brugge kv (BEL),POR,BEL,5,1,H,0,0
+2023-03-08,UCL,2223,Bayern Munich,Paris Saint-Germain,GER,FRA,2,0,H,1,1
+2023-03-08,UCL,2223,Tottenham Hotspur,Milan,ENG,ITA,0,0,D,1,1
+2023-03-09,UEL,2223,EU:shakhtar donetsk (UKR),EU:feyenoord (NED),UKR,NED,1,1,D,0,0
+2023-03-09,UEL,2223,EU:sporting cp (POR),Arsenal,POR,ENG,2,2,D,0,1
+2023-03-09,UEL,2223,Juventus,Freiburg,ITA,GER,1,0,H,1,1
+2023-03-09,UEL,2223,Leverkusen,EU:ferencvarosi tc (HUN),GER,HUN,2,0,H,1,0
+2023-03-09,UEL,2223,Manchester United,Betis,ENG,ESP,4,1,H,1,1
+2023-03-09,UEL,2223,Roma,Real Sociedad,ITA,ESP,2,0,H,1,1
+2023-03-09,UEL,2223,Sevilla,EU:fenerbahce (TUR),ESP,TUR,2,0,H,1,0
+2023-03-09,UEL,2223,Union Berlin,EU:union saint-gilloise (BEL),GER,BEL,3,3,D,1,0
+2023-03-14,UCL,2223,EU:fc porto (POR),Inter,POR,ITA,0,0,D,0,1
+2023-03-14,UCL,2223,Manchester City,RB Leipzig,ENG,GER,7,0,H,1,1
+2023-03-15,UCL,2223,Napoli,Eintracht Frankfurt,ITA,GER,3,0,H,1,1
+2023-03-15,UCL,2223,Real Madrid,Liverpool,ESP,ENG,1,0,H,1,1
+2023-03-16,UEL,2223,Arsenal,EU:sporting cp (POR),ENG,POR,1,1,D,1,0
+2023-03-16,UEL,2223,Betis,Manchester United,ESP,ENG,0,1,A,1,1
+2023-03-16,UEL,2223,EU:fenerbahce (TUR),Sevilla,TUR,ESP,1,0,H,0,1
+2023-03-16,UEL,2223,EU:ferencvarosi tc (HUN),Leverkusen,HUN,GER,0,2,A,0,1
+2023-03-16,UEL,2223,EU:feyenoord (NED),EU:shakhtar donetsk (UKR),NED,UKR,7,1,H,0,0
+2023-03-16,UEL,2223,EU:union saint-gilloise (BEL),Union Berlin,BEL,GER,3,0,H,0,1
+2023-03-16,UEL,2223,Freiburg,Juventus,GER,ITA,0,2,A,1,1
+2023-03-16,UEL,2223,Real Sociedad,Roma,ESP,ITA,0,0,D,1,1
+2023-04-11,UCL,2223,EU:sl benfica (POR),Inter,POR,ITA,0,2,A,0,1
+2023-04-11,UCL,2223,Manchester City,Bayern Munich,ENG,GER,3,0,H,1,1
+2023-04-12,UCL,2223,Milan,Napoli,ITA,ITA,1,0,H,1,1
+2023-04-12,UCL,2223,Real Madrid,Chelsea,ESP,ENG,2,0,H,1,1
+2023-04-13,UEL,2223,EU:feyenoord (NED),Roma,NED,ITA,1,0,H,0,1
+2023-04-13,UEL,2223,Juventus,EU:sporting cp (POR),ITA,POR,1,0,H,1,0
+2023-04-13,UEL,2223,Leverkusen,EU:union saint-gilloise (BEL),GER,BEL,1,1,D,1,0
+2023-04-13,UEL,2223,Manchester United,Sevilla,ENG,ESP,2,2,D,1,1
+2023-04-18,UCL,2223,Chelsea,Real Madrid,ENG,ESP,0,2,A,1,1
+2023-04-18,UCL,2223,Napoli,Milan,ITA,ITA,1,1,D,1,1
+2023-04-19,UCL,2223,Bayern Munich,Manchester City,GER,ENG,1,1,D,1,1
+2023-04-19,UCL,2223,Inter,EU:sl benfica (POR),ITA,POR,3,3,D,1,0
+2023-04-20,UEL,2223,EU:sporting cp (POR),Juventus,POR,ITA,1,1,D,0,1
+2023-04-20,UEL,2223,EU:union saint-gilloise (BEL),Leverkusen,BEL,GER,1,4,A,0,1
+2023-04-20,UEL,2223,Roma,EU:feyenoord (NED),ITA,NED,4,1,H,1,0
+2023-04-20,UEL,2223,Sevilla,Manchester United,ESP,ENG,3,0,H,1,1
+2023-05-09,UCL,2223,Real Madrid,Manchester City,ESP,ENG,1,1,D,1,1
+2023-05-10,UCL,2223,Milan,Inter,ITA,ITA,0,2,A,1,1
+2023-05-11,UEL,2223,Juventus,Sevilla,ITA,ESP,1,1,D,1,1
+2023-05-11,UEL,2223,Roma,Leverkusen,ITA,GER,1,0,H,1,1
+2023-05-16,UCL,2223,Inter,Milan,ITA,ITA,1,0,H,1,1
+2023-05-17,UCL,2223,Manchester City,Real Madrid,ENG,ESP,4,0,H,1,1
+2023-05-18,UEL,2223,Leverkusen,Roma,GER,ITA,0,0,D,1,1
+2023-05-18,UEL,2223,Sevilla,Juventus,ESP,ITA,2,1,H,1,1
+2023-05-31,UEL,2223,Sevilla,Roma,ESP,ITA,1,1,D,1,1
+2023-06-10,UCL,2223,Manchester City,Inter,ENG,ITA,1,0,H,1,1
+2023-09-19,UCL,2324,Barcelona,EU:royal antwerp fc (BEL),ESP,BEL,5,0,H,1,0
+2023-09-19,UCL,2324,EU:bsc young boys (SUI),RB Leipzig,SUI,GER,1,3,A,0,1
+2023-09-19,UCL,2324,EU:feyenoord rotterdam (NED),EU:celtic fc (SCO),NED,SCO,2,0,H,0,0
+2023-09-19,UCL,2324,EU:fk shakhtar donetsk (UKR),EU:fc porto (POR),UKR,POR,1,3,A,0,0
+2023-09-19,UCL,2324,Lazio,Atletico Madrid,ITA,ESP,1,1,D,1,1
+2023-09-19,UCL,2324,Manchester City,EU:fk crvena zvezda (SRB),ENG,SRB,3,1,H,1,0
+2023-09-19,UCL,2324,Milan,Newcastle United,ITA,ENG,0,0,D,1,1
+2023-09-19,UCL,2324,Paris Saint-Germain,Dortmund,FRA,GER,2,0,H,1,1
+2023-09-20,UCL,2324,Arsenal,EU:psv (NED),ENG,NED,4,0,H,1,0
+2023-09-20,UCL,2324,Bayern Munich,Manchester United,GER,ENG,4,3,H,1,1
+2023-09-20,UCL,2324,EU:galatasaray sk (TUR),EU:fc kbenhavn (DEN),TUR,DEN,2,2,D,0,0
+2023-09-20,UCL,2324,EU:sport lisboa e benfica (POR),EU:fc red bull salzburg (AUT),POR,AUT,0,2,A,0,0
+2023-09-20,UCL,2324,EU:sporting clube de braga (POR),Napoli,POR,ITA,1,2,A,0,1
+2023-09-20,UCL,2324,Real Madrid,Union Berlin,ESP,GER,1,0,H,1,1
+2023-09-20,UCL,2324,Real Sociedad,Inter,ESP,ITA,1,1,D,1,1
+2023-09-20,UCL,2324,Sevilla,Lens,ESP,FRA,1,1,D,1,1
+2023-09-21,UEL,2324,Atalanta,EU:rakow czestochowa (POL),ITA,POL,2,0,H,1,0
+2023-09-21,UEL,2324,Brighton,EU:aek athen (GRE),ENG,GRE,2,3,A,1,0
+2023-09-21,UEL,2324,EU:ac sparta praha (CZE),EU:aris limassol (CYP),CZE,CYP,3,2,H,0,0
+2023-09-21,UEL,2324,EU:afc ajax (NED),Marseille,NED,FRA,3,3,D,0,1
+2023-09-21,UEL,2324,EU:fc sheriff (MDA),Roma,MDA,ITA,1,2,A,0,1
+2023-09-21,UEL,2324,EU:lask (AUT),Liverpool,AUT,ENG,1,3,A,0,1
+2023-09-21,UEL,2324,EU:olympiakos piraeus (GRE),Freiburg,GRE,GER,2,3,A,0,1
+2023-09-21,UEL,2324,EU:panathinaikos (GRE),Villarreal,GRE,ESP,2,0,H,0,1
+2023-09-21,UEL,2324,EU:qarabag fk (AZE),EU:molde fk (NOR),AZE,NOR,1,0,H,0,0
+2023-09-21,UEL,2324,EU:rangers fc (SCO),Betis,SCO,ESP,1,0,H,0,1
+2023-09-21,UEL,2324,EU:servette fc (SUI),EU:slavia praha (CZE),SUI,CZE,0,2,A,0,0
+2023-09-21,UEL,2324,EU:sturm graz (AUT),EU:sporting cp (POR),AUT,POR,1,2,A,0,0
+2023-09-21,UEL,2324,EU:union saint-gilloise (BEL),Toulouse,BEL,FRA,1,1,D,0,1
+2023-09-21,UEL,2324,Leverkusen,EU:bk hacken (SWE),GER,SWE,4,0,H,1,0
+2023-09-21,UEL,2324,Rennes,EU:maccabi haifa (ISR),FRA,ISR,3,0,H,1,0
+2023-09-21,UEL,2324,West Ham United,EU:tsc backa topola (SRB),ENG,SRB,3,1,H,1,0
+2023-10-03,UCL,2324,EU:fc kbenhavn (DEN),Bayern Munich,DEN,GER,1,2,A,0,1
+2023-10-03,UCL,2324,EU:fc red bull salzburg (AUT),Real Sociedad,AUT,ESP,0,2,A,0,1
+2023-10-03,UCL,2324,EU:psv (NED),Sevilla,NED,ESP,2,2,D,0,1
+2023-10-03,UCL,2324,Inter,EU:sport lisboa e benfica (POR),ITA,POR,1,0,H,1,0
+2023-10-03,UCL,2324,Lens,Arsenal,FRA,ENG,2,1,H,1,1
+2023-10-03,UCL,2324,Manchester United,EU:galatasaray sk (TUR),ENG,TUR,2,3,A,1,0
+2023-10-03,UCL,2324,Napoli,Real Madrid,ITA,ESP,2,3,A,1,1
+2023-10-03,UCL,2324,Union Berlin,EU:sporting clube de braga (POR),GER,POR,2,3,A,1,0
+2023-10-04,UCL,2324,Atletico Madrid,EU:feyenoord rotterdam (NED),ESP,NED,3,2,H,1,0
+2023-10-04,UCL,2324,Dortmund,Milan,GER,ITA,0,0,D,1,1
+2023-10-04,UCL,2324,EU:celtic fc (SCO),Lazio,SCO,ITA,1,2,A,0,1
+2023-10-04,UCL,2324,EU:fc porto (POR),Barcelona,POR,ESP,0,1,A,0,1
+2023-10-04,UCL,2324,EU:fk crvena zvezda (SRB),EU:bsc young boys (SUI),SRB,SUI,2,2,D,0,0
+2023-10-04,UCL,2324,EU:royal antwerp fc (BEL),EU:fk shakhtar donetsk (UKR),BEL,UKR,2,3,A,0,0
+2023-10-04,UCL,2324,Newcastle United,Paris Saint-Germain,ENG,FRA,4,1,H,1,1
+2023-10-04,UCL,2324,RB Leipzig,Manchester City,GER,ENG,1,3,A,1,1
+2023-10-05,UEL,2324,Betis,EU:ac sparta praha (CZE),ESP,CZE,2,1,H,1,0
+2023-10-05,UEL,2324,EU:aek athen (GRE),EU:afc ajax (NED),GRE,NED,1,1,D,0,0
+2023-10-05,UEL,2324,EU:aris limassol (CYP),EU:rangers fc (SCO),CYP,SCO,2,1,H,0,0
+2023-10-05,UEL,2324,EU:bk hacken (SWE),EU:qarabag fk (AZE),SWE,AZE,0,1,A,0,0
+2023-10-05,UEL,2324,EU:maccabi haifa (ISR),EU:panathinaikos (GRE),ISR,GRE,0,0,D,0,0
+2023-10-05,UEL,2324,EU:molde fk (NOR),Leverkusen,NOR,GER,1,2,A,0,1
+2023-10-05,UEL,2324,EU:rakow czestochowa (POL),EU:sturm graz (AUT),POL,AUT,0,1,A,0,0
+2023-10-05,UEL,2324,EU:slavia praha (CZE),EU:fc sheriff (MDA),CZE,MDA,6,0,H,0,0
+2023-10-05,UEL,2324,EU:sporting cp (POR),Atalanta,POR,ITA,1,2,A,0,1
+2023-10-05,UEL,2324,EU:tsc backa topola (SRB),EU:olympiakos piraeus (GRE),SRB,GRE,2,2,D,0,0
+2023-10-05,UEL,2324,Freiburg,West Ham United,GER,ENG,1,2,A,1,1
+2023-10-05,UEL,2324,Liverpool,EU:union saint-gilloise (BEL),ENG,BEL,2,0,H,1,0
+2023-10-05,UEL,2324,Marseille,Brighton,FRA,ENG,2,2,D,1,1
+2023-10-05,UEL,2324,Roma,EU:servette fc (SUI),ITA,SUI,4,0,H,1,0
+2023-10-05,UEL,2324,Toulouse,EU:lask (AUT),FRA,AUT,1,0,H,1,0
+2023-10-05,UEL,2324,Villarreal,Rennes,ESP,FRA,1,0,H,1,1
+2023-10-24,UCL,2324,EU:galatasaray sk (TUR),Bayern Munich,TUR,GER,1,3,A,0,1
+2023-10-24,UCL,2324,EU:sport lisboa e benfica (POR),Real Sociedad,POR,ESP,0,1,A,0,1
+2023-10-24,UCL,2324,EU:sporting clube de braga (POR),Real Madrid,POR,ESP,1,2,A,0,1
+2023-10-24,UCL,2324,Inter,EU:fc red bull salzburg (AUT),ITA,AUT,2,1,H,1,0
+2023-10-24,UCL,2324,Lens,EU:psv (NED),FRA,NED,1,1,D,1,0
+2023-10-24,UCL,2324,Manchester United,EU:fc kbenhavn (DEN),ENG,DEN,1,0,H,1,0
+2023-10-24,UCL,2324,Sevilla,Arsenal,ESP,ENG,1,2,A,1,1
+2023-10-24,UCL,2324,Union Berlin,Napoli,GER,ITA,0,1,A,1,1
+2023-10-25,UCL,2324,Barcelona,EU:fk shakhtar donetsk (UKR),ESP,UKR,2,1,H,1,0
+2023-10-25,UCL,2324,EU:bsc young boys (SUI),Manchester City,SUI,ENG,1,3,A,0,1
+2023-10-25,UCL,2324,EU:celtic fc (SCO),Atletico Madrid,SCO,ESP,2,2,D,0,1
+2023-10-25,UCL,2324,EU:feyenoord rotterdam (NED),Lazio,NED,ITA,3,1,H,0,1
+2023-10-25,UCL,2324,EU:royal antwerp fc (BEL),EU:fc porto (POR),BEL,POR,1,4,A,0,0
+2023-10-25,UCL,2324,Newcastle United,Dortmund,ENG,GER,0,1,A,1,1
+2023-10-25,UCL,2324,Paris Saint-Germain,Milan,FRA,ITA,3,0,H,1,1
+2023-10-25,UCL,2324,RB Leipzig,EU:fk crvena zvezda (SRB),GER,SRB,3,1,H,1,0
+2023-10-26,UEL,2324,Brighton,EU:afc ajax (NED),ENG,NED,2,0,H,1,0
+2023-10-26,UEL,2324,EU:ac sparta praha (CZE),EU:rangers fc (SCO),CZE,SCO,0,0,D,0,0
+2023-10-26,UEL,2324,EU:aris limassol (CYP),Betis,CYP,ESP,0,1,A,0,1
+2023-10-26,UEL,2324,EU:fc sheriff (MDA),EU:servette fc (SUI),MDA,SUI,1,1,D,0,0
+2023-10-26,UEL,2324,EU:molde fk (NOR),EU:bk hacken (SWE),NOR,SWE,5,1,H,0,0
+2023-10-26,UEL,2324,EU:olympiakos piraeus (GRE),West Ham United,GRE,ENG,2,1,H,0,1
+2023-10-26,UEL,2324,EU:panathinaikos (GRE),Rennes,GRE,FRA,1,2,A,0,1
+2023-10-26,UEL,2324,EU:rakow czestochowa (POL),EU:sporting cp (POR),POL,POR,1,1,D,0,0
+2023-10-26,UEL,2324,EU:sturm graz (AUT),Atalanta,AUT,ITA,2,2,D,0,1
+2023-10-26,UEL,2324,EU:tsc backa topola (SRB),Freiburg,SRB,GER,1,3,A,0,1
+2023-10-26,UEL,2324,EU:union saint-gilloise (BEL),EU:lask (AUT),BEL,AUT,2,1,H,0,0
+2023-10-26,UEL,2324,Leverkusen,EU:qarabag fk (AZE),GER,AZE,5,1,H,1,0
+2023-10-26,UEL,2324,Liverpool,Toulouse,ENG,FRA,5,1,H,1,1
+2023-10-26,UEL,2324,Marseille,EU:aek athen (GRE),FRA,GRE,3,1,H,1,0
+2023-10-26,UEL,2324,Roma,EU:slavia praha (CZE),ITA,CZE,2,0,H,1,0
+2023-11-07,UCL,2324,Atletico Madrid,EU:celtic fc (SCO),ESP,SCO,6,0,H,1,0
+2023-11-07,UCL,2324,Dortmund,Newcastle United,GER,ENG,2,0,H,1,1
+2023-11-07,UCL,2324,EU:fc porto (POR),EU:royal antwerp fc (BEL),POR,BEL,2,0,H,0,0
+2023-11-07,UCL,2324,EU:fk crvena zvezda (SRB),RB Leipzig,SRB,GER,1,2,A,0,1
+2023-11-07,UCL,2324,EU:fk shakhtar donetsk (UKR),Barcelona,UKR,ESP,1,0,H,0,1
+2023-11-07,UCL,2324,Lazio,EU:feyenoord rotterdam (NED),ITA,NED,1,0,H,1,0
+2023-11-07,UCL,2324,Manchester City,EU:bsc young boys (SUI),ENG,SUI,3,0,H,1,0
+2023-11-07,UCL,2324,Milan,Paris Saint-Germain,ITA,FRA,2,1,H,1,1
+2023-11-08,UCL,2324,Arsenal,Sevilla,ENG,ESP,2,0,H,1,1
+2023-11-08,UCL,2324,Bayern Munich,EU:galatasaray sk (TUR),GER,TUR,2,1,H,1,0
+2023-11-08,UCL,2324,EU:fc kbenhavn (DEN),Manchester United,DEN,ENG,4,3,H,0,1
+2023-11-08,UCL,2324,EU:fc red bull salzburg (AUT),Inter,AUT,ITA,0,1,A,0,1
+2023-11-08,UCL,2324,EU:psv (NED),Lens,NED,FRA,1,0,H,0,1
+2023-11-08,UCL,2324,Napoli,Union Berlin,ITA,GER,1,1,D,1,1
+2023-11-08,UCL,2324,Real Madrid,EU:sporting clube de braga (POR),ESP,POR,3,0,H,1,0
+2023-11-08,UCL,2324,Real Sociedad,EU:sport lisboa e benfica (POR),ESP,POR,3,1,H,1,0
+2023-11-09,UEL,2324,Atalanta,EU:sturm graz (AUT),ITA,AUT,1,0,H,1,0
+2023-11-09,UEL,2324,Betis,EU:aris limassol (CYP),ESP,CYP,4,1,H,1,0
+2023-11-09,UEL,2324,EU:aek athen (GRE),Marseille,GRE,FRA,0,2,A,0,1
+2023-11-09,UEL,2324,EU:afc ajax (NED),Brighton,NED,ENG,0,2,A,0,1
+2023-11-09,UEL,2324,EU:bk hacken (SWE),EU:molde fk (NOR),SWE,NOR,1,3,A,0,0
+2023-11-09,UEL,2324,EU:lask (AUT),EU:union saint-gilloise (BEL),AUT,BEL,3,0,H,0,0
+2023-11-09,UEL,2324,EU:maccabi haifa (ISR),Villarreal,ISR,ESP,1,2,A,0,1
+2023-11-09,UEL,2324,EU:qarabag fk (AZE),Leverkusen,AZE,GER,0,1,A,0,1
+2023-11-09,UEL,2324,EU:rangers fc (SCO),EU:ac sparta praha (CZE),SCO,CZE,2,1,H,0,0
+2023-11-09,UEL,2324,EU:servette fc (SUI),EU:fc sheriff (MDA),SUI,MDA,2,1,H,0,0
+2023-11-09,UEL,2324,EU:slavia praha (CZE),Roma,CZE,ITA,2,0,H,0,1
+2023-11-09,UEL,2324,EU:sporting cp (POR),EU:rakow czestochowa (POL),POR,POL,2,1,H,0,0
+2023-11-09,UEL,2324,Freiburg,EU:tsc backa topola (SRB),GER,SRB,5,0,H,1,0
+2023-11-09,UEL,2324,Rennes,EU:panathinaikos (GRE),FRA,GRE,3,1,H,1,0
+2023-11-09,UEL,2324,Toulouse,Liverpool,FRA,ENG,3,2,H,1,1
+2023-11-09,UEL,2324,West Ham United,EU:olympiakos piraeus (GRE),ENG,GRE,1,0,H,1,0
+2023-11-28,UCL,2324,Barcelona,EU:fc porto (POR),ESP,POR,2,1,H,1,0
+2023-11-28,UCL,2324,EU:bsc young boys (SUI),EU:fk crvena zvezda (SRB),SUI,SRB,2,0,H,0,0
+2023-11-28,UCL,2324,EU:feyenoord rotterdam (NED),Atletico Madrid,NED,ESP,1,3,A,0,1
+2023-11-28,UCL,2324,EU:fk shakhtar donetsk (UKR),EU:royal antwerp fc (BEL),UKR,BEL,1,0,H,0,0
+2023-11-28,UCL,2324,Lazio,EU:celtic fc (SCO),ITA,SCO,2,0,H,1,0
+2023-11-28,UCL,2324,Manchester City,RB Leipzig,ENG,GER,3,2,H,1,1
+2023-11-28,UCL,2324,Milan,Dortmund,ITA,GER,1,3,A,1,1
+2023-11-28,UCL,2324,Paris Saint-Germain,Newcastle United,FRA,ENG,1,1,D,1,1
+2023-11-29,UCL,2324,Arsenal,Lens,ENG,FRA,6,0,H,1,1
+2023-11-29,UCL,2324,Bayern Munich,EU:fc kbenhavn (DEN),GER,DEN,0,0,D,1,0
+2023-11-29,UCL,2324,EU:galatasaray sk (TUR),Manchester United,TUR,ENG,3,3,D,0,1
+2023-11-29,UCL,2324,EU:sport lisboa e benfica (POR),Inter,POR,ITA,3,3,D,0,1
+2023-11-29,UCL,2324,EU:sporting clube de braga (POR),Union Berlin,POR,GER,1,1,D,0,1
+2023-11-29,UCL,2324,Real Madrid,Napoli,ESP,ITA,4,2,H,1,1
+2023-11-29,UCL,2324,Real Sociedad,EU:fc red bull salzburg (AUT),ESP,AUT,0,0,D,1,0
+2023-11-29,UCL,2324,Sevilla,EU:psv (NED),ESP,NED,2,3,A,1,0
+2023-11-30,UEL,2324,Atalanta,EU:sporting cp (POR),ITA,POR,1,1,D,1,0
+2023-11-30,UEL,2324,EU:ac sparta praha (CZE),Betis,CZE,ESP,1,0,H,0,1
+2023-11-30,UEL,2324,EU:aek athen (GRE),Brighton,GRE,ENG,0,1,A,0,1
+2023-11-30,UEL,2324,EU:bk hacken (SWE),Leverkusen,SWE,GER,0,2,A,0,1
+2023-11-30,UEL,2324,EU:fc sheriff (MDA),EU:slavia praha (CZE),MDA,CZE,2,3,A,0,0
+2023-11-30,UEL,2324,EU:maccabi haifa (ISR),Rennes,ISR,FRA,0,3,A,0,1
+2023-11-30,UEL,2324,EU:molde fk (NOR),EU:qarabag fk (AZE),NOR,AZE,2,2,D,0,0
+2023-11-30,UEL,2324,EU:rangers fc (SCO),EU:aris limassol (CYP),SCO,CYP,1,1,D,0,0
+2023-11-30,UEL,2324,EU:servette fc (SUI),Roma,SUI,ITA,1,1,D,0,1
+2023-11-30,UEL,2324,EU:sturm graz (AUT),EU:rakow czestochowa (POL),AUT,POL,0,1,A,0,0
+2023-11-30,UEL,2324,EU:tsc backa topola (SRB),West Ham United,SRB,ENG,0,1,A,0,1
+2023-11-30,UEL,2324,Freiburg,EU:olympiakos piraeus (GRE),GER,GRE,5,0,H,1,0
+2023-11-30,UEL,2324,Liverpool,EU:lask (AUT),ENG,AUT,4,0,H,1,0
+2023-11-30,UEL,2324,Marseille,EU:afc ajax (NED),FRA,NED,4,3,H,1,0
+2023-11-30,UEL,2324,Toulouse,EU:union saint-gilloise (BEL),FRA,BEL,0,0,D,1,0
+2023-11-30,UEL,2324,Villarreal,EU:panathinaikos (GRE),ESP,GRE,3,2,H,1,0
+2023-12-06,UEL,2324,Villarreal,EU:maccabi haifa (ISR),ESP,ISR,0,0,D,1,0
+2023-12-12,UCL,2324,EU:fc kbenhavn (DEN),EU:galatasaray sk (TUR),DEN,TUR,1,0,H,0,0
+2023-12-12,UCL,2324,EU:fc red bull salzburg (AUT),EU:sport lisboa e benfica (POR),AUT,POR,1,3,A,0,0
+2023-12-12,UCL,2324,EU:psv (NED),Arsenal,NED,ENG,1,1,D,0,1
+2023-12-12,UCL,2324,Inter,Real Sociedad,ITA,ESP,0,0,D,1,1
+2023-12-12,UCL,2324,Lens,Sevilla,FRA,ESP,2,1,H,1,1
+2023-12-12,UCL,2324,Manchester United,Bayern Munich,ENG,GER,0,1,A,1,1
+2023-12-12,UCL,2324,Napoli,EU:sporting clube de braga (POR),ITA,POR,2,0,H,1,0
+2023-12-12,UCL,2324,Union Berlin,Real Madrid,GER,ESP,2,3,A,1,1
+2023-12-13,UCL,2324,Atletico Madrid,Lazio,ESP,ITA,2,0,H,1,1
+2023-12-13,UCL,2324,Dortmund,Paris Saint-Germain,GER,FRA,1,1,D,1,1
+2023-12-13,UCL,2324,EU:celtic fc (SCO),EU:feyenoord rotterdam (NED),SCO,NED,2,1,H,0,0
+2023-12-13,UCL,2324,EU:fc porto (POR),EU:fk shakhtar donetsk (UKR),POR,UKR,5,3,H,0,0
+2023-12-13,UCL,2324,EU:fk crvena zvezda (SRB),Manchester City,SRB,ENG,2,3,A,0,1
+2023-12-13,UCL,2324,EU:royal antwerp fc (BEL),Barcelona,BEL,ESP,3,2,H,0,1
+2023-12-13,UCL,2324,Newcastle United,Milan,ENG,ITA,1,2,A,1,1
+2023-12-13,UCL,2324,RB Leipzig,EU:bsc young boys (SUI),GER,SUI,2,1,H,1,0
+2023-12-14,UEL,2324,Betis,EU:rangers fc (SCO),ESP,SCO,2,3,A,1,0
+2023-12-14,UEL,2324,Brighton,Marseille,ENG,FRA,1,0,H,1,1
+2023-12-14,UEL,2324,EU:afc ajax (NED),EU:aek athen (GRE),NED,GRE,3,1,H,0,0
+2023-12-14,UEL,2324,EU:aris limassol (CYP),EU:ac sparta praha (CZE),CYP,CZE,1,3,A,0,0
+2023-12-14,UEL,2324,EU:lask (AUT),Toulouse,AUT,FRA,1,2,A,0,1
+2023-12-14,UEL,2324,EU:olympiakos piraeus (GRE),EU:tsc backa topola (SRB),GRE,SRB,5,2,H,0,0
+2023-12-14,UEL,2324,EU:panathinaikos (GRE),EU:maccabi haifa (ISR),GRE,ISR,1,2,A,0,0
+2023-12-14,UEL,2324,EU:qarabag fk (AZE),EU:bk hacken (SWE),AZE,SWE,2,1,H,0,0
+2023-12-14,UEL,2324,EU:rakow czestochowa (POL),Atalanta,POL,ITA,0,4,A,0,1
+2023-12-14,UEL,2324,EU:slavia praha (CZE),EU:servette fc (SUI),CZE,SUI,4,0,H,0,0
+2023-12-14,UEL,2324,EU:sporting cp (POR),EU:sturm graz (AUT),POR,AUT,3,0,H,0,0
+2023-12-14,UEL,2324,EU:union saint-gilloise (BEL),Liverpool,BEL,ENG,2,1,H,0,1
+2023-12-14,UEL,2324,Leverkusen,EU:molde fk (NOR),GER,NOR,5,1,H,1,0
+2023-12-14,UEL,2324,Rennes,Villarreal,FRA,ESP,2,3,A,1,1
+2023-12-14,UEL,2324,Roma,EU:fc sheriff (MDA),ITA,MDA,3,0,H,1,0
+2023-12-14,UEL,2324,West Ham United,Freiburg,ENG,GER,2,0,H,1,1
+2024-02-13,UCL,2324,EU:fc kbenhavn (DEN),Manchester City,DEN,ENG,1,3,A,0,1
+2024-02-13,UCL,2324,RB Leipzig,Real Madrid,GER,ESP,0,1,A,1,1
+2024-02-14,UCL,2324,Lazio,Bayern Munich,ITA,GER,1,0,H,1,1
+2024-02-14,UCL,2324,Paris Saint-Germain,Real Sociedad,FRA,ESP,2,0,H,1,1
+2024-02-15,UEL,2324,EU:bsc young boys (SUI),EU:sporting cp (POR),SUI,POR,1,3,A,0,0
+2024-02-15,UEL,2324,EU:feyenoord (NED),Roma,NED,ITA,1,1,D,0,1
+2024-02-15,UEL,2324,EU:galatasaray (TUR),EU:ac sparta praha (CZE),TUR,CZE,3,2,H,0,0
+2024-02-15,UEL,2324,EU:shakhtar donetsk (UKR),Marseille,UKR,FRA,2,2,D,0,1
+2024-02-15,UEL,2324,EU:sl benfica (POR),Toulouse,POR,FRA,2,1,H,0,1
+2024-02-15,UEL,2324,EU:sporting braga (POR),EU:qarabag fk (AZE),POR,AZE,2,4,A,0,0
+2024-02-15,UEL,2324,Lens,Freiburg,FRA,GER,0,0,D,1,1
+2024-02-15,UEL,2324,Milan,Rennes,ITA,FRA,3,0,H,1,1
+2024-02-20,UCL,2324,EU:psv (NED),Dortmund,NED,GER,1,1,D,0,1
+2024-02-20,UCL,2324,Inter,Atletico Madrid,ITA,ESP,1,0,H,1,1
+2024-02-21,UCL,2324,EU:fc porto (POR),Arsenal,POR,ENG,1,0,H,0,1
+2024-02-21,UCL,2324,Napoli,Barcelona,ITA,ESP,1,1,D,1,1
+2024-02-22,UEL,2324,EU:ac sparta praha (CZE),EU:galatasaray (TUR),CZE,TUR,4,1,H,0,0
+2024-02-22,UEL,2324,EU:qarabag fk (AZE),EU:sporting braga (POR),AZE,POR,2,3,A,0,0
+2024-02-22,UEL,2324,EU:sporting cp (POR),EU:bsc young boys (SUI),POR,SUI,1,1,D,0,0
+2024-02-22,UEL,2324,Freiburg,Lens,GER,FRA,3,2,H,1,1
+2024-02-22,UEL,2324,Marseille,EU:shakhtar donetsk (UKR),FRA,UKR,3,1,H,1,0
+2024-02-22,UEL,2324,Rennes,Milan,FRA,ITA,3,2,H,1,1
+2024-02-22,UEL,2324,Roma,EU:feyenoord (NED),ITA,NED,1,1,D,1,0
+2024-02-22,UEL,2324,Toulouse,EU:sl benfica (POR),FRA,POR,0,0,D,1,0
+2024-03-05,UCL,2324,Bayern Munich,Lazio,GER,ITA,3,0,H,1,1
+2024-03-05,UCL,2324,Real Sociedad,Paris Saint-Germain,ESP,FRA,1,2,A,1,1
+2024-03-06,UCL,2324,Manchester City,EU:fc kbenhavn (DEN),ENG,DEN,3,1,H,1,0
+2024-03-06,UCL,2324,Real Madrid,RB Leipzig,ESP,GER,1,1,D,1,1
+2024-03-06,UEL,2324,EU:sporting cp (POR),Atalanta,POR,ITA,1,1,D,0,1
+2024-03-07,UEL,2324,EU:ac sparta praha (CZE),Liverpool,CZE,ENG,1,5,A,0,1
+2024-03-07,UEL,2324,EU:qarabag fk (AZE),Leverkusen,AZE,GER,2,2,D,0,1
+2024-03-07,UEL,2324,EU:sl benfica (POR),EU:rangers fc (SCO),POR,SCO,2,2,D,0,0
+2024-03-07,UEL,2324,Freiburg,West Ham United,GER,ENG,1,0,H,1,1
+2024-03-07,UEL,2324,Marseille,Villarreal,FRA,ESP,4,0,H,1,1
+2024-03-07,UEL,2324,Milan,EU:slavia praha (CZE),ITA,CZE,4,2,H,1,0
+2024-03-07,UEL,2324,Roma,Brighton,ITA,ENG,4,0,H,1,1
+2024-03-12,UCL,2324,Arsenal,EU:fc porto (POR),ENG,POR,1,0,H,1,0
+2024-03-12,UCL,2324,Barcelona,Napoli,ESP,ITA,3,1,H,1,1
+2024-03-13,UCL,2324,Atletico Madrid,Inter,ESP,ITA,2,1,H,1,1
+2024-03-13,UCL,2324,Dortmund,EU:psv (NED),GER,NED,2,0,H,1,0
+2024-03-14,UEL,2324,Atalanta,EU:sporting cp (POR),ITA,POR,2,1,H,1,0
+2024-03-14,UEL,2324,Brighton,Roma,ENG,ITA,1,0,H,1,1
+2024-03-14,UEL,2324,EU:rangers fc (SCO),EU:sl benfica (POR),SCO,POR,0,1,A,0,0
+2024-03-14,UEL,2324,EU:slavia praha (CZE),Milan,CZE,ITA,1,3,A,0,1
+2024-03-14,UEL,2324,Leverkusen,EU:qarabag fk (AZE),GER,AZE,3,2,H,1,0
+2024-03-14,UEL,2324,Liverpool,EU:ac sparta praha (CZE),ENG,CZE,6,1,H,1,0
+2024-03-14,UEL,2324,Villarreal,Marseille,ESP,FRA,3,1,H,1,1
+2024-03-14,UEL,2324,West Ham United,Freiburg,ENG,GER,5,0,H,1,1
+2024-04-09,UCL,2324,Arsenal,Bayern Munich,ENG,GER,2,2,D,1,1
+2024-04-09,UCL,2324,Real Madrid,Manchester City,ESP,ENG,3,3,D,1,1
+2024-04-10,UCL,2324,Atletico Madrid,Dortmund,ESP,GER,2,1,H,1,1
+2024-04-10,UCL,2324,Paris Saint-Germain,Barcelona,FRA,ESP,2,3,A,1,1
+2024-04-11,UEL,2324,EU:sl benfica (POR),Marseille,POR,FRA,2,1,H,0,1
+2024-04-11,UEL,2324,Leverkusen,West Ham United,GER,ENG,2,0,H,1,1
+2024-04-11,UEL,2324,Liverpool,Atalanta,ENG,ITA,0,3,A,1,1
+2024-04-11,UEL,2324,Milan,Roma,ITA,ITA,0,1,A,1,1
+2024-04-16,UCL,2324,Barcelona,Paris Saint-Germain,ESP,FRA,1,4,A,1,1
+2024-04-16,UCL,2324,Dortmund,Atletico Madrid,GER,ESP,4,2,H,1,1
+2024-04-17,UCL,2324,Bayern Munich,Arsenal,GER,ENG,1,0,H,1,1
+2024-04-17,UCL,2324,Manchester City,Real Madrid,ENG,ESP,1,1,D,1,1
+2024-04-18,UEL,2324,Atalanta,Liverpool,ITA,ENG,0,1,A,1,1
+2024-04-18,UEL,2324,Marseille,EU:sl benfica (POR),FRA,POR,1,0,H,1,0
+2024-04-18,UEL,2324,Roma,Milan,ITA,ITA,2,1,H,1,1
+2024-04-18,UEL,2324,West Ham United,Leverkusen,ENG,GER,1,1,D,1,1
+2024-04-30,UCL,2324,Bayern Munich,Real Madrid,GER,ESP,2,2,D,1,1
+2024-05-01,UCL,2324,Dortmund,Paris Saint-Germain,GER,FRA,1,0,H,1,1
+2024-05-02,UEL,2324,Marseille,Atalanta,FRA,ITA,1,1,D,1,1
+2024-05-02,UEL,2324,Roma,Leverkusen,ITA,GER,0,2,A,1,1
+2024-05-07,UCL,2324,Paris Saint-Germain,Dortmund,FRA,GER,0,1,A,1,1
+2024-05-08,UCL,2324,Real Madrid,Bayern Munich,ESP,GER,2,1,H,1,1
+2024-05-09,UEL,2324,Atalanta,Marseille,ITA,FRA,3,0,H,1,1
+2024-05-09,UEL,2324,Leverkusen,Roma,GER,ITA,2,2,D,1,1
+2024-05-22,UEL,2324,Atalanta,Leverkusen,ITA,GER,3,0,H,1,1
+2024-06-01,UCL,2324,Dortmund,Real Madrid,GER,ESP,0,2,A,1,1
+2024-09-17,UCL,2425,Bayern Munich,EU:gnk dinamo zagreb (CRO),GER,CRO,9,2,H,1,0
+2024-09-17,UCL,2425,EU:bsc young boys (SUI),Aston Villa,SUI,ENG,0,3,A,0,1
+2024-09-17,UCL,2425,EU:sporting clube de portugal (POR),Lille,POR,FRA,2,0,H,0,1
+2024-09-17,UCL,2425,Juventus,EU:psv (NED),ITA,NED,3,1,H,1,0
+2024-09-17,UCL,2425,Milan,Liverpool,ITA,ENG,1,3,A,1,1
+2024-09-17,UCL,2425,Real Madrid,Stuttgart,ESP,GER,3,1,H,1,1
+2024-09-18,UCL,2425,Bologna,EU:fk shakhtar donetsk (UKR),ITA,UKR,0,0,D,1,0
+2024-09-18,UCL,2425,EU:ac sparta praha (CZE),EU:fc red bull salzburg (AUT),CZE,AUT,3,0,H,0,0
+2024-09-18,UCL,2425,EU:celtic fc (SCO),EU:sk slovan bratislava (SVK),SCO,SVK,5,1,H,0,0
+2024-09-18,UCL,2425,EU:club brugge kv (BEL),Dortmund,BEL,GER,0,3,A,0,1
+2024-09-18,UCL,2425,Manchester City,Inter,ENG,ITA,0,0,D,1,1
+2024-09-18,UCL,2425,Paris Saint-Germain,Girona,FRA,ESP,1,0,H,1,1
+2024-09-19,UCL,2425,Atalanta,Arsenal,ITA,ENG,0,0,D,1,1
+2024-09-19,UCL,2425,Atletico Madrid,RB Leipzig,ESP,GER,2,1,H,1,1
+2024-09-19,UCL,2425,Brest,EU:sk sturm graz (AUT),FRA,AUT,2,1,H,1,0
+2024-09-19,UCL,2425,EU:as monaco fc (MCO),Barcelona,MCO,ESP,2,1,H,0,1
+2024-09-19,UCL,2425,EU:feyenoord rotterdam (NED),Leverkusen,NED,GER,0,4,A,0,1
+2024-09-19,UCL,2425,EU:fk crvena zvezda (SRB),EU:sport lisboa e benfica (POR),SRB,POR,1,2,A,0,0
+2024-09-25,UEL,2425,EU:az alkmaar (NED),EU:if elfsborg (SWE),NED,SWE,3,2,H,0,0
+2024-09-25,UEL,2425,EU:dinamo kiev (UKR),Lazio,UKR,ITA,0,3,A,0,1
+2024-09-25,UEL,2425,EU:fc midtjylland (DEN),Hoffenheim,DEN,GER,1,1,D,0,1
+2024-09-25,UEL,2425,EU:fk bod/glimt (NOR),EU:fc porto (POR),NOR,POR,3,2,H,0,0
+2024-09-25,UEL,2425,EU:galatasaray (TUR),EU:paok saloniki (GRE),TUR,GRE,3,1,H,0,0
+2024-09-25,UEL,2425,EU:pfc ludogorets razgrad (BUL),EU:slavia praha (CZE),BUL,CZE,0,2,A,0,0
+2024-09-25,UEL,2425,EU:rsc anderlecht (BEL),EU:ferencvarosi tc (HUN),BEL,HUN,2,1,H,0,0
+2024-09-25,UEL,2425,Manchester United,EU:fc twente (NED),ENG,NED,1,1,D,1,0
+2024-09-25,UEL,2425,Nice,Real Sociedad,FRA,ESP,1,1,D,1,1
+2024-09-26,UEL,2425,EU:afc ajax (NED),EU:besiktas (TUR),NED,TUR,4,0,H,0,0
+2024-09-26,UEL,2425,EU:fcsb (ROU),EU:fk rfs (LVA),ROU,LVA,4,1,H,0,0
+2024-09-26,UEL,2425,EU:fenerbahce (TUR),EU:union saint-gilloise (BEL),TUR,BEL,2,1,H,0,0
+2024-09-26,UEL,2425,EU:malmo ff (SWE),EU:rangers fc (SCO),SWE,SCO,0,2,A,0,0
+2024-09-26,UEL,2425,EU:sporting braga (POR),EU:maccabi tel aviv (ISR),POR,ISR,2,1,H,0,0
+2024-09-26,UEL,2425,Eintracht Frankfurt,EU:viktoria plzen (CZE),GER,CZE,3,3,D,1,0
+2024-09-26,UEL,2425,Lyon,EU:olympiakos piraeus (GRE),FRA,GRE,2,0,H,1,0
+2024-09-26,UEL,2425,Roma,Athletic Bilbao,ITA,ESP,1,1,D,1,1
+2024-09-26,UEL,2425,Tottenham Hotspur,EU:qarabag fk (AZE),ENG,AZE,3,0,H,1,0
+2024-10-01,UCL,2425,Arsenal,Paris Saint-Germain,ENG,FRA,2,0,H,1,1
+2024-10-01,UCL,2425,Barcelona,EU:bsc young boys (SUI),ESP,SUI,5,0,H,1,0
+2024-10-01,UCL,2425,Dortmund,EU:celtic fc (SCO),GER,SCO,7,1,H,1,0
+2024-10-01,UCL,2425,EU:fc red bull salzburg (AUT),Brest,AUT,FRA,0,4,A,0,1
+2024-10-01,UCL,2425,EU:psv (NED),EU:sporting clube de portugal (POR),NED,POR,1,1,D,0,0
+2024-10-01,UCL,2425,EU:sk slovan bratislava (SVK),Manchester City,SVK,ENG,0,4,A,0,1
+2024-10-01,UCL,2425,Inter,EU:fk crvena zvezda (SRB),ITA,SRB,4,0,H,1,0
+2024-10-01,UCL,2425,Leverkusen,Milan,GER,ITA,1,0,H,1,1
+2024-10-01,UCL,2425,Stuttgart,EU:ac sparta praha (CZE),GER,CZE,1,1,D,1,0
+2024-10-02,UCL,2425,Aston Villa,Bayern Munich,ENG,GER,1,0,H,1,1
+2024-10-02,UCL,2425,EU:fk shakhtar donetsk (UKR),Atalanta,UKR,ITA,0,3,A,0,1
+2024-10-02,UCL,2425,EU:gnk dinamo zagreb (CRO),EU:as monaco fc (MCO),CRO,MCO,2,2,D,0,0
+2024-10-02,UCL,2425,EU:sk sturm graz (AUT),EU:club brugge kv (BEL),AUT,BEL,0,1,A,0,0
+2024-10-02,UCL,2425,EU:sport lisboa e benfica (POR),Atletico Madrid,POR,ESP,4,0,H,0,1
+2024-10-02,UCL,2425,Girona,EU:feyenoord rotterdam (NED),ESP,NED,2,3,A,1,0
+2024-10-02,UCL,2425,Lille,Real Madrid,FRA,ESP,1,0,H,1,1
+2024-10-02,UCL,2425,Liverpool,Bologna,ENG,ITA,2,0,H,1,1
+2024-10-02,UCL,2425,RB Leipzig,Juventus,GER,ITA,2,3,A,1,1
+2024-10-03,UEL,2425,Athletic Bilbao,EU:az alkmaar (NED),ESP,NED,2,0,H,1,0
+2024-10-03,UEL,2425,EU:besiktas (TUR),Eintracht Frankfurt,TUR,GER,1,3,A,0,1
+2024-10-03,UEL,2425,EU:fc porto (POR),Manchester United,POR,ENG,3,3,D,0,1
+2024-10-03,UEL,2425,EU:fc twente (NED),EU:fenerbahce (TUR),NED,TUR,1,1,D,0,0
+2024-10-03,UEL,2425,EU:ferencvarosi tc (HUN),Tottenham Hotspur,HUN,ENG,1,2,A,0,1
+2024-10-03,UEL,2425,EU:fk rfs (LVA),EU:galatasaray (TUR),LVA,TUR,2,2,D,0,0
+2024-10-03,UEL,2425,EU:if elfsborg (SWE),Roma,SWE,ITA,1,0,H,0,1
+2024-10-03,UEL,2425,EU:maccabi tel aviv (ISR),EU:fc midtjylland (DEN),ISR,DEN,0,2,A,0,0
+2024-10-03,UEL,2425,EU:olympiakos piraeus (GRE),EU:sporting braga (POR),GRE,POR,3,0,H,0,0
+2024-10-03,UEL,2425,EU:paok saloniki (GRE),EU:fcsb (ROU),GRE,ROU,0,1,A,0,0
+2024-10-03,UEL,2425,EU:qarabag fk (AZE),EU:malmo ff (SWE),AZE,SWE,1,2,A,0,0
+2024-10-03,UEL,2425,EU:rangers fc (SCO),Lyon,SCO,FRA,1,4,A,0,1
+2024-10-03,UEL,2425,EU:slavia praha (CZE),EU:afc ajax (NED),CZE,NED,1,1,D,0,0
+2024-10-03,UEL,2425,EU:union saint-gilloise (BEL),EU:fk bod/glimt (NOR),BEL,NOR,0,0,D,0,0
+2024-10-03,UEL,2425,EU:viktoria plzen (CZE),EU:pfc ludogorets razgrad (BUL),CZE,BUL,0,0,D,0,0
+2024-10-03,UEL,2425,Hoffenheim,EU:dinamo kiev (UKR),GER,UKR,2,0,H,1,0
+2024-10-03,UEL,2425,Lazio,Nice,ITA,FRA,4,1,H,1,1
+2024-10-03,UEL,2425,Real Sociedad,EU:rsc anderlecht (BEL),ESP,BEL,1,2,A,1,0
+2024-10-22,UCL,2425,Arsenal,EU:fk shakhtar donetsk (UKR),ENG,UKR,1,0,H,1,0
+2024-10-22,UCL,2425,Aston Villa,Bologna,ENG,ITA,2,0,H,1,1
+2024-10-22,UCL,2425,EU:as monaco fc (MCO),EU:fk crvena zvezda (SRB),MCO,SRB,5,1,H,0,0
+2024-10-22,UCL,2425,EU:sk sturm graz (AUT),EU:sporting clube de portugal (POR),AUT,POR,0,2,A,0,0
+2024-10-22,UCL,2425,Girona,EU:sk slovan bratislava (SVK),ESP,SVK,2,0,H,1,0
+2024-10-22,UCL,2425,Juventus,Stuttgart,ITA,GER,0,1,A,1,1
+2024-10-22,UCL,2425,Milan,EU:club brugge kv (BEL),ITA,BEL,3,1,H,1,0
+2024-10-22,UCL,2425,Paris Saint-Germain,EU:psv (NED),FRA,NED,1,1,D,1,0
+2024-10-22,UCL,2425,Real Madrid,Dortmund,ESP,GER,5,2,H,1,1
+2024-10-23,UCL,2425,Atalanta,EU:celtic fc (SCO),ITA,SCO,0,0,D,1,0
+2024-10-23,UCL,2425,Atletico Madrid,Lille,ESP,FRA,1,3,A,1,1
+2024-10-23,UCL,2425,Barcelona,Bayern Munich,ESP,GER,4,1,H,1,1
+2024-10-23,UCL,2425,Brest,Leverkusen,FRA,GER,1,1,D,1,1
+2024-10-23,UCL,2425,EU:bsc young boys (SUI),Inter,SUI,ITA,0,1,A,0,1
+2024-10-23,UCL,2425,EU:fc red bull salzburg (AUT),EU:gnk dinamo zagreb (CRO),AUT,CRO,0,2,A,0,0
+2024-10-23,UCL,2425,EU:sport lisboa e benfica (POR),EU:feyenoord rotterdam (NED),POR,NED,1,3,A,0,0
+2024-10-23,UCL,2425,Manchester City,EU:ac sparta praha (CZE),ENG,CZE,5,0,H,1,0
+2024-10-23,UCL,2425,RB Leipzig,Liverpool,GER,ENG,0,1,A,1,1
+2024-10-23,UEL,2425,EU:galatasaray (TUR),EU:if elfsborg (SWE),TUR,SWE,4,3,H,0,0
+2024-10-23,UEL,2425,EU:sporting braga (POR),EU:fk bod/glimt (NOR),POR,NOR,1,2,A,0,0
+2024-10-24,UEL,2425,Athletic Bilbao,EU:slavia praha (CZE),ESP,CZE,1,0,H,1,0
+2024-10-24,UEL,2425,EU:fc midtjylland (DEN),EU:union saint-gilloise (BEL),DEN,BEL,1,0,H,0,0
+2024-10-24,UEL,2425,EU:fc porto (POR),Hoffenheim,POR,GER,2,0,H,0,1
+2024-10-24,UEL,2425,EU:fc twente (NED),Lazio,NED,ITA,0,2,A,0,1
+2024-10-24,UEL,2425,EU:fenerbahce (TUR),Manchester United,TUR,ENG,1,1,D,0,1
+2024-10-24,UEL,2425,EU:ferencvarosi tc (HUN),Nice,HUN,FRA,1,0,H,0,1
+2024-10-24,UEL,2425,EU:maccabi tel aviv (ISR),Real Sociedad,ISR,ESP,1,2,A,0,1
+2024-10-24,UEL,2425,EU:malmo ff (SWE),EU:olympiakos piraeus (GRE),SWE,GRE,0,1,A,0,0
+2024-10-24,UEL,2425,EU:paok saloniki (GRE),EU:viktoria plzen (CZE),GRE,CZE,2,2,D,0,0
+2024-10-24,UEL,2425,EU:qarabag fk (AZE),EU:afc ajax (NED),AZE,NED,0,3,A,0,0
+2024-10-24,UEL,2425,EU:rangers fc (SCO),EU:fcsb (ROU),SCO,ROU,4,0,H,0,0
+2024-10-24,UEL,2425,EU:rsc anderlecht (BEL),EU:pfc ludogorets razgrad (BUL),BEL,BUL,2,0,H,0,0
+2024-10-24,UEL,2425,Eintracht Frankfurt,EU:fk rfs (LVA),GER,LVA,1,0,H,1,0
+2024-10-24,UEL,2425,Lyon,EU:besiktas (TUR),FRA,TUR,0,1,A,1,0
+2024-10-24,UEL,2425,Roma,EU:dinamo kiev (UKR),ITA,UKR,1,0,H,1,0
+2024-10-24,UEL,2425,Tottenham Hotspur,EU:az alkmaar (NED),ENG,NED,1,0,H,1,0
+2024-11-05,UCL,2425,Bologna,EU:as monaco fc (MCO),ITA,MCO,0,1,A,1,0
+2024-11-05,UCL,2425,Dortmund,EU:sk sturm graz (AUT),GER,AUT,1,0,H,1,0
+2024-11-05,UCL,2425,EU:celtic fc (SCO),RB Leipzig,SCO,GER,3,1,H,0,1
+2024-11-05,UCL,2425,EU:psv (NED),Girona,NED,ESP,4,0,H,0,1
+2024-11-05,UCL,2425,EU:sk slovan bratislava (SVK),EU:gnk dinamo zagreb (CRO),SVK,CRO,1,4,A,0,0
+2024-11-05,UCL,2425,EU:sporting clube de portugal (POR),Manchester City,POR,ENG,4,1,H,0,1
+2024-11-05,UCL,2425,Lille,Juventus,FRA,ITA,1,1,D,1,1
+2024-11-05,UCL,2425,Liverpool,Leverkusen,ENG,GER,4,0,H,1,1
+2024-11-05,UCL,2425,Real Madrid,Milan,ESP,ITA,1,3,A,1,1
+2024-11-06,UCL,2425,Bayern Munich,EU:sport lisboa e benfica (POR),GER,POR,1,0,H,1,0
+2024-11-06,UCL,2425,EU:ac sparta praha (CZE),Brest,CZE,FRA,1,2,A,0,1
+2024-11-06,UCL,2425,EU:club brugge kv (BEL),Aston Villa,BEL,ENG,1,0,H,0,1
+2024-11-06,UCL,2425,EU:feyenoord rotterdam (NED),EU:fc red bull salzburg (AUT),NED,AUT,1,3,A,0,0
+2024-11-06,UCL,2425,EU:fk crvena zvezda (SRB),Barcelona,SRB,ESP,2,5,A,0,1
+2024-11-06,UCL,2425,EU:fk shakhtar donetsk (UKR),EU:bsc young boys (SUI),UKR,SUI,2,1,H,0,0
+2024-11-06,UCL,2425,Inter,Arsenal,ITA,ENG,1,0,H,1,1
+2024-11-06,UCL,2425,Paris Saint-Germain,Atletico Madrid,FRA,ESP,1,2,A,1,1
+2024-11-06,UCL,2425,Stuttgart,Atalanta,GER,ITA,0,2,A,1,1
+2024-11-06,UEL,2425,EU:besiktas (TUR),EU:malmo ff (SWE),TUR,SWE,2,1,H,0,0
+2024-11-07,UEL,2425,EU:afc ajax (NED),EU:maccabi tel aviv (ISR),NED,ISR,5,0,H,0,0
+2024-11-07,UEL,2425,EU:az alkmaar (NED),EU:fenerbahce (TUR),NED,TUR,3,1,H,0,0
+2024-11-07,UEL,2425,EU:dinamo kiev (UKR),EU:ferencvarosi tc (HUN),UKR,HUN,0,4,A,0,0
+2024-11-07,UEL,2425,EU:fcsb (ROU),EU:fc midtjylland (DEN),ROU,DEN,2,0,H,0,0
+2024-11-07,UEL,2425,EU:fk bod/glimt (NOR),EU:qarabag fk (AZE),NOR,AZE,1,2,A,0,0
+2024-11-07,UEL,2425,EU:fk rfs (LVA),EU:rsc anderlecht (BEL),LVA,BEL,1,1,D,0,0
+2024-11-07,UEL,2425,EU:galatasaray (TUR),Tottenham Hotspur,TUR,ENG,3,2,H,0,1
+2024-11-07,UEL,2425,EU:if elfsborg (SWE),EU:sporting braga (POR),SWE,POR,1,1,D,0,0
+2024-11-07,UEL,2425,EU:olympiakos piraeus (GRE),EU:rangers fc (SCO),GRE,SCO,1,1,D,0,0
+2024-11-07,UEL,2425,EU:pfc ludogorets razgrad (BUL),Athletic Bilbao,BUL,ESP,1,2,A,0,1
+2024-11-07,UEL,2425,EU:union saint-gilloise (BEL),Roma,BEL,ITA,1,1,D,0,1
+2024-11-07,UEL,2425,EU:viktoria plzen (CZE),Real Sociedad,CZE,ESP,2,1,H,0,1
+2024-11-07,UEL,2425,Eintracht Frankfurt,EU:slavia praha (CZE),GER,CZE,1,0,H,1,0
+2024-11-07,UEL,2425,Hoffenheim,Lyon,GER,FRA,2,2,D,1,1
+2024-11-07,UEL,2425,Lazio,EU:fc porto (POR),ITA,POR,2,1,H,1,0
+2024-11-07,UEL,2425,Manchester United,EU:paok saloniki (GRE),ENG,GRE,2,0,H,1,0
+2024-11-07,UEL,2425,Nice,EU:fc twente (NED),FRA,NED,2,2,D,1,0
+2024-11-26,UCL,2425,Barcelona,Brest,ESP,FRA,3,0,H,1,1
+2024-11-26,UCL,2425,Bayern Munich,Paris Saint-Germain,GER,FRA,1,0,H,1,1
+2024-11-26,UCL,2425,EU:ac sparta praha (CZE),Atletico Madrid,CZE,ESP,0,6,A,0,1
+2024-11-26,UCL,2425,EU:bsc young boys (SUI),Atalanta,SUI,ITA,1,6,A,0,1
+2024-11-26,UCL,2425,EU:sk slovan bratislava (SVK),Milan,SVK,ITA,2,3,A,0,1
+2024-11-26,UCL,2425,EU:sporting clube de portugal (POR),Arsenal,POR,ENG,1,5,A,0,1
+2024-11-26,UCL,2425,Inter,RB Leipzig,ITA,GER,1,0,H,1,1
+2024-11-26,UCL,2425,Leverkusen,EU:fc red bull salzburg (AUT),GER,AUT,5,0,H,1,0
+2024-11-26,UCL,2425,Manchester City,EU:feyenoord rotterdam (NED),ENG,NED,3,3,D,1,0
+2024-11-27,UCL,2425,Aston Villa,Juventus,ENG,ITA,0,0,D,1,1
+2024-11-27,UCL,2425,Bologna,Lille,ITA,FRA,1,2,A,1,1
+2024-11-27,UCL,2425,EU:as monaco fc (MCO),EU:sport lisboa e benfica (POR),MCO,POR,2,3,A,0,0
+2024-11-27,UCL,2425,EU:celtic fc (SCO),EU:club brugge kv (BEL),SCO,BEL,1,1,D,0,0
+2024-11-27,UCL,2425,EU:fk crvena zvezda (SRB),Stuttgart,SRB,GER,5,1,H,0,1
+2024-11-27,UCL,2425,EU:gnk dinamo zagreb (CRO),Dortmund,CRO,GER,0,3,A,0,1
+2024-11-27,UCL,2425,EU:psv (NED),EU:fk shakhtar donetsk (UKR),NED,UKR,3,2,H,0,0
+2024-11-27,UCL,2425,EU:sk sturm graz (AUT),Girona,AUT,ESP,1,0,H,0,1
+2024-11-27,UCL,2425,Liverpool,Real Madrid,ENG,ESP,2,0,H,1,1
+2024-11-28,UEL,2425,Athletic Bilbao,EU:if elfsborg (SWE),ESP,SWE,3,0,H,1,0
+2024-11-28,UEL,2425,EU:az alkmaar (NED),EU:galatasaray (TUR),NED,TUR,1,1,D,0,0
+2024-11-28,UEL,2425,EU:besiktas (TUR),EU:maccabi tel aviv (ISR),TUR,ISR,1,3,A,0,0
+2024-11-28,UEL,2425,EU:dinamo kiev (UKR),EU:viktoria plzen (CZE),UKR,CZE,1,2,A,0,0
+2024-11-28,UEL,2425,EU:fc midtjylland (DEN),Eintracht Frankfurt,DEN,GER,1,2,A,0,1
+2024-11-28,UEL,2425,EU:fc twente (NED),EU:union saint-gilloise (BEL),NED,BEL,0,1,A,0,0
+2024-11-28,UEL,2425,EU:fcsb (ROU),EU:olympiakos piraeus (GRE),ROU,GRE,0,0,D,0,0
+2024-11-28,UEL,2425,EU:ferencvarosi tc (HUN),EU:malmo ff (SWE),HUN,SWE,4,1,H,0,0
+2024-11-28,UEL,2425,EU:fk rfs (LVA),EU:paok saloniki (GRE),LVA,GRE,0,2,A,0,0
+2024-11-28,UEL,2425,EU:qarabag fk (AZE),Lyon,AZE,FRA,1,4,A,0,1
+2024-11-28,UEL,2425,EU:rsc anderlecht (BEL),EU:fc porto (POR),BEL,POR,2,2,D,0,0
+2024-11-28,UEL,2425,EU:slavia praha (CZE),EU:fenerbahce (TUR),CZE,TUR,1,2,A,0,0
+2024-11-28,UEL,2425,EU:sporting braga (POR),Hoffenheim,POR,GER,3,0,H,0,1
+2024-11-28,UEL,2425,Lazio,EU:pfc ludogorets razgrad (BUL),ITA,BUL,0,0,D,1,0
+2024-11-28,UEL,2425,Manchester United,EU:fk bod/glimt (NOR),ENG,NOR,3,2,H,1,0
+2024-11-28,UEL,2425,Nice,EU:rangers fc (SCO),FRA,SCO,1,4,A,1,0
+2024-11-28,UEL,2425,Real Sociedad,EU:afc ajax (NED),ESP,NED,2,0,H,1,0
+2024-11-28,UEL,2425,Tottenham Hotspur,Roma,ENG,ITA,2,2,D,1,1
+2024-12-10,UCL,2425,Atalanta,Real Madrid,ITA,ESP,2,3,A,1,1
+2024-12-10,UCL,2425,Brest,EU:psv (NED),FRA,NED,1,0,H,1,0
+2024-12-10,UCL,2425,EU:club brugge kv (BEL),EU:sporting clube de portugal (POR),BEL,POR,2,1,H,0,0
+2024-12-10,UCL,2425,EU:fc red bull salzburg (AUT),Paris Saint-Germain,AUT,FRA,0,3,A,0,1
+2024-12-10,UCL,2425,EU:fk shakhtar donetsk (UKR),Bayern Munich,UKR,GER,1,5,A,0,1
+2024-12-10,UCL,2425,EU:gnk dinamo zagreb (CRO),EU:celtic fc (SCO),CRO,SCO,0,0,D,0,0
+2024-12-10,UCL,2425,Girona,Liverpool,ESP,ENG,0,1,A,1,1
+2024-12-10,UCL,2425,Leverkusen,Inter,GER,ITA,1,0,H,1,1
+2024-12-10,UCL,2425,RB Leipzig,Aston Villa,GER,ENG,2,3,A,1,1
+2024-12-11,UCL,2425,Arsenal,EU:as monaco fc (MCO),ENG,MCO,3,0,H,1,0
+2024-12-11,UCL,2425,Atletico Madrid,EU:sk slovan bratislava (SVK),ESP,SVK,3,1,H,1,0
+2024-12-11,UCL,2425,Dortmund,Barcelona,GER,ESP,2,3,A,1,1
+2024-12-11,UCL,2425,EU:feyenoord rotterdam (NED),EU:ac sparta praha (CZE),NED,CZE,4,2,H,0,0
+2024-12-11,UCL,2425,EU:sport lisboa e benfica (POR),Bologna,POR,ITA,0,0,D,0,1
+2024-12-11,UCL,2425,Juventus,Manchester City,ITA,ENG,2,0,H,1,1
+2024-12-11,UCL,2425,Lille,EU:sk sturm graz (AUT),FRA,AUT,3,2,H,1,0
+2024-12-11,UCL,2425,Milan,EU:fk crvena zvezda (SRB),ITA,SRB,2,1,H,1,0
+2024-12-11,UCL,2425,Stuttgart,EU:bsc young boys (SUI),GER,SUI,5,1,H,1,0
+2024-12-11,UEL,2425,EU:fenerbahce (TUR),Athletic Bilbao,TUR,ESP,0,2,A,0,1
+2024-12-12,UEL,2425,EU:afc ajax (NED),Lazio,NED,ITA,1,3,A,0,1
+2024-12-12,UEL,2425,EU:fc porto (POR),EU:fc midtjylland (DEN),POR,DEN,2,0,H,0,0
+2024-12-12,UEL,2425,EU:fk bod/glimt (NOR),EU:besiktas (TUR),NOR,TUR,2,1,H,0,0
+2024-12-12,UEL,2425,EU:if elfsborg (SWE),EU:qarabag fk (AZE),SWE,AZE,1,0,H,0,0
+2024-12-12,UEL,2425,EU:maccabi tel aviv (ISR),EU:fk rfs (LVA),ISR,LVA,2,1,H,0,0
+2024-12-12,UEL,2425,EU:malmo ff (SWE),EU:galatasaray (TUR),SWE,TUR,2,2,D,0,0
+2024-12-12,UEL,2425,EU:olympiakos piraeus (GRE),EU:fc twente (NED),GRE,NED,0,0,D,0,0
+2024-12-12,UEL,2425,EU:paok saloniki (GRE),EU:ferencvarosi tc (HUN),GRE,HUN,5,0,H,0,0
+2024-12-12,UEL,2425,EU:pfc ludogorets razgrad (BUL),EU:az alkmaar (NED),BUL,NED,2,2,D,0,0
+2024-12-12,UEL,2425,EU:rangers fc (SCO),Tottenham Hotspur,SCO,ENG,1,1,D,0,1
+2024-12-12,UEL,2425,EU:slavia praha (CZE),EU:rsc anderlecht (BEL),CZE,BEL,1,2,A,0,0
+2024-12-12,UEL,2425,EU:union saint-gilloise (BEL),Nice,BEL,FRA,2,1,H,0,1
+2024-12-12,UEL,2425,EU:viktoria plzen (CZE),Manchester United,CZE,ENG,1,2,A,0,1
+2024-12-12,UEL,2425,Hoffenheim,EU:fcsb (ROU),GER,ROU,0,0,D,1,0
+2024-12-12,UEL,2425,Lyon,Eintracht Frankfurt,FRA,GER,3,2,H,1,1
+2024-12-12,UEL,2425,Real Sociedad,EU:dinamo kiev (UKR),ESP,UKR,3,0,H,1,0
+2024-12-12,UEL,2425,Roma,EU:sporting braga (POR),ITA,POR,3,0,H,1,0
+2025-01-21,UCL,2425,Atalanta,EU:sk sturm graz (AUT),ITA,AUT,5,0,H,1,0
+2025-01-21,UCL,2425,Atletico Madrid,Leverkusen,ESP,GER,2,1,H,1,1
+2025-01-21,UCL,2425,Bologna,Dortmund,ITA,GER,2,1,H,1,1
+2025-01-21,UCL,2425,EU:as monaco fc (MCO),Aston Villa,MCO,ENG,1,0,H,0,1
+2025-01-21,UCL,2425,EU:club brugge kv (BEL),Juventus,BEL,ITA,0,0,D,0,1
+2025-01-21,UCL,2425,EU:fk crvena zvezda (SRB),EU:psv (NED),SRB,NED,2,3,A,0,0
+2025-01-21,UCL,2425,EU:sk slovan bratislava (SVK),Stuttgart,SVK,GER,1,3,A,0,1
+2025-01-21,UCL,2425,EU:sport lisboa e benfica (POR),Barcelona,POR,ESP,4,5,A,0,1
+2025-01-21,UCL,2425,Liverpool,Lille,ENG,FRA,2,1,H,1,1
+2025-01-21,UEL,2425,EU:galatasaray (TUR),EU:dinamo kiev (UKR),TUR,UKR,3,3,D,0,0
+2025-01-22,UCL,2425,Arsenal,EU:gnk dinamo zagreb (CRO),ENG,CRO,3,0,H,1,0
+2025-01-22,UCL,2425,EU:ac sparta praha (CZE),Inter,CZE,ITA,0,1,A,0,1
+2025-01-22,UCL,2425,EU:celtic fc (SCO),EU:bsc young boys (SUI),SCO,SUI,1,0,H,0,0
+2025-01-22,UCL,2425,EU:feyenoord rotterdam (NED),Bayern Munich,NED,GER,3,0,H,0,1
+2025-01-22,UCL,2425,EU:fk shakhtar donetsk (UKR),Brest,UKR,FRA,2,0,H,0,1
+2025-01-22,UCL,2425,Milan,Girona,ITA,ESP,1,0,H,1,1
+2025-01-22,UCL,2425,Paris Saint-Germain,Manchester City,FRA,ENG,4,2,H,1,1
+2025-01-22,UCL,2425,RB Leipzig,EU:sporting clube de portugal (POR),GER,POR,2,1,H,1,0
+2025-01-22,UCL,2425,Real Madrid,EU:fc red bull salzburg (AUT),ESP,AUT,5,1,H,1,0
+2025-01-22,UEL,2425,EU:besiktas (TUR),Athletic Bilbao,TUR,ESP,4,1,H,0,1
+2025-01-23,UEL,2425,EU:az alkmaar (NED),Roma,NED,ITA,1,0,H,0,1
+2025-01-23,UEL,2425,EU:fc porto (POR),EU:olympiakos piraeus (GRE),POR,GRE,0,1,A,0,0
+2025-01-23,UEL,2425,EU:fenerbahce (TUR),Lyon,TUR,FRA,0,0,D,0,1
+2025-01-23,UEL,2425,EU:fk bod/glimt (NOR),EU:maccabi tel aviv (ISR),NOR,ISR,3,1,H,0,0
+2025-01-23,UEL,2425,EU:fk rfs (LVA),EU:afc ajax (NED),LVA,NED,1,0,H,0,0
+2025-01-23,UEL,2425,EU:if elfsborg (SWE),Nice,SWE,FRA,1,0,H,0,1
+2025-01-23,UEL,2425,EU:malmo ff (SWE),EU:fc twente (NED),SWE,NED,2,3,A,0,0
+2025-01-23,UEL,2425,EU:paok saloniki (GRE),EU:slavia praha (CZE),GRE,CZE,2,0,H,0,0
+2025-01-23,UEL,2425,EU:pfc ludogorets razgrad (BUL),EU:fc midtjylland (DEN),BUL,DEN,0,2,A,0,0
+2025-01-23,UEL,2425,EU:qarabag fk (AZE),EU:fcsb (ROU),AZE,ROU,2,3,A,0,0
+2025-01-23,UEL,2425,EU:union saint-gilloise (BEL),EU:sporting braga (POR),BEL,POR,2,1,H,0,0
+2025-01-23,UEL,2425,EU:viktoria plzen (CZE),EU:rsc anderlecht (BEL),CZE,BEL,2,0,H,0,0
+2025-01-23,UEL,2425,Eintracht Frankfurt,EU:ferencvarosi tc (HUN),GER,HUN,2,0,H,1,0
+2025-01-23,UEL,2425,Hoffenheim,Tottenham Hotspur,GER,ENG,2,3,A,1,1
+2025-01-23,UEL,2425,Lazio,Real Sociedad,ITA,ESP,3,1,H,1,1
+2025-01-23,UEL,2425,Manchester United,EU:rangers fc (SCO),ENG,SCO,2,1,H,1,0
+2025-01-29,UCL,2425,Aston Villa,EU:celtic fc (SCO),ENG,SCO,4,2,H,1,0
+2025-01-29,UCL,2425,Barcelona,Atalanta,ESP,ITA,2,2,D,1,1
+2025-01-29,UCL,2425,Bayern Munich,EU:sk slovan bratislava (SVK),GER,SVK,3,1,H,1,0
+2025-01-29,UCL,2425,Brest,Real Madrid,FRA,ESP,0,3,A,1,1
+2025-01-29,UCL,2425,Dortmund,EU:fk shakhtar donetsk (UKR),GER,UKR,3,1,H,1,0
+2025-01-29,UCL,2425,EU:bsc young boys (SUI),EU:fk crvena zvezda (SRB),SUI,SRB,0,1,A,0,0
+2025-01-29,UCL,2425,EU:fc red bull salzburg (AUT),Atletico Madrid,AUT,ESP,1,4,A,0,1
+2025-01-29,UCL,2425,EU:gnk dinamo zagreb (CRO),Milan,CRO,ITA,2,1,H,0,1
+2025-01-29,UCL,2425,EU:psv (NED),Liverpool,NED,ENG,3,2,H,0,1
+2025-01-29,UCL,2425,EU:sk sturm graz (AUT),RB Leipzig,AUT,GER,1,0,H,0,1
+2025-01-29,UCL,2425,EU:sporting clube de portugal (POR),Bologna,POR,ITA,1,1,D,0,1
+2025-01-29,UCL,2425,Girona,Arsenal,ESP,ENG,1,2,A,1,1
+2025-01-29,UCL,2425,Inter,EU:as monaco fc (MCO),ITA,MCO,3,0,H,1,0
+2025-01-29,UCL,2425,Juventus,EU:sport lisboa e benfica (POR),ITA,POR,0,2,A,1,0
+2025-01-29,UCL,2425,Leverkusen,EU:ac sparta praha (CZE),GER,CZE,2,0,H,1,0
+2025-01-29,UCL,2425,Lille,EU:feyenoord rotterdam (NED),FRA,NED,6,1,H,1,0
+2025-01-29,UCL,2425,Manchester City,EU:club brugge kv (BEL),ENG,BEL,3,1,H,1,0
+2025-01-29,UCL,2425,Stuttgart,Paris Saint-Germain,GER,FRA,1,4,A,1,1
+2025-01-30,UEL,2425,Athletic Bilbao,EU:viktoria plzen (CZE),ESP,CZE,3,1,H,1,0
+2025-01-30,UEL,2425,EU:afc ajax (NED),EU:galatasaray (TUR),NED,TUR,2,1,H,0,0
+2025-01-30,UEL,2425,EU:dinamo kiev (UKR),EU:fk rfs (LVA),UKR,LVA,1,0,H,0,0
+2025-01-30,UEL,2425,EU:fc midtjylland (DEN),EU:fenerbahce (TUR),DEN,TUR,2,2,D,0,0
+2025-01-30,UEL,2425,EU:fc twente (NED),EU:besiktas (TUR),NED,TUR,1,0,H,0,0
+2025-01-30,UEL,2425,EU:fcsb (ROU),Manchester United,ROU,ENG,0,2,A,0,1
+2025-01-30,UEL,2425,EU:ferencvarosi tc (HUN),EU:az alkmaar (NED),HUN,NED,4,3,H,0,0
+2025-01-30,UEL,2425,EU:maccabi tel aviv (ISR),EU:fc porto (POR),ISR,POR,0,1,A,0,0
+2025-01-30,UEL,2425,EU:olympiakos piraeus (GRE),EU:qarabag fk (AZE),GRE,AZE,3,0,H,0,0
+2025-01-30,UEL,2425,EU:rangers fc (SCO),EU:union saint-gilloise (BEL),SCO,BEL,2,1,H,0,0
+2025-01-30,UEL,2425,EU:rsc anderlecht (BEL),Hoffenheim,BEL,GER,3,4,A,0,1
+2025-01-30,UEL,2425,EU:slavia praha (CZE),EU:malmo ff (SWE),CZE,SWE,2,2,D,0,0
+2025-01-30,UEL,2425,EU:sporting braga (POR),Lazio,POR,ITA,1,0,H,0,1
+2025-01-30,UEL,2425,Lyon,EU:pfc ludogorets razgrad (BUL),FRA,BUL,1,1,D,1,0
+2025-01-30,UEL,2425,Nice,EU:fk bod/glimt (NOR),FRA,NOR,1,1,D,1,0
+2025-01-30,UEL,2425,Real Sociedad,EU:paok saloniki (GRE),ESP,GRE,2,0,H,1,0
+2025-01-30,UEL,2425,Roma,Eintracht Frankfurt,ITA,GER,2,0,H,1,1
+2025-01-30,UEL,2425,Tottenham Hotspur,EU:if elfsborg (SWE),ENG,SWE,3,0,H,1,0
+2025-02-11,UCL,2425,Brest,Paris Saint-Germain,FRA,FRA,0,3,A,1,1
+2025-02-11,UCL,2425,EU:sporting clube de portugal (POR),Dortmund,POR,GER,0,3,A,0,1
+2025-02-11,UCL,2425,Juventus,EU:psv (NED),ITA,NED,2,1,H,1,0
+2025-02-11,UCL,2425,Manchester City,Real Madrid,ENG,ESP,2,3,A,1,1
+2025-02-12,UCL,2425,EU:as monaco fc (MCO),EU:sport lisboa e benfica (POR),MCO,POR,0,1,A,0,0
+2025-02-12,UCL,2425,EU:celtic fc (SCO),Bayern Munich,SCO,GER,1,2,A,0,1
+2025-02-12,UCL,2425,EU:club brugge kv (BEL),Atalanta,BEL,ITA,2,1,H,0,1
+2025-02-12,UCL,2425,EU:feyenoord rotterdam (NED),Milan,NED,ITA,1,0,H,0,1
+2025-02-13,UEL,2425,EU:az alkmaar (NED),EU:galatasaray (TUR),NED,TUR,4,1,H,0,0
+2025-02-13,UEL,2425,EU:fc midtjylland (DEN),Real Sociedad,DEN,ESP,1,2,A,0,1
+2025-02-13,UEL,2425,EU:fc porto (POR),Roma,POR,ITA,1,1,D,0,1
+2025-02-13,UEL,2425,EU:fc twente (NED),EU:fk bod/glimt (NOR),NED,NOR,2,1,H,0,0
+2025-02-13,UEL,2425,EU:fenerbahce (TUR),EU:rsc anderlecht (BEL),TUR,BEL,3,0,H,0,0
+2025-02-13,UEL,2425,EU:ferencvarosi tc (HUN),EU:viktoria plzen (CZE),HUN,CZE,1,0,H,0,0
+2025-02-13,UEL,2425,EU:paok saloniki (GRE),EU:fcsb (ROU),GRE,ROU,1,2,A,0,0
+2025-02-13,UEL,2425,EU:union saint-gilloise (BEL),EU:afc ajax (NED),BEL,NED,0,2,A,0,0
+2025-02-18,UCL,2425,Atalanta,EU:club brugge kv (BEL),ITA,BEL,1,3,A,1,0
+2025-02-18,UCL,2425,Bayern Munich,EU:celtic fc (SCO),GER,SCO,1,1,D,1,0
+2025-02-18,UCL,2425,EU:sport lisboa e benfica (POR),EU:as monaco fc (MCO),POR,MCO,3,3,D,0,0
+2025-02-18,UCL,2425,Milan,EU:feyenoord rotterdam (NED),ITA,NED,1,1,D,1,0
+2025-02-19,UCL,2425,Dortmund,EU:sporting clube de portugal (POR),GER,POR,0,0,D,1,0
+2025-02-19,UCL,2425,EU:psv (NED),Juventus,NED,ITA,3,1,H,0,1
+2025-02-19,UCL,2425,Paris Saint-Germain,Brest,FRA,FRA,7,0,H,1,1
+2025-02-19,UCL,2425,Real Madrid,Manchester City,ESP,ENG,3,1,H,1,1
+2025-02-20,UEL,2425,EU:afc ajax (NED),EU:union saint-gilloise (BEL),NED,BEL,1,2,A,0,0
+2025-02-20,UEL,2425,EU:fcsb (ROU),EU:paok saloniki (GRE),ROU,GRE,2,0,H,0,0
+2025-02-20,UEL,2425,EU:fk bod/glimt (NOR),EU:fc twente (NED),NOR,NED,5,2,H,0,0
+2025-02-20,UEL,2425,EU:galatasaray (TUR),EU:az alkmaar (NED),TUR,NED,2,2,D,0,0
+2025-02-20,UEL,2425,EU:rsc anderlecht (BEL),EU:fenerbahce (TUR),BEL,TUR,2,2,D,0,0
+2025-02-20,UEL,2425,EU:viktoria plzen (CZE),EU:ferencvarosi tc (HUN),CZE,HUN,3,0,H,0,0
+2025-02-20,UEL,2425,Real Sociedad,EU:fc midtjylland (DEN),ESP,DEN,5,2,H,1,0
+2025-02-20,UEL,2425,Roma,EU:fc porto (POR),ITA,POR,3,2,H,1,0
+2025-03-04,UCL,2425,Dortmund,Lille,GER,FRA,1,1,D,1,1
+2025-03-04,UCL,2425,EU:club brugge kv (BEL),Aston Villa,BEL,ENG,1,3,A,0,1
+2025-03-04,UCL,2425,EU:psv (NED),Arsenal,NED,ENG,1,7,A,0,1
+2025-03-04,UCL,2425,Real Madrid,Atletico Madrid,ESP,ESP,2,1,H,1,1
+2025-03-05,UCL,2425,Bayern Munich,Leverkusen,GER,GER,3,0,H,1,1
+2025-03-05,UCL,2425,EU:feyenoord rotterdam (NED),Inter,NED,ITA,0,2,A,0,1
+2025-03-05,UCL,2425,EU:sport lisboa e benfica (POR),Barcelona,POR,ESP,0,1,A,0,1
+2025-03-05,UCL,2425,Paris Saint-Germain,Liverpool,FRA,ENG,0,1,A,1,1
+2025-03-06,UEL,2425,EU:afc ajax (NED),Eintracht Frankfurt,NED,GER,1,2,A,0,1
+2025-03-06,UEL,2425,EU:az alkmaar (NED),Tottenham Hotspur,NED,ENG,1,0,H,0,1
+2025-03-06,UEL,2425,EU:fcsb (ROU),Lyon,ROU,FRA,1,3,A,0,1
+2025-03-06,UEL,2425,EU:fenerbahce (TUR),EU:rangers fc (SCO),TUR,SCO,1,3,A,0,0
+2025-03-06,UEL,2425,EU:fk bod/glimt (NOR),EU:olympiakos piraeus (GRE),NOR,GRE,3,0,H,0,0
+2025-03-06,UEL,2425,EU:viktoria plzen (CZE),Lazio,CZE,ITA,1,2,A,0,1
+2025-03-06,UEL,2425,Real Sociedad,Manchester United,ESP,ENG,1,1,D,1,1
+2025-03-06,UEL,2425,Roma,Athletic Bilbao,ITA,ESP,2,1,H,1,1
+2025-03-11,UCL,2425,Barcelona,EU:sport lisboa e benfica (POR),ESP,POR,3,1,H,1,0
+2025-03-11,UCL,2425,Inter,EU:feyenoord rotterdam (NED),ITA,NED,2,1,H,1,0
+2025-03-11,UCL,2425,Leverkusen,Bayern Munich,GER,GER,0,2,A,1,1
+2025-03-11,UCL,2425,Liverpool,Paris Saint-Germain,ENG,FRA,0,1,A,1,1
+2025-03-12,UCL,2425,Arsenal,EU:psv (NED),ENG,NED,2,2,D,1,0
+2025-03-12,UCL,2425,Aston Villa,EU:club brugge kv (BEL),ENG,BEL,3,0,H,1,0
+2025-03-12,UCL,2425,Atletico Madrid,Real Madrid,ESP,ESP,1,0,H,1,1
+2025-03-12,UCL,2425,Lille,Dortmund,FRA,GER,1,2,A,1,1
+2025-03-13,UEL,2425,Athletic Bilbao,Roma,ESP,ITA,3,1,H,1,1
+2025-03-13,UEL,2425,EU:olympiakos piraeus (GRE),EU:fk bod/glimt (NOR),GRE,NOR,2,1,H,0,0
+2025-03-13,UEL,2425,EU:rangers fc (SCO),EU:fenerbahce (TUR),SCO,TUR,0,2,A,0,0
+2025-03-13,UEL,2425,Eintracht Frankfurt,EU:afc ajax (NED),GER,NED,4,1,H,1,0
+2025-03-13,UEL,2425,Lazio,EU:viktoria plzen (CZE),ITA,CZE,1,1,D,1,0
+2025-03-13,UEL,2425,Lyon,EU:fcsb (ROU),FRA,ROU,4,0,H,1,0
+2025-03-13,UEL,2425,Manchester United,Real Sociedad,ENG,ESP,4,1,H,1,1
+2025-03-13,UEL,2425,Tottenham Hotspur,EU:az alkmaar (NED),ENG,NED,3,1,H,1,0
+2025-04-08,UCL,2425,Arsenal,Real Madrid,ENG,ESP,3,0,H,1,1
+2025-04-08,UCL,2425,Bayern Munich,Inter,GER,ITA,1,2,A,1,1
+2025-04-09,UCL,2425,Barcelona,Dortmund,ESP,GER,4,0,H,1,1
+2025-04-09,UCL,2425,Paris Saint-Germain,Aston Villa,FRA,ENG,3,1,H,1,1
+2025-04-10,UEL,2425,EU:fk bod/glimt (NOR),Lazio,NOR,ITA,2,0,H,0,1
+2025-04-10,UEL,2425,EU:rangers fc (SCO),Athletic Bilbao,SCO,ESP,0,0,D,0,1
+2025-04-10,UEL,2425,Lyon,Manchester United,FRA,ENG,2,2,D,1,1
+2025-04-10,UEL,2425,Tottenham Hotspur,Eintracht Frankfurt,ENG,GER,1,1,D,1,1
+2025-04-15,UCL,2425,Aston Villa,Paris Saint-Germain,ENG,FRA,3,2,H,1,1
+2025-04-15,UCL,2425,Dortmund,Barcelona,GER,ESP,3,1,H,1,1
+2025-04-16,UCL,2425,Inter,Bayern Munich,ITA,GER,2,2,D,1,1
+2025-04-16,UCL,2425,Real Madrid,Arsenal,ESP,ENG,1,2,A,1,1
+2025-04-17,UEL,2425,Athletic Bilbao,EU:rangers fc (SCO),ESP,SCO,2,0,H,1,0
+2025-04-17,UEL,2425,Eintracht Frankfurt,Tottenham Hotspur,GER,ENG,0,1,A,1,1
+2025-04-17,UEL,2425,Lazio,EU:fk bod/glimt (NOR),ITA,NOR,3,1,H,1,0
+2025-04-17,UEL,2425,Manchester United,Lyon,ENG,FRA,5,4,H,1,1
+2025-04-29,UCL,2425,Arsenal,Paris Saint-Germain,ENG,FRA,0,1,A,1,1
+2025-04-30,UCL,2425,Barcelona,Inter,ESP,ITA,3,3,D,1,1
+2025-05-01,UEL,2425,Athletic Bilbao,Manchester United,ESP,ENG,0,3,A,1,1
+2025-05-01,UEL,2425,Tottenham Hotspur,EU:fk bod/glimt (NOR),ENG,NOR,3,1,H,1,0
+2025-05-06,UCL,2425,Inter,Barcelona,ITA,ESP,4,3,H,1,1
+2025-05-07,UCL,2425,Paris Saint-Germain,Arsenal,FRA,ENG,2,1,H,1,1
+2025-05-08,UEL,2425,EU:fk bod/glimt (NOR),Tottenham Hotspur,NOR,ENG,0,2,A,0,1
+2025-05-08,UEL,2425,Manchester United,Athletic Bilbao,ENG,ESP,4,1,H,1,1
+2025-05-21,UEL,2425,Tottenham Hotspur,Manchester United,ENG,ENG,1,0,H,1,1
+2025-05-31,UCL,2425,Paris Saint-Germain,Inter,FRA,ITA,5,0,H,1,1
+2025-09-16,UCL,2526,Athletic Bilbao,Arsenal,ESP,ENG,0,2,A,1,1
+2025-09-16,UCL,2526,EU:psv (NED),EU:royale union saint-gilloise (BEL),NED,BEL,1,3,A,0,0
+2025-09-16,UCL,2526,EU:sport lisboa e benfica (POR),EU:qarabag agdam fk (AZE),POR,AZE,2,3,A,0,0
+2025-09-16,UCL,2526,Juventus,Dortmund,ITA,GER,4,4,D,1,1
+2025-09-16,UCL,2526,Real Madrid,Marseille,ESP,FRA,2,1,H,1,1
+2025-09-16,UCL,2526,Tottenham Hotspur,Villarreal,ENG,ESP,1,0,H,1,1
+2025-09-17,UCL,2526,Bayern Munich,Chelsea,GER,ENG,3,1,H,1,1
+2025-09-17,UCL,2526,EU:afc ajax (NED),Inter,NED,ITA,0,2,A,0,1
+2025-09-17,UCL,2526,EU:pae olympiakos sfp (GRE),EU:paphos fc (CYP),GRE,CYP,0,0,D,0,0
+2025-09-17,UCL,2526,EU:sk slavia praha (CZE),EU:fk bod/glimt (NOR),CZE,NOR,2,2,D,0,0
+2025-09-17,UCL,2526,Liverpool,Atletico Madrid,ENG,ESP,3,2,H,1,1
+2025-09-17,UCL,2526,Paris Saint-Germain,Atalanta,FRA,ITA,4,0,H,1,1
+2025-09-18,UCL,2526,EU:club brugge kv (BEL),EU:as monaco fc (MCO),BEL,MCO,4,1,H,0,0
+2025-09-18,UCL,2526,EU:fc kbenhavn (DEN),Leverkusen,DEN,GER,2,2,D,0,1
+2025-09-18,UCL,2526,EU:sporting clube de portugal (POR),EU:fk kairat (KAZ),POR,KAZ,4,1,H,0,0
+2025-09-18,UCL,2526,Eintracht Frankfurt,EU:galatasaray sk (TUR),GER,TUR,5,1,H,1,0
+2025-09-18,UCL,2526,Manchester City,Napoli,ENG,ITA,2,0,H,1,1
+2025-09-18,UCL,2526,Newcastle United,Barcelona,ENG,ESP,1,2,A,1,1
+2025-09-30,UCL,2526,Atalanta,EU:club brugge kv (BEL),ITA,BEL,2,1,H,1,0
+2025-09-30,UCL,2526,Atletico Madrid,Eintracht Frankfurt,ESP,GER,5,1,H,1,1
+2025-09-30,UCL,2526,Chelsea,EU:sport lisboa e benfica (POR),ENG,POR,1,0,H,1,0
+2025-09-30,UCL,2526,EU:fk bod/glimt (NOR),Tottenham Hotspur,NOR,ENG,2,2,D,0,1
+2025-09-30,UCL,2526,EU:fk kairat (KAZ),Real Madrid,KAZ,ESP,0,5,A,0,1
+2025-09-30,UCL,2526,EU:galatasaray sk (TUR),Liverpool,TUR,ENG,1,0,H,0,1
+2025-09-30,UCL,2526,EU:paphos fc (CYP),Bayern Munich,CYP,GER,1,5,A,0,1
+2025-09-30,UCL,2526,Inter,EU:sk slavia praha (CZE),ITA,CZE,3,0,H,1,0
+2025-09-30,UCL,2526,Marseille,EU:afc ajax (NED),FRA,NED,4,0,H,1,0
+2025-10-01,UCL,2526,Arsenal,EU:pae olympiakos sfp (GRE),ENG,GRE,2,0,H,1,0
+2025-10-01,UCL,2526,Barcelona,Paris Saint-Germain,ESP,FRA,1,2,A,1,1
+2025-10-01,UCL,2526,Dortmund,Athletic Bilbao,GER,ESP,4,1,H,1,1
+2025-10-01,UCL,2526,EU:as monaco fc (MCO),Manchester City,MCO,ENG,2,2,D,0,1
+2025-10-01,UCL,2526,EU:qarabag agdam fk (AZE),EU:fc kbenhavn (DEN),AZE,DEN,2,0,H,0,0
+2025-10-01,UCL,2526,EU:royale union saint-gilloise (BEL),Newcastle United,BEL,ENG,0,4,A,0,1
+2025-10-01,UCL,2526,Leverkusen,EU:psv (NED),GER,NED,1,1,D,1,0
+2025-10-01,UCL,2526,Napoli,EU:sporting clube de portugal (POR),ITA,POR,2,1,H,1,0
+2025-10-01,UCL,2526,Villarreal,Juventus,ESP,ITA,2,2,D,1,1
+2025-10-21,UCL,2526,Arsenal,Atletico Madrid,ENG,ESP,4,0,H,1,1
+2025-10-21,UCL,2526,Barcelona,EU:pae olympiakos sfp (GRE),ESP,GRE,6,1,H,1,0
+2025-10-21,UCL,2526,EU:fc kbenhavn (DEN),Dortmund,DEN,GER,2,4,A,0,1
+2025-10-21,UCL,2526,EU:fk kairat (KAZ),EU:paphos fc (CYP),KAZ,CYP,0,0,D,0,0
+2025-10-21,UCL,2526,EU:psv (NED),Napoli,NED,ITA,6,2,H,0,1
+2025-10-21,UCL,2526,EU:royale union saint-gilloise (BEL),Inter,BEL,ITA,0,4,A,0,1
+2025-10-21,UCL,2526,Leverkusen,Paris Saint-Germain,GER,FRA,2,7,A,1,1
+2025-10-21,UCL,2526,Newcastle United,EU:sport lisboa e benfica (POR),ENG,POR,3,0,H,1,0
+2025-10-21,UCL,2526,Villarreal,Manchester City,ESP,ENG,0,2,A,1,1
+2025-10-22,UCL,2526,Atalanta,EU:sk slavia praha (CZE),ITA,CZE,0,0,D,1,0
+2025-10-22,UCL,2526,Athletic Bilbao,EU:qarabag agdam fk (AZE),ESP,AZE,3,1,H,1,0
+2025-10-22,UCL,2526,Bayern Munich,EU:club brugge kv (BEL),GER,BEL,4,0,H,1,0
+2025-10-22,UCL,2526,Chelsea,EU:afc ajax (NED),ENG,NED,5,1,H,1,0
+2025-10-22,UCL,2526,EU:as monaco fc (MCO),Tottenham Hotspur,MCO,ENG,0,0,D,0,1
+2025-10-22,UCL,2526,EU:galatasaray sk (TUR),EU:fk bod/glimt (NOR),TUR,NOR,3,1,H,0,0
+2025-10-22,UCL,2526,EU:sporting clube de portugal (POR),Marseille,POR,FRA,2,1,H,0,1
+2025-10-22,UCL,2526,Eintracht Frankfurt,Liverpool,GER,ENG,1,5,A,1,1
+2025-10-22,UCL,2526,Real Madrid,Juventus,ESP,ITA,1,0,H,1,1
+2025-11-04,UCL,2526,Atletico Madrid,EU:royale union saint-gilloise (BEL),ESP,BEL,3,1,H,1,0
+2025-11-04,UCL,2526,EU:fk bod/glimt (NOR),EU:as monaco fc (MCO),NOR,MCO,0,1,A,0,0
+2025-11-04,UCL,2526,EU:pae olympiakos sfp (GRE),EU:psv (NED),GRE,NED,1,1,D,0,0
+2025-11-04,UCL,2526,EU:sk slavia praha (CZE),Arsenal,CZE,ENG,0,3,A,0,1
+2025-11-04,UCL,2526,Juventus,EU:sporting clube de portugal (POR),ITA,POR,1,1,D,1,0
+2025-11-04,UCL,2526,Liverpool,Real Madrid,ENG,ESP,1,0,H,1,1
+2025-11-04,UCL,2526,Napoli,Eintracht Frankfurt,ITA,GER,0,0,D,1,1
+2025-11-04,UCL,2526,Paris Saint-Germain,Bayern Munich,FRA,GER,1,2,A,1,1
+2025-11-04,UCL,2526,Tottenham Hotspur,EU:fc kbenhavn (DEN),ENG,DEN,4,0,H,1,0
+2025-11-05,UCL,2526,EU:afc ajax (NED),EU:galatasaray sk (TUR),NED,TUR,0,3,A,0,0
+2025-11-05,UCL,2526,EU:club brugge kv (BEL),Barcelona,BEL,ESP,3,3,D,0,1
+2025-11-05,UCL,2526,EU:paphos fc (CYP),Villarreal,CYP,ESP,1,0,H,0,1
+2025-11-05,UCL,2526,EU:qarabag agdam fk (AZE),Chelsea,AZE,ENG,2,2,D,0,1
+2025-11-05,UCL,2526,EU:sport lisboa e benfica (POR),Leverkusen,POR,GER,0,1,A,0,1
+2025-11-05,UCL,2526,Inter,EU:fk kairat (KAZ),ITA,KAZ,2,1,H,1,0
+2025-11-05,UCL,2526,Manchester City,Dortmund,ENG,GER,4,1,H,1,1
+2025-11-05,UCL,2526,Marseille,Atalanta,FRA,ITA,0,1,A,1,1
+2025-11-05,UCL,2526,Newcastle United,Athletic Bilbao,ENG,ESP,2,0,H,1,1
+2025-11-25,UCL,2526,Chelsea,Barcelona,ENG,ESP,3,0,H,1,1
+2025-11-25,UCL,2526,Dortmund,Villarreal,GER,ESP,4,0,H,1,1
+2025-11-25,UCL,2526,EU:afc ajax (NED),EU:sport lisboa e benfica (POR),NED,POR,0,2,A,0,0
+2025-11-25,UCL,2526,EU:fk bod/glimt (NOR),Juventus,NOR,ITA,2,3,A,0,1
+2025-11-25,UCL,2526,EU:galatasaray sk (TUR),EU:royale union saint-gilloise (BEL),TUR,BEL,0,1,A,0,0
+2025-11-25,UCL,2526,EU:sk slavia praha (CZE),Athletic Bilbao,CZE,ESP,0,0,D,0,1
+2025-11-25,UCL,2526,Manchester City,Leverkusen,ENG,GER,0,2,A,1,1
+2025-11-25,UCL,2526,Marseille,Newcastle United,FRA,ENG,2,1,H,1,1
+2025-11-25,UCL,2526,Napoli,EU:qarabag agdam fk (AZE),ITA,AZE,2,0,H,1,0
+2025-11-26,UCL,2526,Arsenal,Bayern Munich,ENG,GER,3,1,H,1,1
+2025-11-26,UCL,2526,Atletico Madrid,Inter,ESP,ITA,2,1,H,1,1
+2025-11-26,UCL,2526,EU:fc kbenhavn (DEN),EU:fk kairat (KAZ),DEN,KAZ,3,2,H,0,0
+2025-11-26,UCL,2526,EU:pae olympiakos sfp (GRE),Real Madrid,GRE,ESP,3,4,A,0,1
+2025-11-26,UCL,2526,EU:paphos fc (CYP),EU:as monaco fc (MCO),CYP,MCO,2,2,D,0,0
+2025-11-26,UCL,2526,EU:sporting clube de portugal (POR),EU:club brugge kv (BEL),POR,BEL,3,0,H,0,0
+2025-11-26,UCL,2526,Eintracht Frankfurt,Atalanta,GER,ITA,0,3,A,1,1
+2025-11-26,UCL,2526,Liverpool,EU:psv (NED),ENG,NED,1,4,A,1,0
+2025-11-26,UCL,2526,Paris Saint-Germain,Tottenham Hotspur,FRA,ENG,5,3,H,1,1
+2025-12-09,UCL,2526,Atalanta,Chelsea,ITA,ENG,2,1,H,1,1
+2025-12-09,UCL,2526,Barcelona,Eintracht Frankfurt,ESP,GER,2,1,H,1,1
+2025-12-09,UCL,2526,Bayern Munich,EU:sporting clube de portugal (POR),GER,POR,3,1,H,1,0
+2025-12-09,UCL,2526,EU:as monaco fc (MCO),EU:galatasaray sk (TUR),MCO,TUR,1,0,H,0,0
+2025-12-09,UCL,2526,EU:fk kairat (KAZ),EU:pae olympiakos sfp (GRE),KAZ,GRE,0,1,A,0,0
+2025-12-09,UCL,2526,EU:psv (NED),Atletico Madrid,NED,ESP,2,3,A,0,1
+2025-12-09,UCL,2526,EU:royale union saint-gilloise (BEL),Marseille,BEL,FRA,2,3,A,0,1
+2025-12-09,UCL,2526,Inter,Liverpool,ITA,ENG,0,1,A,1,1
+2025-12-09,UCL,2526,Tottenham Hotspur,EU:sk slavia praha (CZE),ENG,CZE,3,0,H,1,0
+2025-12-10,UCL,2526,Athletic Bilbao,Paris Saint-Germain,ESP,FRA,0,0,D,1,1
+2025-12-10,UCL,2526,Dortmund,EU:fk bod/glimt (NOR),GER,NOR,2,2,D,1,0
+2025-12-10,UCL,2526,EU:club brugge kv (BEL),Arsenal,BEL,ENG,0,3,A,0,1
+2025-12-10,UCL,2526,EU:qarabag agdam fk (AZE),EU:afc ajax (NED),AZE,NED,2,4,A,0,0
+2025-12-10,UCL,2526,EU:sport lisboa e benfica (POR),Napoli,POR,ITA,2,0,H,0,1
+2025-12-10,UCL,2526,Juventus,EU:paphos fc (CYP),ITA,CYP,2,0,H,1,0
+2025-12-10,UCL,2526,Leverkusen,Newcastle United,GER,ENG,2,2,D,1,1
+2025-12-10,UCL,2526,Real Madrid,Manchester City,ESP,ENG,1,2,A,1,1
+2025-12-10,UCL,2526,Villarreal,EU:fc kbenhavn (DEN),ESP,DEN,2,3,A,1,0
+2026-01-20,UCL,2526,EU:fc kbenhavn (DEN),Napoli,DEN,ITA,1,1,D,0,1
+2026-01-20,UCL,2526,EU:fk bod/glimt (NOR),Manchester City,NOR,ENG,3,1,H,0,1
+2026-01-20,UCL,2526,EU:fk kairat (KAZ),EU:club brugge kv (BEL),KAZ,BEL,1,4,A,0,0
+2026-01-20,UCL,2526,EU:pae olympiakos sfp (GRE),Leverkusen,GRE,GER,2,0,H,0,1
+2026-01-20,UCL,2526,EU:sporting clube de portugal (POR),Paris Saint-Germain,POR,FRA,2,1,H,0,1
+2026-01-20,UCL,2526,Inter,Arsenal,ITA,ENG,1,3,A,1,1
+2026-01-20,UCL,2526,Real Madrid,EU:as monaco fc (MCO),ESP,MCO,6,1,H,1,0
+2026-01-20,UCL,2526,Tottenham Hotspur,Dortmund,ENG,GER,2,0,H,1,1
+2026-01-20,UCL,2526,Villarreal,EU:afc ajax (NED),ESP,NED,1,2,A,1,0
+2026-01-21,UCL,2526,Atalanta,Athletic Bilbao,ITA,ESP,2,3,A,1,1
+2026-01-21,UCL,2526,Bayern Munich,EU:royale union saint-gilloise (BEL),GER,BEL,2,0,H,1,0
+2026-01-21,UCL,2526,Chelsea,EU:paphos fc (CYP),ENG,CYP,1,0,H,1,0
+2026-01-21,UCL,2526,EU:galatasaray sk (TUR),Atletico Madrid,TUR,ESP,1,1,D,0,1
+2026-01-21,UCL,2526,EU:qarabag agdam fk (AZE),Eintracht Frankfurt,AZE,GER,3,2,H,0,1
+2026-01-21,UCL,2526,EU:sk slavia praha (CZE),Barcelona,CZE,ESP,2,4,A,0,1
+2026-01-21,UCL,2526,Juventus,EU:sport lisboa e benfica (POR),ITA,POR,2,0,H,1,0
+2026-01-21,UCL,2526,Marseille,Liverpool,FRA,ENG,0,3,A,1,1
+2026-01-21,UCL,2526,Newcastle United,EU:psv (NED),ENG,NED,3,0,H,1,0
+2026-01-28,UCL,2526,Arsenal,EU:fk kairat (KAZ),ENG,KAZ,3,2,H,1,0
+2026-01-28,UCL,2526,Athletic Bilbao,EU:sporting clube de portugal (POR),ESP,POR,2,3,A,1,0
+2026-01-28,UCL,2526,Atletico Madrid,EU:fk bod/glimt (NOR),ESP,NOR,1,2,A,1,0
+2026-01-28,UCL,2526,Barcelona,EU:fc kbenhavn (DEN),ESP,DEN,4,1,H,1,0
+2026-01-28,UCL,2526,Dortmund,Inter,GER,ITA,0,2,A,1,1
+2026-01-28,UCL,2526,EU:afc ajax (NED),EU:pae olympiakos sfp (GRE),NED,GRE,1,2,A,0,0
+2026-01-28,UCL,2526,EU:as monaco fc (MCO),Juventus,MCO,ITA,0,0,D,0,1
+2026-01-28,UCL,2526,EU:club brugge kv (BEL),Marseille,BEL,FRA,3,0,H,0,1
+2026-01-28,UCL,2526,EU:paphos fc (CYP),EU:sk slavia praha (CZE),CYP,CZE,4,1,H,0,0
+2026-01-28,UCL,2526,EU:psv (NED),Bayern Munich,NED,GER,1,2,A,0,1
+2026-01-28,UCL,2526,EU:royale union saint-gilloise (BEL),Atalanta,BEL,ITA,1,0,H,0,1
+2026-01-28,UCL,2526,EU:sport lisboa e benfica (POR),Real Madrid,POR,ESP,4,2,H,0,1
+2026-01-28,UCL,2526,Eintracht Frankfurt,Tottenham Hotspur,GER,ENG,0,2,A,1,1
+2026-01-28,UCL,2526,Leverkusen,Villarreal,GER,ESP,3,0,H,1,1
+2026-01-28,UCL,2526,Liverpool,EU:qarabag agdam fk (AZE),ENG,AZE,6,0,H,1,0
+2026-01-28,UCL,2526,Manchester City,EU:galatasaray sk (TUR),ENG,TUR,2,0,H,1,0
+2026-01-28,UCL,2526,Napoli,Chelsea,ITA,ENG,2,3,A,1,1
+2026-01-28,UCL,2526,Paris Saint-Germain,Newcastle United,FRA,ENG,1,1,D,1,1
+2026-02-17,UCL,2526,Dortmund,Atalanta,GER,ITA,2,0,H,1,1
+2026-02-17,UCL,2526,EU:as monaco fc (MCO),Paris Saint-Germain,MCO,FRA,2,3,A,0,1
+2026-02-17,UCL,2526,EU:galatasaray sk (TUR),Juventus,TUR,ITA,5,2,H,0,1
+2026-02-17,UCL,2526,EU:sport lisboa e benfica (POR),Real Madrid,POR,ESP,0,1,A,0,1
+2026-02-18,UCL,2526,EU:club brugge kv (BEL),Atletico Madrid,BEL,ESP,3,3,D,0,1
+2026-02-18,UCL,2526,EU:fk bod/glimt (NOR),Inter,NOR,ITA,3,1,H,0,1
+2026-02-18,UCL,2526,EU:pae olympiakos sfp (GRE),Leverkusen,GRE,GER,0,2,A,0,1
+2026-02-18,UCL,2526,EU:qarabag agdam fk (AZE),Newcastle United,AZE,ENG,1,6,A,0,1
+2026-02-24,UCL,2526,Atletico Madrid,EU:club brugge kv (BEL),ESP,BEL,4,1,H,1,0
+2026-02-24,UCL,2526,Inter,EU:fk bod/glimt (NOR),ITA,NOR,1,2,A,1,0
+2026-02-24,UCL,2526,Leverkusen,EU:pae olympiakos sfp (GRE),GER,GRE,0,0,D,1,0
+2026-02-24,UCL,2526,Newcastle United,EU:qarabag agdam fk (AZE),ENG,AZE,3,2,H,1,0
+2026-02-25,UCL,2526,Atalanta,Dortmund,ITA,GER,4,1,H,1,1
+2026-02-25,UCL,2526,Juventus,EU:galatasaray sk (TUR),ITA,TUR,3,2,H,1,0
+2026-02-25,UCL,2526,Paris Saint-Germain,EU:as monaco fc (MCO),FRA,MCO,2,2,D,1,0
+2026-02-25,UCL,2526,Real Madrid,EU:sport lisboa e benfica (POR),ESP,POR,2,1,H,1,0
+2026-03-10,UCL,2526,Atalanta,Bayern Munich,ITA,GER,1,6,A,1,1
+2026-03-10,UCL,2526,Atletico Madrid,Tottenham Hotspur,ESP,ENG,5,2,H,1,1
+2026-03-10,UCL,2526,EU:galatasaray sk (TUR),Liverpool,TUR,ENG,1,0,H,0,1
+2026-03-10,UCL,2526,Newcastle United,Barcelona,ENG,ESP,1,1,D,1,1
+2026-03-11,UCL,2526,EU:fk bod/glimt (NOR),EU:sporting clube de portugal (POR),NOR,POR,3,0,H,0,0
+2026-03-11,UCL,2526,Leverkusen,Arsenal,GER,ENG,1,1,D,1,1
+2026-03-11,UCL,2526,Paris Saint-Germain,Chelsea,FRA,ENG,5,2,H,1,1
+2026-03-11,UCL,2526,Real Madrid,Manchester City,ESP,ENG,3,0,H,1,1
+2026-03-17,UCL,2526,Arsenal,Leverkusen,ENG,GER,2,0,H,1,1
+2026-03-17,UCL,2526,Chelsea,Paris Saint-Germain,ENG,FRA,0,3,A,1,1
+2026-03-17,UCL,2526,EU:sporting clube de portugal (POR),EU:fk bod/glimt (NOR),POR,NOR,5,0,H,0,0
+2026-03-17,UCL,2526,Manchester City,Real Madrid,ENG,ESP,1,2,A,1,1
+2026-03-18,UCL,2526,Barcelona,Newcastle United,ESP,ENG,7,2,H,1,1
+2026-03-18,UCL,2526,Bayern Munich,Atalanta,GER,ITA,4,1,H,1,1
+2026-03-18,UCL,2526,Liverpool,EU:galatasaray sk (TUR),ENG,TUR,4,0,H,1,0
+2026-03-18,UCL,2526,Tottenham Hotspur,Atletico Madrid,ENG,ESP,3,2,H,1,1
+2026-04-07,UCL,2526,EU:sporting clube de portugal (POR),Arsenal,POR,ENG,0,1,A,0,1
+2026-04-07,UCL,2526,Real Madrid,Bayern Munich,ESP,GER,1,2,A,1,1
+2026-04-08,UCL,2526,Barcelona,Atletico Madrid,ESP,ESP,0,2,A,1,1
+2026-04-08,UCL,2526,Paris Saint-Germain,Liverpool,FRA,ENG,2,0,H,1,1
+2026-04-14,UCL,2526,Atletico Madrid,Barcelona,ESP,ESP,1,2,A,1,1
+2026-04-14,UCL,2526,Liverpool,Paris Saint-Germain,ENG,FRA,0,2,A,1,1
+2026-04-15,UCL,2526,Arsenal,EU:sporting clube de portugal (POR),ENG,POR,0,0,D,1,0
+2026-04-15,UCL,2526,Bayern Munich,Real Madrid,GER,ESP,4,3,H,1,1
+2026-04-28,UCL,2526,Paris Saint-Germain,Bayern Munich,FRA,GER,5,4,H,1,1
+2026-04-29,UCL,2526,Atletico Madrid,Arsenal,ESP,ENG,1,1,D,1,1
+2026-05-05,UCL,2526,Arsenal,Atletico Madrid,ENG,ESP,1,0,H,1,1
+2026-05-06,UCL,2526,Bayern Munich,Paris Saint-Germain,GER,FRA,1,1,D,1,1
+2026-05-30,UCL,2526,Paris Saint-Germain,Arsenal,FRA,ENG,1,1,D,1,1

@@ -19,6 +19,7 @@ type Recent = {
 };
 
 const OUTCOME = { H: "Home", D: "Draw", A: "Away" } as const;
+const OUTCOME_PHRASE = { H: "home win", D: "draw", A: "away win" } as const;
 
 export function SeasonRecord() {
   const [tally, setTally] = useState<Tally | null>(null);
@@ -53,11 +54,14 @@ export function SeasonRecord() {
   const detailed = mode === "detailed";
 
   return (
-    <section className="rounded-[2rem] bg-coal p-8 sm:p-10">
+    <section className="hero-blue relative overflow-hidden rounded-panel p-6 text-white sm:p-10">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <p className="font-mono text-[11px] tracking-[0.3em] text-lime">SEASON RECORD</p>
+        <div>
+          <p className="inline-flex rounded-full bg-white/10 px-3 py-1 text-[11px] text-cream/80 font-medium">Season record</p>
+          <h2 className="mt-3 font-display text-5xl uppercase leading-[0.9] sm:text-6xl">The receipts.</h2>
+        </div>
         <div
-          className="flex overflow-hidden rounded-full border border-cream/15 font-mono text-[10px] tracking-[0.15em]"
+          className="flex overflow-hidden rounded-full border border-white/25 text-xs font-medium"
           role="group"
           aria-label="Record display mode"
         >
@@ -67,8 +71,8 @@ export function SeasonRecord() {
               type="button"
               aria-pressed={mode === m}
               onClick={() => setMode(m)}
-              className={`px-3 py-1.5 uppercase transition-colors ${
-                mode === m ? "bg-lime text-coal" : "text-cream/60 hover:text-cream"
+              className={`px-3 py-1.5 capitalize transition-colors ${
+                mode === m ? "bg-lime text-coal" : "text-white/80 hover:text-cream"
               }`}
             >
               {m}
@@ -91,31 +95,31 @@ export function SeasonRecord() {
         </p>
       )}
       {!detailed && (
-        <p className="mt-3 max-w-xl text-xs leading-relaxed text-cream/70">
+        <p className="mt-3 max-w-xl text-xs leading-relaxed text-white/80">
           A &ldquo;preseason replay&rdquo; means a past match re-run as if predicted live, before
           knowing the score. Live calls take over from the ship date.
         </p>
       )}
       <div className="mt-3 flex flex-wrap items-baseline gap-x-8 gap-y-2">
-        <p className="font-display text-5xl text-cream sm:text-6xl">
+        <p className="font-display text-7xl leading-none text-lime sm:text-8xl">
           <PopDigits key={`tally-${tally.acc}`} value={`${pct}%`} />
         </p>
         {detailed ? (
-          <p className="font-mono text-xs tracking-[0.2em] text-cream/75">
-            {tally.n} CALLS · LOG-LOSS {tally.log_loss.toFixed(3)}
+          <p className="text-sm text-white/80">
+            {tally.n} calls, log-loss {tally.log_loss.toFixed(3)}
           </p>
         ) : (
-          <p className="flex items-center gap-2 font-mono text-xs tracking-[0.2em] text-cream/75">
-            {tally.n} CALLS
+          <p className="flex items-center gap-2 text-sm text-white/80">
+            {tally.n} calls
             <details className="relative inline-block">
               <summary
-                className="grid h-5 w-5 cursor-pointer list-none place-items-center rounded-full border border-cream/25 text-[11px] text-cream/70 marker:hidden hover:border-lime hover:text-lime [&::-webkit-details-marker]:hidden"
+                className="grid h-5 w-5 cursor-pointer list-none place-items-center rounded-full border border-cream/25 text-[11px] text-white/80 marker:hidden hover:border-lime hover:text-lime [&::-webkit-details-marker]:hidden"
                 aria-label="What is log-loss?"
                 title="What is log-loss?"
               >
                 ⓘ
               </summary>
-              <span className="absolute left-1/2 top-7 z-10 w-56 -translate-x-1/2 rounded-xl border border-cream/15 bg-coal p-3 text-left font-sans text-xs normal-case leading-relaxed tracking-normal text-cream/80 shadow-xl">
+              <span className="absolute left-1/2 top-7 z-10 w-56 -translate-x-1/2 rounded-xl border border-white/20 bg-royaldeep p-3 text-left font-sans text-xs normal-case leading-relaxed tracking-normal text-cream/80 shadow-xl">
                 Log-loss {tally.log_loss.toFixed(3)} — a technical accuracy score where lower is
                 better. Casual reader? Just look at the big percentage.
               </span>
@@ -124,22 +128,22 @@ export function SeasonRecord() {
         )}
       </div>
       {!detailed && (
-        <p className="mt-6 font-mono text-[11px] tracking-[0.2em] text-cream/60">
-          HOW OFTEN MY PREDICTIONS CAME TRUE, GROUPED BY HOW CONFIDENT I WAS
+        <p className="mt-6 text-sm text-white/80">
+          How often my predictions came true, grouped by how confident I was
         </p>
       )}
       <div className={`grid gap-2 sm:grid-cols-5 ${detailed ? "mt-6" : "mt-4"}`}>
         {buckets.map((b) => (
-          <div key={b.bucket} className="rounded-2xl bg-white/5 p-3">
+          <div key={b.bucket} className="rounded-2xl border border-white/25 bg-white/10 p-4 backdrop-blur transition-colors hover:border-lime">
             <p className="font-mono text-[11px] tracking-[0.15em] text-cream/75">{b.bucket}</p>
-            <p className="mt-1 font-display text-2xl text-cream">
+            <p className="mt-1 font-display text-4xl leading-none text-cream">
               {b.acc === null ? (
                 "—"
               ) : (
                 <PopDigits key={`${b.bucket}-${b.acc}`} value={`${(b.acc * 100).toFixed(0)}%`} />
               )}
             </p>
-            <p className="font-mono text-[11px] text-cream/70">
+            <p className="font-mono text-[11px] text-white/80">
               {detailed ? `n=${b.n}` : `(${b.n} ${b.n === 1 ? "game" : "games"})`}
               {b.n < 15 && b.acc !== null && (
                 <span className="ml-1 rounded-full border border-lime/40 px-1.5 py-px text-[9px] tracking-[0.1em] text-lime">
@@ -152,16 +156,17 @@ export function SeasonRecord() {
       </div>
       <div className={`space-y-1.5 ${detailed ? "mt-6" : "mt-2"}`}>
         {recent.map((r) => (
-          <p key={`${r.Date}-${r.Home}-${r.Away}`} className="font-mono text-[11px] tracking-wide">
-            <span className={r.Correct ? "text-lime" : "text-ember"}>
+          <p key={`${r.Date}-${r.Home}-${r.Away}`} className="text-sm">
+            <span className={r.Correct ? "text-lime" : "text-coral"}>
               {r.Correct ? "✓" : "✗"}
             </span>{" "}
             <span className="text-cream">
                 {r.Home} vs {r.Away}
               </span>{" "}
-              <span className="text-cream/65">
-                {OUTCOME[r.Prediction as keyof typeof OUTCOME]} called · {r.Actual} ·{" "}
-                {r.Source === "live" ? "live call" : "preseason replay"}
+              <span className="text-white/80">
+                called {OUTCOME_PHRASE[r.Prediction as keyof typeof OUTCOME_PHRASE] ?? r.Prediction}, finished{" "}
+                {OUTCOME_PHRASE[r.Actual as keyof typeof OUTCOME_PHRASE] ?? r.Actual}
+                {r.Source === "live" ? "" : " (replay)"}
               </span>
           </p>
         ))}

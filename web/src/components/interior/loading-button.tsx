@@ -180,6 +180,8 @@ export type LoadingButtonProps = {
   disabled?: boolean;
   onError?: (error: unknown) => void;
   className?: string;
+  /** "lime": dark labels for a lime-filled button (RESTYLE: Floodlight). */
+  variant?: "ink" | "lime";
 };
 
 export function LoadingButton({
@@ -192,7 +194,9 @@ export function LoadingButton({
   disabled = false,
   onError,
   className = "",
+  variant = "ink",
 }: LoadingButtonProps) {
+  const onLime = variant === "lime";
   const reduced = useReducedMotion();
 
   const { status, run, pending } = useAsyncAction({
@@ -216,25 +220,25 @@ export function LoadingButton({
     {
       key: "idle",
       text: children,
-      tone: "text-cream",
+      tone: onLime ? "text-ink" : "text-cream",
       icon: null,
     },
     {
       key: "pending",
       text: pendingLabel,
-      tone: "text-cream/70",
+      tone: onLime ? "text-ink/70" : "text-cream/70",
       icon: <Spinner still={reduced === true || status !== "pending"} />,
     },
     {
       key: "success",
       text: successLabel,
-      tone: "text-lime",
+      tone: onLime ? "text-ink" : "text-lime",
       icon: <CheckMark />,
     },
     {
       key: "error",
       text: errorLabel,
-      tone: "text-red-400",
+      tone: onLime ? "text-red-700" : "text-red-400",
       icon: <AlertMark />,
     },
   ];

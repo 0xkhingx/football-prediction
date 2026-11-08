@@ -113,3 +113,39 @@ def test_rate_limit_kicks_in():
         assert "Retry-After" in (e.headers or {})
     finally:
         ratelimit._windows.clear()
+
+
+def test_top_picks_ranked_by_confidence(monkeypatch):
+    """Top picks come from this week's fixtures, best-first, capped at n,
+    and a fresh cache answers without re-fetching fixtures."""
+    import pandas as pd
+
+    import api
+
+    week = pd.DataFrame(
+        [
+            {"Date": "2099-01-03", "Div": "E0", "HomeTeam": "Arsenal", "AwayTeam": "Chelsea"},
+            {"Date": "2099-01-03", "Div": "E0", "HomeTeam": "Liverpool", "AwayTeam": "Fulham"},
+            {"Date": "2099-01-04", "Div": "D1", "HomeTeam": "Bayern Munich", "AwayTeam": "Augsburg"},
+        ]
+    )
+    calls = {"n": 0}
+
+    def fake_fetch():
+        calls["n"] += 1
+        return week
+
+    monkeypatch.setattr(api, "fetch_fixtures", fake_fetch)
+    monkeypatch.setattr(api, "_TOP_CACHE", {"key": None, "at": 0.0, "picks": None})
+    r = client.get("/top-picks?n=2")
+    assert r.status_code == 200
+    body = r.json()
+    assert body["considered"] == 3
+    assert len(body["picks"]) == 2
+    confs = [p["confidence"] for p in body["picks"]]
+    assert confs == sorted(confs, reverse=True)
+    for p in body["picks"]:
+        assert abs(p["pH"] + p["pD"] + p["pA"] - 1.0) < 1e-6
+    assert body["week"] == {"start": "2099-01-03", "end": "2099-01-04"}
+    client.get("/top-picks?n=2")
+    assert calls["n"] == 1  # second call served from cache

@@ -1,70 +1,83 @@
 {
   "alignment_check": true,
-  "test_set_size": 146,
+  "test_set_size": 297,
   "test_season": 2627,
-  "odds_coverage": "0/146",
+  "odds_coverage": "297/297",
   "naive": {
-    "log_loss": 1.0780706508457976,
-    "brier": 0.6532699095687922
+    "log_loss": 1.0674188268788232,
+    "brier": 0.6451418160438749
   },
   "no_odds": {
     "logistic_regression": {
-      "log_loss": 1.0196061987824645,
-      "brier": 0.607755536365824
+      "log_loss": 0.968263258122958,
+      "brier": 0.5740544312364535
     },
     "xgboost": {
-      "log_loss": 0.9852373599342071,
-      "brier": 0.5844203361457198
+      "log_loss": 0.9651146886764438,
+      "brier": 0.5718544249987522
     }
   },
   "prod_tuned": {
     "model": "no_odds_xgb_tuned",
     "xgboost_tuned": {
-      "log_loss": 0.988457841732492,
-      "brier": 0.5867688903546958
+      "log_loss": 0.9612840406837149,
+      "brier": 0.5689019948092646
     }
   },
-  "bookmaker": null,
+  "bookmaker": {
+    "log_loss": 0.9698118935747241,
+    "brier": 0.5762578276540596
+  },
   "per_league": [
     {
       "League": "England (E0)",
-      "Matches": 30,
-      "Log-Loss": 1.0294232297707588,
-      "Brier": 0.6180962664020752,
-      "Acc": 0.43333333333333335
+      "Matches": 60,
+      "Log-Loss": 1.0550488071181094,
+      "Brier": 0.6343607712164455,
+      "Acc": 0.4
     },
     {
       "League": "Spain (SP1)",
-      "Matches": 41,
-      "Log-Loss": 1.0132408290062307,
-      "Brier": 0.6029569212093625,
-      "Acc": 0.4878048780487805
+      "Matches": 78,
+      "Log-Loss": 0.9313948950788244,
+      "Brier": 0.547265285206877,
+      "Acc": 0.5384615384615384
     },
     {
       "League": "Italy (I1)",
-      "Matches": 30,
-      "Log-Loss": 0.8401439644655159,
-      "Brier": 0.48067071483420337,
-      "Acc": 0.6333333333333333
+      "Matches": 60,
+      "Log-Loss": 0.8743752144094903,
+      "Brier": 0.5057504231365918,
+      "Acc": 0.6
     },
     {
       "League": "Germany (D1)",
-      "Matches": 18,
-      "Log-Loss": 0.9498494760668742,
-      "Brier": 0.5633344968889684,
-      "Acc": 0.5555555555555556
+      "Matches": 45,
+      "Log-Loss": 0.9661408910414555,
+      "Brier": 0.576306259062765,
+      "Acc": 0.6
     },
     {
       "League": "France (F1)",
-      "Matches": 27,
-      "Log-Loss": 1.0958394261998663,
-      "Brier": 0.6608886607819244,
-      "Acc": 0.4444444444444444
+      "Matches": 54,
+      "Log-Loss": 0.9833978277264417,
+      "Brier": 0.5826468928034386,
+      "Acc": 0.5555555555555556
     }
   ],
   "served": {
     "model": "blend+cal",
-    "log_loss": 0.988457841732492,
-    "brier": 0.5867688903546958
+    "log_loss": 0.9595759794676687,
+    "brier": 0.5673066591802316
+  },
+  "with_odds": {
+    "logistic_regression": {
+      "log_loss": 0.9762465524793377,
+      "brier": 0.5792863403401243
+    },
+    "xgboost": {
+      "log_loss": 0.9709202409824579,
+      "brier": 0.5761363672726314
+    }
   }
 }

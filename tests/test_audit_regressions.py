@@ -1,5 +1,6 @@
 """Regressions for point-in-time serving, fixture ingress and production safety."""
 import json
+from pathlib import Path
 from types import SimpleNamespace
 
 import numpy as np
@@ -124,7 +125,10 @@ def test_completed_season_still_has_champion_and_top_four(monkeypatch):
     assert result["table"][-1]["top4_raw"] == 0
 
 
-def test_retraining_does_not_promote_ensemble(tmp_path, monkeypatch):
+def test_retraining_serves_blend_with_temperature(tmp_path, monkeypatch):
+    """Policy (walk-forward 6/6 SHIP, experiments/results_elo.json): retrain
+    serves the val-tuned blend + one temperature; headline metrics are the
+    served path, and isotonic calibrators are no longer produced."""
     from src import train_tuned_prod as train
 
     class FakeXGB:
@@ -155,10 +159,17 @@ def test_retraining_does_not_promote_ensemble(tmp_path, monkeypatch):
                        ("META_FILE", meta), ("MODEL_DIR", tmp_path), ("REGISTRY_FILE", registry)]:
         monkeypatch.setattr(train, name, path)
     monkeypatch.setattr(train.xgb, "XGBClassifier", lambda **k: FakeXGB())
-    monkeypatch.setattr(train.joblib, "dump", lambda *a: None)
+    dumped: dict = {}
+    monkeypatch.setattr(train.joblib, "dump", lambda obj, path: dumped.__setitem__(Path(path).name, obj))
     train.main()
     result = json.loads(registry.read_text())
-    assert result["ensemble"]["xgb_weight"] == 1.0
-    assert result["ensemble"]["calibrators"] == ""
-    assert result["candidate_ensemble"]["calibrators"]
-    assert result["metrics"]["test_log_loss"] == result["components"]["xgb"]["test_log_loss"]
+    ens = result["ensemble"]
+    assert 0.0 <= ens["xgb_weight"] <= 1.0
+    assert ens["calibrators"] == "no_odds_blend_temperature"
+    assert ens["lr_model"] == "no_odds_lr_prod" and ens["scaler"] == "no_odds_scaler_prod"
+    assert 0.5 <= ens["temperature"] <= 2.0
+    assert "candidate_ensemble" not in result
+    assert result["metrics"]["test_log_loss"] == result["components"]["served_blend_temperature"]["test_log_loss"]
+    cal = dumped["no_odds_blend_temperature.joblib"]
+    assert set(cal) == {0, 1, 2} and cal[0].T == ens["temperature"]
+    assert not any("isotonic" in type(v).__name__.lower() for v in dumped.values())

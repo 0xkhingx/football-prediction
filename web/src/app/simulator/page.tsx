@@ -1,13 +1,16 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
-import { Tabs } from "@/components/interior/tabs";
-import { Kbd } from "@/components/Tooltip";
+import Link from "next/link";
+import { Suspense, useEffect, useMemo, useRef, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { trackEvent } from "@/lib/analytics";
-import { LEAGUES } from "@/lib/constants";
+import { LEAGUES, leagueByCode } from "@/lib/constants";
+import { LeagueMark } from "@/components/LeagueMark";
+import { TeamCrest } from "@/components/TeamCrest";
+import { RingGauge } from "@/components/RingGauge";
+import { PageHeader, Panel } from "@/components/PageHeader";
 
 type Row = { team: string; pts: number; title: string; top4: string; title_raw?: number; top4_raw?: number };
-
 type SortKey = "pts" | "title" | "top4";
 
 const SORT_VALUE: Record<SortKey, (r: Row) => number> = {
@@ -15,26 +18,28 @@ const SORT_VALUE: Record<SortKey, (r: Row) => number> = {
   title: (r) => r.title_raw ?? 0,
   top4: (r) => r.top4_raw ?? 0,
 };
-
 const SORT_LABEL: Record<SortKey, string> = { pts: "Points", title: "Title chance", top4: "Top-4 chance" };
 
 function titleRank(rows: Row[]): Row[] {
   return [...rows].sort((a, b) => (b.title_raw ?? 0) - (a.title_raw ?? 0));
 }
 
-export default function SimulatorPage() {
-  const [league, setLeague] = useState("E0");
+function SimulatorInner() {
+  const params = useSearchParams();
+  const q = params.get("league");
+  const [league, setLeague] = useState<string>(q && LEAGUES.some((l) => l.code === q) ? q : "E0");
   const [rows, setRows] = useState<Row[]>([]);
   const [note, setNote] = useState("");
   const [loaded, setLoaded] = useState(false);
   const [failed, setFailed] = useState(false);
   const [sortKey, setSortKey] = useState<SortKey>("pts");
   const [sortDir, setSortDir] = useState<1 | -1>(-1);
+  const tabs = useRef<(HTMLButtonElement | null)[]>([]);
+  const lg = leagueByCode(league)!;
 
   function toggleSort(key: SortKey) {
-    if (key === sortKey) {
-      setSortDir((d) => (d === -1 ? 1 : -1));
-    } else {
+    if (key === sortKey) setSortDir((d) => (d === -1 ? 1 : -1));
+    else {
       setSortKey(key);
       setSortDir(-1);
     }
@@ -63,130 +68,201 @@ export default function SimulatorPage() {
       });
   }, [league]);
 
+  function onTabKey(e: React.KeyboardEvent) {
+    const i = LEAGUES.findIndex((l) => l.code === league);
+    const step = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+    if (!step) return;
+    e.preventDefault();
+    const next = (i + step + LEAGUES.length) % LEAGUES.length;
+    setLeague(LEAGUES[next].code);
+    tabs.current[next]?.focus();
+  }
+
+  const podium = rows.length >= 3 ? titleRank(rows).slice(0, 3) : [];
+  const maxTitle = Math.max(...podium.map((r) => r.title_raw ?? 0), 0.0001);
+
   return (
     <div className="space-y-3">
-      <section className="rounded-[2rem] bg-cream px-6 py-10 sm:px-12">
-        <p className="text-center font-mono text-[11px] tracking-[0.3em] text-ember">2000 SEASONS SIMULATED</p>
-        <h1 className="mt-2 text-center font-display text-5xl uppercase leading-none text-ember sm:text-7xl">
-          Who lifts it
-        </h1>
-        <p className="mx-auto mt-3 max-w-xl text-center text-sm leading-relaxed text-coal/75">
-          Projected league finishes from 2,000 season simulations — today&apos;s table plus every
-          remaining fixture, with form frozen where it stands now.
-        </p>
-        <div className="mt-6 flex flex-col items-center gap-2">
-          <div className="w-full max-w-xl">
-            <Tabs
-              items={LEAGUES.map((l) => ({ value: l.code, label: l.tag }))}
-              value={league}
-              onValueChange={setLeague}
-              label="League"
-            />
-          </div>
-          <p className="text-center font-mono text-[11px] tracking-[0.15em] text-coal/65">
-            {note ? `${note} — RANGES, NOT PRECISION.` : "TITLE CHANCES AS ROUNDED BANDS, NOT EXACT ODDS."}{" "}
-            <span className="hidden lg:inline">
-              TIP <Kbd>←</Kbd> <Kbd>→</Kbd> SWITCH LEAGUES
-            </span>
-          </p>
-        </div>
-        {!loaded && (
-          <p className="mt-8 text-center font-mono text-xs tracking-[0.25em] text-coal/60">LOADING…</p>
-        )}
-        {loaded && failed && (
-          <p role="alert" className="mx-auto mt-8 max-w-xl rounded-3xl bg-coal p-6 text-center font-mono text-xs tracking-[0.2em] text-cream">
-            SIMULATION UNAVAILABLE — START THE API AND RE-RUN MAKE SIMULATE
-          </p>
-        )}
-        {loaded && !failed && rows.length >= 2 && (
-          <div className="mx-auto mt-8 max-w-2xl rounded-3xl bg-coal p-6 text-center" aria-label="Title outlook">
-            <p className="font-mono text-[11px] tracking-[0.25em] text-lime">TITLE OUTLOOK</p>
-            {(() => {
-              const [first, second] = titleRank(rows);
-              return (
-                <div className="mt-3 flex items-center justify-center gap-6 sm:gap-10">
-                  {[
-                    { r: first, tag: "FRONTRUNNER" },
-                    { r: second, tag: "CHASER" },
-                  ].map(({ r, tag }) => (
-                    <div key={r.team}>
-                      <p className="font-mono text-[10px] tracking-[0.2em] text-cream/60">{tag}</p>
-                      <p className="mt-1 font-display text-2xl uppercase leading-none text-cream sm:text-3xl">
-                        {r.team}
-                      </p>
-                      <p className="mt-1 font-mono text-sm text-lime">
-                        {r.title} <span className="text-cream/60">TITLE</span>
-                      </p>
-                      <p className="font-mono text-[11px] text-cream/60">{r.pts} PTS NOW</p>
-                    </div>
-                  ))}
+      <PageHeader
+        title={<>Who lifts it?</>}
+        sub="Today's table plus every remaining fixture, played out 2,000 times. Chances are rounded bands — ranges, not precision."
+        aside={
+          podium[0] ? (
+            <div key={league} className="glass-light result-enter rounded-3xl p-6 sm:p-7">
+              <p className="text-[11px] text-white/75 font-medium">{lg.name}, title favourite</p>
+              <div className="mt-5 flex items-center gap-6">
+                <RingGauge value={podium[0].title_raw ?? 0} display={String(podium[0].title)} label="Title chance" color="#C6F135" emphasis size={128} />
+                <div className="min-w-0">
+                  <TeamCrest name={podium[0].team} className="h-14 w-14 text-sm" />
+                  <p className="mt-3 font-display text-4xl uppercase leading-[0.9]">{podium[0].team}</p>
+                  <p className="mt-2 text-sm text-white/80">
+                    {podium[0].pts} points so far. Top four: {podium[0].top4}
+                  </p>
                 </div>
-              );
-            })()}
-          </div>
-        )}
-        {loaded && !failed && (
-        <div className="mx-auto mt-6 max-w-2xl overflow-hidden rounded-3xl border-2 border-coal/10">
-          <div className="overflow-x-auto">
-          <table className="w-full bg-white/60 font-mono text-sm tabular-nums">
-            <thead>
-              <tr className="bg-coal text-left text-cream">
-                <th scope="col" className="px-3 py-3 text-[11px] tracking-[0.2em]">#</th>
-                <th scope="col" className="px-5 py-3 text-[11px] tracking-[0.2em]">TEAM</th>
-                {(
-                  [
-                    { key: "pts", label: "PTS" },
-                    { key: "title", label: "TITLE" },
-                    { key: "top4", label: "TOP 4" },
-                  ] as const
-                ).map((c) => (
-                  <th
-                    key={c.key}
-                    scope="col"
-                    aria-sort={sortKey === c.key ? (sortDir === -1 ? "descending" : "ascending") : "none"}
-                    className="px-5 py-3 text-right text-[11px] tracking-[0.2em]"
-                  >
-                    <button
-                      type="button"
-                      onClick={() => toggleSort(c.key)}
-                      aria-label={`Sort by ${SORT_LABEL[c.key]}`}
-                      className="pressable ml-auto flex min-h-[32px] items-center gap-1 rounded px-1 uppercase hover:text-lime"
-                    >
-                      {c.label}
-                      <span aria-hidden="true" className={sortKey === c.key ? "text-lime" : "text-cream/40"}>
-                        {sortKey === c.key ? (sortDir === -1 ? "↓" : "↑") : "↕"}
-                      </span>
-                    </button>
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {sortedRows.map((r, i) => (
-                <tr key={r.team} className="border-t border-coal/10 text-coal transition-colors hover:bg-lime/25">
-                  <td className="px-3 py-2 text-coal/60">{i + 1}</td>
-                  <th scope="row" title={String(r.team)} className="max-w-40 truncate px-5 py-2 text-left font-semibold">{String(r.team)}</th>
-                  <td className="px-5 py-2 text-right">{Number(r.pts)}</td>
-                  <td className="px-5 py-2 text-right font-semibold text-ember">{String(r.title)}</td>
-                  <td className="px-5 py-2 text-right">{String(r.top4)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-          </div>
+              </div>
+              <p className="mt-5 border-t border-white/20 pt-4 text-xs text-white/80">
+                Next best: {podium[1]?.team} ({podium[1]?.title}), {podium[2]?.team} ({podium[2]?.title})
+              </p>
+            </div>
+          ) : undefined
+        }
+        below={
+        <div role="tablist" aria-label="League" className="no-scrollbar -mx-5 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:px-0 lg:flex-wrap lg:overflow-visible">
+          {LEAGUES.map((l, i) => {
+            const on = l.code === league;
+            return (
+              <button
+                key={l.code}
+                ref={(el) => {
+                  tabs.current[i] = el;
+                }}
+                role="tab"
+                aria-selected={on}
+                tabIndex={on ? 0 : -1}
+                onKeyDown={onTabKey}
+                onClick={() => setLeague(l.code)}
+                className={`pressable inline-flex h-12 shrink-0 items-center gap-2 rounded-full pl-1.5 pr-4 text-sm font-medium transition-colors ${
+                  on ? "bg-lime text-ink" : "glass text-cream/85 hover:bg-white/15"
+                }`}
+              >
+                <LeagueMark code={l.code} className="h-8 w-12" tone={on ? "light" : "blue"} />
+                <span className="sm:hidden">{l.name}</span>
+                <span className="hidden sm:inline" aria-hidden>{l.tag}</span>
+                <span className="sr-only hidden sm:inline">{l.name}</span>
+              </button>
+            );
+          })}
         </div>
-        )}
-        {loaded && !failed && (
-          <p className="mx-auto mt-4 max-w-xl text-center text-xs leading-relaxed text-coal/65">
-            Bands round the simulated frequency, so 45–50% means roughly that share of the 2,000
-            seasons — not a bookmaker price. Full method on the{" "}
-            <a href="/model" className="underline decoration-ember decoration-2 underline-offset-2 hover:text-ember">
+        }
+      />
+
+      {!loaded && <Panel><div className="skeleton h-72 rounded-2xl bg-ink/[0.07]" /></Panel>}
+
+      {loaded && failed && (
+        <Panel tone="ink">
+          <p role="alert" className="text-center font-display text-4xl uppercase">Simulation unavailable</p>
+          <p className="mt-2 text-center text-sm text-white/80">Start the API and re-run make simulate.</p>
+        </Panel>
+      )}
+
+      {loaded && !failed && podium.length === 3 && (
+        <Panel tone="ink">
+          <p className="text-[11px] text-lime font-medium">Title race</p>
+          <div className="mt-6 grid gap-3 sm:grid-cols-3">
+            {podium.map((r, i) => (
+              <div
+                key={r.team}
+                className={`relative overflow-hidden rounded-2xl border p-5 ${i === 0 ? "border-lime bg-white/15" : "border-white/25 bg-white/10"}`}
+              >
+                <p aria-hidden className="pointer-events-none absolute -right-2 -top-6 font-display text-[7rem] leading-none text-white/[0.05]">
+                  {i + 1}
+                </p>
+                <div className="relative flex items-center gap-3">
+                  <TeamCrest name={r.team} className="h-12 w-12 text-sm" />
+                  <div className="min-w-0">
+                    <p className="text-[11px] text-white/80 font-medium">{["Favourite", "Chaser", "Outsider"][i]}</p>
+                    <p className="truncate font-display text-3xl uppercase leading-none">{r.team}</p>
+                  </div>
+                </div>
+                <p className={`relative mt-5 font-display text-5xl leading-none ${i === 0 ? "text-lime" : "text-cream"}`}>{r.title}</p>
+                <div className="relative mt-3 h-1.5 overflow-hidden rounded-full bg-white/10">
+                  <div className="bar-grow h-full rounded-full bg-lime" style={{ width: `${((r.title_raw ?? 0) / maxTitle) * 100}%` }} />
+                </div>
+                <p className="relative mt-3 text-xs text-white/80">{r.pts} points so far. Top four: {r.top4}</p>
+              </div>
+            ))}
+          </div>
+        </Panel>
+      )}
+
+      {loaded && !failed && (
+        <Panel>
+          <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
+            <div className="flex items-center gap-3">
+              <LeagueMark code={league} className="h-12 w-12" />
+              <h2 className="font-display text-4xl uppercase leading-none">{lg.name}</h2>
+            </div>
+            <p className="font-mono text-[11px] text-ink/60">{note || "Title chances as rounded bands"}</p>
+          </div>
+          <div className="overflow-hidden rounded-2xl border border-ink/[0.08] bg-white">
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm tabular-nums">
+                <thead>
+                  <tr className="bg-royal text-left text-white">
+                    <th scope="col" className="px-4 py-3 text-[11px] font-medium">#</th>
+                    <th scope="col" className="px-4 py-3 text-[11px] font-medium">Team</th>
+                    {(
+                      [
+                        { key: "pts", label: "Pts" },
+                        { key: "title", label: "Title" },
+                        { key: "top4", label: "Top 4" },
+                      ] as const
+                    ).map((c) => (
+                      <th
+                        key={c.key}
+                        scope="col"
+                        aria-sort={sortKey === c.key ? (sortDir === -1 ? "descending" : "ascending") : "none"}
+                        className="px-4 py-3 text-right"
+                      >
+                        <button
+                          type="button"
+                          onClick={() => toggleSort(c.key)}
+                          aria-label={`Sort by ${SORT_LABEL[c.key]}`}
+                          className="pressable ml-auto flex min-h-[32px] items-center gap-1 rounded px-1 text-[11px] hover:text-lime font-medium"
+                        >
+                          {c.label}
+                          <span aria-hidden className={sortKey === c.key ? "text-lime" : "text-white/80"}>
+                            {sortKey === c.key ? (sortDir === -1 ? "↓" : "↑") : "↕"}
+                          </span>
+                        </button>
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {sortedRows.map((r, i) => (
+                    <tr key={r.team} className="border-t border-ink/[0.06] transition-colors hover:bg-royal/[0.05]">
+                      <td className="px-4 py-2.5 font-mono text-xs text-ink/60">{i + 1}</td>
+                      <th scope="row" className="px-4 py-2.5 text-left font-semibold">
+                        <span className="flex items-center gap-2.5">
+                          <TeamCrest name={String(r.team)} className="h-7 w-7 text-[9px]" />
+                          <span className="max-w-44 truncate" title={String(r.team)}>{String(r.team)}</span>
+                        </span>
+                      </th>
+                      <td className="px-4 py-2.5 text-right font-mono">{Number(r.pts)}</td>
+                      <td className="px-4 py-2.5">
+                        <span className="flex items-center justify-end gap-3">
+                          <span className="hidden h-1.5 w-24 overflow-hidden rounded-full bg-ink/[0.07] sm:block" aria-hidden>
+                            <span className="block h-full rounded-full bg-royal" style={{ width: `${Math.max(2, (r.title_raw ?? 0) * 100)}%` }} />
+                          </span>
+                          <span className="font-mono font-semibold text-royal">{String(r.title)}</span>
+                        </span>
+                      </td>
+                      <td className="px-4 py-2.5 text-right font-mono">{String(r.top4)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <p className="mt-4 max-w-xl text-xs leading-relaxed text-ink/60">
+            Bands round the simulated frequency, so 45–50% means roughly that share of the 2,000 seasons —
+            not a bookmaker price. Full method on the{" "}
+            <Link href="/model" className="font-medium text-royal underline decoration-2 underline-offset-2">
               model page
-            </a>
+            </Link>
             .
           </p>
-        )}
-      </section>
+        </Panel>
+      )}
     </div>
+  );
+}
+
+export default function SimulatorPage() {
+  return (
+    <Suspense>
+      <SimulatorInner />
+    </Suspense>
   );
 }

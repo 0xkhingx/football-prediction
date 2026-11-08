@@ -1,28 +1,39 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
 const ITEMS = [
-  { href: "/", label: "HOME", hint: "LANDING" },
-  { href: "/fixtures", label: "FIXTURES", hint: "THIS WEEK" },
-  { href: "/predict", label: "PREDICT", hint: "NAME YOUR TIE" },
-  { href: "/simulator", label: "SIMULATOR", hint: "TITLE ODDS" },
-  { href: "/model", label: "MODEL", hint: "HONEST NUMBERS" },
+  { href: "/fixtures", label: "Fixtures", hint: "This week" },
+  { href: "/predict", label: "Predict", hint: "Name your tie" },
+  { href: "/simulator", label: "Simulator", hint: "Title odds" },
+  { href: "/model", label: "Model", hint: "Honest numbers" },
 ];
 
-function GitHubIcon() {
+/** Two-pill wordmark: solid MATCHDAY + lime FATE with a speech-bubble tail. */
+export function BrandMark({ onBlue = false }: { onBlue?: boolean }) {
   return (
-    <svg viewBox="0 0 16 16" className="h-4 w-4" fill="currentColor" aria-hidden>
-      <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
-    </svg>
+    <span className="inline-flex items-center font-display text-[13px] font-black uppercase leading-none tracking-tight" style={{ fontStretch: "100%" }}>
+      <span className={`rounded-full px-3 py-2 ${onBlue ? "bg-white text-[#1b3fe4]" : "bg-ink text-cream"}`}>Matchday</span>
+      <span className="relative -ml-1 rounded-full border-2 border-lime bg-lime px-3 py-[6px] text-ink">
+        Fate
+        <svg viewBox="0 0 12 10" className="absolute -bottom-[7px] right-3 h-2.5 w-3" aria-hidden>
+          <path d="M0 0h12L3 10z" fill="#C6F135" />
+        </svg>
+      </span>
+    </span>
   );
 }
 
-/** FLOW pill nav, app-wide: lime logo, MENU dropdown, GitHub icon. */
 export function NavBar() {
   const [open, setOpen] = useState(false);
   const rootRef = useRef<HTMLElement>(null);
+  const pathname = usePathname();
+  // Every page opens on a royal-blue poster, so the nav always sits on blue.
+  const onBlue = true;
+
+  useEffect(() => setOpen(false), [pathname]);
 
   useEffect(() => {
     if (!open) return;
@@ -38,72 +49,85 @@ export function NavBar() {
       document.removeEventListener("mousedown", onDown);
       document.removeEventListener("keydown", onKey);
     };
-  }, [open ]);
+  }, [open]);
+
+  const pill = onBlue
+    ? "border-white/45 text-white hover:border-white hover:bg-white/10"
+    : "border-ink/20 text-ink hover:border-ink hover:bg-ink/5";
+  const activePill = onBlue ? "border-white bg-white text-[#1b3fe4]" : "border-ink bg-ink text-cream";
 
   return (
-    <nav aria-label="Primary" ref={rootRef} className="relative flex items-center justify-between gap-2">
-      <Link href="/" className="font-display text-sm leading-none tracking-wide text-lime sm:text-base">
-        MATCHDAY
-        <span className="block text-[10px] tracking-[0.3em]">FATE</span>
-      </Link>
-      <button
-        type="button"
-        aria-expanded={open}
-        aria-controls="nav-menu"
-        onClick={() => setOpen((v) => !v)}
-        className="pressable absolute left-1/2 min-h-[44px] -translate-x-1/2 rounded-full bg-lime px-5 py-2.5 font-mono text-xs tracking-[0.25em] text-coal sm:px-6 md:hidden"
-      >
-        MENU
-      </button>
-      <div className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-1 md:flex" role="group" aria-label="Primary">
-        {ITEMS.map((item) => (
-          <Link
-            key={item.href}
-            href={item.href}
-            className="pressable rounded-full px-4 py-2.5 font-mono text-[11px] tracking-[0.2em] text-cream/85 hover:bg-white/10 hover:text-cream"
-          >
-            {item.label}
+    <>
+      <nav aria-label="Primary" ref={rootRef} className="absolute inset-x-0 top-0 z-40">
+        <div className="relative mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-5 sm:px-8">
+          <Link href="/" aria-label="Matchday Fate home" className="pressable rounded-full">
+            <BrandMark onBlue={onBlue} />
           </Link>
-        ))}
-      </div>
-      <Link
-        href="https://github.com/0xkhingx/football-prediction"
-        target="_blank"
-        rel="noreferrer"
-        aria-label="GitHub repository"
-        className="pressable rounded-full border border-cream/60 p-2.5 text-cream hover:border-cream"
-      >
-        <GitHubIcon />
-      </Link>
-      {/*
-        Always mounted: first tap pays no mount cost. Visibility handled
-        with opacity/translate/pointer-events; inert keeps hidden links
-        out of keyboard reach. 120ms entrance for tap-instant feel.
-      */}
-      <div
-        id="nav-menu"
-        role="menu"
-        aria-hidden={!open}
-        ref={(el) => {
-          if (el) (el as HTMLElement & { inert?: boolean }).inert = !open;
-        }}
-        className={`absolute left-0 right-0 top-full z-50 mt-2 overflow-hidden rounded-3xl bg-coal p-2 shadow-2xl transition-[opacity,transform] duration-120 ease-out ${
-          open ? "visible opacity-100" : "invisible -translate-y-1 opacity-0"
-        }`}
-      >
-          {ITEMS.map((item) => (
+
+          <div className="hidden items-center gap-2 md:flex">
+            {ITEMS.map((item) => {
+              const active = pathname === item.href;
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  aria-current={active ? "page" : undefined}
+                  className={`pressable rounded-full border px-4 py-1.5 text-[13px] font-medium transition-colors ${active ? activePill : pill}`}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
+          </div>
+
+          <div className="flex items-center gap-2">
             <Link
-              key={item.href}
-              href={item.href}
-              role="menuitem"
-              onClick={() => setOpen(false)}
-              className="flex items-center justify-between rounded-2xl px-5 py-3 font-mono text-xs tracking-[0.25em] text-cream hover:bg-white/10"
+              href="/predict"
+              className={`pressable hidden h-10 items-center rounded-full border px-5 text-sm font-semibold transition-colors sm:inline-flex ${
+                onBlue ? "border-white text-white hover:bg-white hover:text-[#1b3fe4]" : "border-ink text-ink hover:bg-ink hover:text-cream"
+              }`}
             >
-              <span>{item.label}</span>
-              <span className="text-[10px] text-cream/50">{item.hint}</span>
+              Predict a match
             </Link>
-          ))}
+            <button
+              type="button"
+              aria-expanded={open}
+              aria-controls="nav-menu"
+              aria-label={open ? "Close menu" : "Open menu"}
+              onClick={() => setOpen((v) => !v)}
+              className={`pressable grid h-10 w-10 place-items-center rounded-full border md:hidden ${onBlue ? "border-white/60 text-white" : "border-ink/30 text-ink"}`}
+            >
+              <span aria-hidden className="relative block h-3 w-4">
+                <span className={`absolute left-0 h-[2px] w-4 rounded bg-current transition-transform duration-200 ${open ? "top-[5px] rotate-45" : "top-0"}`} />
+                <span className={`absolute left-0 h-[2px] w-4 rounded bg-current transition-transform duration-200 ${open ? "top-[5px] -rotate-45" : "top-[10px]"}`} />
+              </span>
+            </button>
+          </div>
+
+          <div
+            id="nav-menu"
+            aria-hidden={!open}
+            ref={(el) => {
+              if (el) (el as HTMLElement & { inert?: boolean }).inert = !open;
+            }}
+            className={`absolute left-4 right-4 top-full overflow-hidden rounded-3xl bg-white p-2 text-ink shadow-2xl transition-[opacity,transform] duration-150 ease-out sm:left-8 sm:right-8 md:hidden ${
+              open ? "visible opacity-100" : "invisible -translate-y-1 opacity-0"
+            }`}
+          >
+            {ITEMS.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                onClick={() => setOpen(false)}
+                className="flex items-center justify-between rounded-2xl px-5 py-4 hover:bg-royal/[0.06]"
+              >
+                <span className="font-display text-2xl uppercase">{item.label}</span>
+                <span className="text-[11px] text-ink/60 font-medium">{item.hint}</span>
+              </Link>
+            ))}
+          </div>
         </div>
-    </nav>
+      </nav>
+    </>
   );
 }

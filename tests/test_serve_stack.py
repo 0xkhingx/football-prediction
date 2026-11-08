@@ -30,3 +30,17 @@ def test_blend_math():
     assert int(np.argmax(blend)) == 0
     g = apply_honesty_gate(blend)
     assert g["call"] == (float(np.max(blend)) >= g["threshold"])
+
+
+def test_temperature_calibrator_matches_softmax_temperature():
+    from src.calibration import apply_temperature, temperature_calibrators
+
+    p = np.array([[0.6, 0.25, 0.15], [0.34, 0.33, 0.33]])
+    T = 1.2
+    via_serving = apply_calibrators(p, temperature_calibrators(T))
+    z = np.log(p) / T
+    ref = np.exp(z) / np.exp(z).sum(axis=1, keepdims=True)
+    assert np.allclose(via_serving, ref)
+    assert np.allclose(apply_temperature(p, T), ref)
+    # T > 1 softens: top prob shrinks, argmax unchanged.
+    assert via_serving[0].max() < p[0].max() and via_serving[0].argmax() == 0

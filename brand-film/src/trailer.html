@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Matchday Fate — trailer</title>
+<!--
+  Deterministic frame function: window.renderFrame(f) puts the film in the exact
+  state of frame f (30 fps). No clock, no randomness, no CSS animations, so any
+  frame renders directly. Format via ?fmt=16x9 (1920x1080) or ?fmt=9x16 (1080x1920).
+-->
+<style>
+  @font-face { font-family: "Poster"; src: url("../../web/src/fonts/Archivo-Variable.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; }
+  @font-face { font-family: "Body"; src: url("../../web/src/fonts/InterTight-Variable.woff2") format("woff2"); font-weight: 100 900; }
+  @font-face { font-family: "Mono"; src: url("../../web/src/fonts/IBMPlexMono-500.woff2") format("woff2"); font-weight: 500; }
+
+  :root { --royal: #1b3fe4; --lime: #c6f135; --ink: #0c0f0a; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 100%; height: 100%; overflow: hidden; background: var(--royal); }
+  #stage {
+    position: relative; width: 100vw; height: 100vh; overflow: hidden; color: #fff;
+    background-color: var(--royal);
+    background-image: linear-gradient(rgba(255,255,255,.075) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(255,255,255,.075) 1px, transparent 1px);
+    background-size: var(--cell) var(--cell);
+    font-family: "Body", sans-serif;
+  }
+  #light { position: absolute; inset: 0; background: radial-gradient(60% 55% at 50% 40%, rgba(255,255,255,.12), transparent 70%); }
+  .scene { position: absolute; inset: 0; visibility: hidden; }
+  .poster { font-family: "Poster", sans-serif; font-weight: 900; font-stretch: 115%; letter-spacing: -0.035em; word-spacing: .08em; text-transform: uppercase; line-height: .82; }
+  .center { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+  .crest { display: grid; place-items: center; background: #fff; border-radius: 999px; box-shadow: 0 10px 24px -10px rgba(6,18,90,.6); }
+  .crest img { max-width: 76%; max-height: 76%; object-fit: contain; }
+  .white { filter: brightness(0) invert(1) drop-shadow(0 12px 22px rgba(6,18,90,.45)); }
+  .ws { will-change: transform, opacity; }
+
+  /* ——— S1 hook ——— */
+  #s1 .stack { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  #s1 .inner { position: relative; text-align: left; }
+  #s1 .word { display: block; font-size: var(--hook); }
+  #s1 .hash { position: absolute; width: calc(var(--hook) * 1.05); height: calc(var(--hook) * 1.05); left: calc(var(--hook) * -1.1); top: calc(var(--hook) * -.15); }
+
+  /* ——— S2 problem ——— */
+  #s2 .title { position: absolute; left: 0; right: 0; top: var(--s2top); font-size: var(--h2); }
+  #s2 .cards { position: absolute; left: 50%; transform: translateX(-50%); top: var(--cardsTop); display: grid; grid-template-columns: repeat(var(--cols), var(--cardW)); gap: var(--gap); }
+  #s2 .card { height: var(--cardH); border-radius: 22px; background: linear-gradient(160deg, rgba(255,255,255,.3), rgba(255,255,255,.1)); border: 1px solid rgba(255,255,255,.45); display: flex; align-items: center; justify-content: center; gap: 16px; }
+  #s2 .card .crest { width: var(--crestS); height: var(--crestS); }
+  #s2 .card span { font-family: "Mono"; font-size: 15px; opacity: .85; }
+  #s2 .wdl { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+  #s2 .wdl .w { position: absolute; font-size: var(--wdl); }
+  #s2 .wdl .w.lime { color: var(--lime); }
+
+  /* ——— S3 leagues ——— */
+  #s3 .row { position: absolute; left: 50%; transform: translateX(-50%); top: var(--rowTop); display: grid; grid-template-columns: repeat(var(--lcols), var(--logoS)); gap: var(--lgap); }
+  #s3 .slot { width: var(--logoS); height: var(--logoS); display: grid; place-items: center; }
+  #s3 .slot img { max-width: 100%; max-height: 100%; }
+  #s3 .dock { position: absolute; right: var(--dockR); top: var(--dockT); width: var(--dockS); height: var(--dockS); }
+  #s3 .fly { position: absolute; display: grid; place-items: center; visibility: hidden; }
+  #s3 .fly img { max-width: 100%; max-height: 100%; }
+  #s3 .head { position: absolute; left: var(--padX); top: var(--headT); text-align: left; }
+  #s3 .head .name { font-size: var(--h1); display: block; }
+  #s3 .head .sub { font-size: var(--sub); margin-top: 22px; display: block; opacity: .9; }
+
+  /* ——— S4 proof ——— */
+  #s4 .teams { position: absolute; left: var(--padX); right: var(--padX); top: var(--teamsT); display: flex; justify-content: space-between; align-items: flex-start; }
+  #s4 .team { display: flex; flex-direction: column; gap: 18px; }
+  #s4 .team.r { align-items: flex-end; text-align: right; }
+  #s4 .team .crest { width: var(--bigCrest); height: var(--bigCrest); }
+  #s4 .team .nm { font-size: var(--teamName); }
+  #s4 .score { position: absolute; left: 0; right: 0; top: var(--scoreT); }
+  #s4 .score .sc { font-size: var(--score); color: var(--lime); }
+  #s4 .score .lab { font-size: 26px; font-weight: 500; margin-top: 12px; opacity: .9; }
+  #s4 .rings { position: absolute; left: 0; right: 0; top: var(--ringsT); display: flex; justify-content: center; gap: var(--ringGap); }
+  #s4 .ring { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+  #s4 .ring .pct { position: absolute; inset: 0; display: grid; place-items: center; font-family: "Poster"; font-weight: 800; font-stretch: 75%; font-size: calc(var(--ringS) * .25); }
+  #s4 .ring .cap { font-size: 26px; font-weight: 500; opacity: .9; }
+  #s4 .stamp { position: absolute; left: 50%; top: var(--stampT); transform: translateX(-50%); background: var(--lime); color: var(--ink); border-radius: 999px; padding: 18px 40px; font-weight: 700; font-size: var(--stampF); white-space: nowrap; }
+
+  /* ——— S5 top calls ——— */
+  #s5 .title { position: absolute; left: var(--padX); top: var(--s5top); font-size: var(--h2); text-align: left; }
+  #s5 .list { position: absolute; left: var(--padX); right: var(--padX); top: var(--listT); display: flex; flex-direction: column; gap: var(--rowGap); }
+  #s5 .item { display: grid; grid-template-columns: var(--rankW) 1fr var(--barW); align-items: center; gap: 24px; background: #fff; color: var(--ink); border-radius: 18px; padding: var(--rowPad); }
+  #s5 .rank { font-family: "Poster"; font-weight: 900; font-stretch: 100%; font-size: 48px; color: var(--royal); }
+  #s5 .who { display: flex; align-items: center; gap: 14px; font-weight: 600; font-size: var(--rowF); min-width: 0; }
+  #s5 .who .crests { display: flex; }
+  #s5 .who .crest { width: 58px; height: 58px; border: 1px solid rgba(0,0,0,.08); }
+  #s5 .who .crest + .crest { margin-left: -10px; }
+  #s5 .who .call { font-weight: 500; opacity: .7; margin-left: 6px; }
+  #s5 .bar { display: flex; align-items: center; gap: 14px; justify-content: flex-end; }
+  #s5 .track { flex: 1; height: 12px; border-radius: 99px; background: rgba(12,15,10,.08); overflow: hidden; }
+  #s5 .fill { height: 100%; border-radius: 99px; background: var(--lime); width: 0; }
+  #s5 .pc { font-family: "Mono"; font-weight: 500; font-size: 30px; width: 80px; text-align: right; }
+  #s5 .note { position: absolute; left: var(--padX); top: var(--noteT); font-size: var(--sub); opacity: .95; }
+  #s5 .note b { color: var(--lime); }
+
+  /* ——— S6 honesty ——— */
+  #s6 .lines { position: absolute; inset: 0; }
+  #s6 .l { font-size: var(--h1); display: block; }
+  #s6 .small { font-size: 44px; margin-top: 48px; display: block; opacity: .95; }
+
+  /* ——— S7 close ——— */
+  #s7 .mark { position: absolute; left: 50%; top: var(--markT); transform: translate(-50%, -50%); display: flex; align-items: center; }
+  #s7 .pill { font-family: "Poster"; font-weight: 900; font-stretch: 100%; text-transform: uppercase; font-size: var(--pillF); border-radius: 999px; padding: .28em .62em; line-height: 1; }
+  #s7 .pill.a { background: #fff; color: var(--royal); }
+  #s7 .pill.b { background: var(--lime); color: var(--ink); margin-left: -.12em; position: relative; }
+  #s7 .tag { position: absolute; left: 0; right: 0; top: var(--tagT); font-size: var(--tagF); }
+  #s7 .url { position: absolute; left: 0; right: 0; top: var(--urlT); font-family: "Mono"; font-size: var(--urlF); opacity: .9; }
+  #s7 .sticker { position: absolute; right: var(--stickR); bottom: var(--stickB); width: var(--stickS); height: var(--stickS); }
+
+  /* ——— layouts ——— */
+  body.f16x9 { --cell: 56px; --padX: 150px; --hook: 210px; --h1: 150px; --h2: 96px; --sub: 34px;
+    --s2top: 250px; --cardsTop: 470px; --cols: 4; --cardW: 360px; --cardH: 150px; --gap: 22px; --crestS: 84px; --wdl: 330px;
+    --rowTop: 430px; --lcols: 5; --logoS: 190px; --lgap: 90px; --dockR: 150px; --dockT: 150px; --dockS: 300px; --headT: 300px;
+    --teamsT: 110px; --bigCrest: 140px; --teamName: 100px; --scoreT: 330px; --score: 150px; --ringsT: 560px; --ringS: 220px; --ringGap: 110px; --stampT: 900px; --stampF: 42px;
+    --s5top: 80px; --listT: 230px; --rowGap: 14px; --rankW: 60px; --barW: 440px; --rowPad: 18px 30px; --rowF: 32px; --noteT: 965px;
+    --markT: 450px; --pillF: 140px; --tagT: 640px; --tagF: 64px; --urlT: 760px; --urlF: 36px; --stickR: 160px; --stickB: 120px; --stickS: 220px; }
+  body.f9x16 { --cell: 54px; --padX: 70px; --hook: 150px; --h1: 120px; --h2: 82px; --sub: 34px;
+    --s2top: 230px; --cardsTop: 640px; --cols: 2; --cardW: 450px; --cardH: 170px; --gap: 22px; --crestS: 92px; --wdl: 260px;
+    --rowTop: 880px; --lcols: 3; --logoS: 210px; --lgap: 80px; --dockR: 70px; --dockT: 170px; --dockS: 250px; --headT: 520px;
+    --teamsT: 230px; --bigCrest: 170px; --teamName: 66px; --scoreT: 720px; --score: 200px; --ringsT: 1090px; --ringS: 260px; --ringGap: 40px; --stampT: 1560px; --stampF: 44px;
+    --s5top: 200px; --listT: 470px; --rowGap: 16px; --rankW: 46px; --barW: 280px; --rowPad: 18px 22px; --rowF: 26px; --noteT: 1620px;
+    --markT: 800px; --pillF: 82px; --tagT: 960px; --tagF: 60px; --urlT: 1120px; --urlF: 34px; --stickR: 90px; --stickB: 170px; --stickS: 240px; }
+  body.f9x16 #s5 .who .call { display: none; }
+  body.f9x16 #s4 .rings { gap: 30px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="light"></div>
+
+  <section class="scene" id="s1">
+    <div class="stack poster"><div class="inner">
+      <svg class="hash" viewBox="0 0 120 120" fill="none" stroke="#C6F135" stroke-width="17" stroke-linecap="round">
+        <path pathLength="1" d="M44 12 C 40 45, 36 78, 30 110" />
+        <path pathLength="1" d="M86 10 C 82 44, 78 78, 72 108" />
+        <path pathLength="1" d="M12 42 C 45 38, 80 36, 112 34" />
+        <path pathLength="1" d="M8 80 C 42 76, 76 74, 108 72" />
+      </svg>
+      <span class="word ws">Call</span>
+      <span class="word ws">every</span>
+      <span class="word ws">fixture</span>
+    </div></div>
+  </section>
+
+  <section class="scene" id="s2">
+    <div class="title poster center ws">48 matches this week</div>
+    <div class="cards"></div>
+    <div class="wdl poster"><span class="w ws">Win.</span><span class="w ws">Draw.</span><span class="w lime ws">Loss.</span></div>
+  </section>
+
+  <section class="scene" id="s3">
+    <div class="row"></div>
+    <div class="dock"></div>
+    <div class="fly"><img src="../../web/public/logos/premier-league.svg" class="white" alt="" /></div>
+    <div class="head"><span class="name poster ws">Premier League</span><span class="sub ws">England, 10 ties this week</span></div>
+  </section>
+
+  <section class="scene" id="s4">
+    <div class="teams">
+      <div class="team ws" id="tH"><div class="crest"><img src="../../web/public/clubs/arsenal.svg" alt="" /></div><div class="nm poster">Arsenal</div></div>
+      <div class="team r ws" id="tA"><div class="crest"><img src="../../web/public/clubs/chelsea.svg" alt="" /></div><div class="nm poster">Chelsea</div></div>
+    </div>
+    <div class="score center ws"><div class="sc poster">2–0</div><div class="lab">Most likely score, 11.8%</div></div>
+    <div class="rings"></div>
+    <div class="stamp ws">● Call: Arsenal win</div>
+  </section>
+
+  <section class="scene" id="s5">
+    <div class="title poster ws">This week's strongest calls</div>
+    <div class="list"></div>
+    <div class="note ws">Calls this sure came true <b>85%</b> of the time this season.</div>
+  </section>
+
+  <section class="scene" id="s6">
+    <div class="lines center poster">
+      <span class="l ws">No odds in.</span>
+      <span class="l ws">No tips out.</span>
+      <span class="small ws" style="font-family: Body; text-transform: none; letter-spacing: 0; font-weight: 500;">53.5% right across 297 calls this season</span>
+    </div>
+  </section>
+
+  <section class="scene" id="s7">
+    <div class="mark"><span class="pill a ws">Matchday</span><span class="pill b ws">Fate</span></div>
+    <div class="tag center ws" style="font-weight:600">Every fixture has a fate.</div>
+    <div class="url center ws">matchday.vercel.app</div>
+    <svg class="sticker ws" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="100" fill="#C6F135" />
+      <defs><path id="ring" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0" /></defs>
+      <g id="stickText"><text font-family="Poster" font-weight="900" font-size="19" letter-spacing="2.4" fill="#0C0F0A"><textPath href="#ring">PREDICT A MATCH • FREE • NO ODDS • PREDICT A MATCH • FREE • NO ODDS • </textPath></text></g>
+      <path d="M72 128 C 82 96, 102 128, 112 98 C 118 80, 126 76, 134 70" fill="none" stroke="#0C0F0A" stroke-width="9" stroke-linecap="round" />
+      <path d="M112 66 L 136 68 L 132 92" fill="none" stroke="#0C0F0A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </section>
+</div>
+
+<script>
+const fmt = new URLSearchParams(location.search).get("fmt") || "16x9";
+document.body.className = "f" + fmt;
+
+/* ——— real data (brief.md) ——— */
+const P = "../../web/public/";
+const FIXTURES = [
+  ["paris-saint-germain.svg", "troyes.png"], ["dortmund.svg", "elversberg.svg"], ["roma.svg", "sassuolo.svg"],
+  ["arsenal.svg", "hull.png"], ["mainz-05.svg", "bayern-munich.svg"], ["stuttgart.svg", "werder-bremen.svg"],
+  ["inter.svg", "como.svg"], ["atletico-madrid.svg", "barcelona.svg"],
+];
+const LOGOS = ["premier-league.svg", "laliga.svg", "serie-a.svg", "bundesliga-on-dark.svg", "ligue-1.svg"];
+const TOP = [
+  ["Paris Saint-Germain v Troyes", "paris-saint-germain.svg", "troyes.png", "PSG win", 0.82],
+  ["Dortmund v Elversberg", "dortmund.svg", "elversberg.svg", "Dortmund win", 0.746],
+  ["Roma v Sassuolo", "roma.svg", "sassuolo.svg", "Roma win", 0.74],
+  ["Arsenal v Hull", "arsenal.svg", "hull.png", "Arsenal win", 0.737],
+  ["Mainz 05 v Bayern Munich", "mainz-05.svg", "bayern-munich.svg", "Bayern win", 0.685],
+  ["Stuttgart v Werder Bremen", "stuttgart.svg", "werder-bremen.svg", "Stuttgart win", 0.667],
+];
+const RINGS = [["Home win", 0.628, "#C6F135"], ["Draw", 0.22, "rgba(255,255,255,.8)"], ["Away win", 0.152, "#FF6A3D"]];
+
+const cardsEl = document.querySelector("#s2 .cards");
+(fmt === "9x16" ? FIXTURES.slice(0, 6) : FIXTURES).forEach(([h, a]) => {
+  cardsEl.insertAdjacentHTML("beforeend",
+    `<div class="card ws"><div class="crest"><img src="${P}clubs/${h}"></div><span>v</span><div class="crest"><img src="${P}clubs/${a}"></div></div>`);
+});
+const rowEl = document.querySelector("#s3 .row");
+LOGOS.forEach((l, i) => rowEl.insertAdjacentHTML("beforeend",
+  `<div class="slot ws"><img class="${l.includes("on-dark") ? "" : "white"}" style="${l.includes("on-dark") ? "filter:drop-shadow(0 12px 22px rgba(6,18,90,.45))" : ""}" src="${P}logos/${l}" ${i === 0 ? 'data-pl="1"' : ""}></div>`));
+const ringsEl = document.querySelector("#s4 .rings");
+RINGS.forEach(([label, v, c]) => {
+  ringsEl.insertAdjacentHTML("beforeend", `<div class="ring ws"><div style="position:relative;width:var(--ringS);height:var(--ringS)">
+    <svg width="100%" height="100%" viewBox="0 0 100 100" style="transform:rotate(-90deg)"><circle cx="50" cy="50" r="45" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="7"/>
+    <circle class="arc" cx="50" cy="50" r="45" fill="none" stroke="${c}" stroke-width="7" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>
+    <span class="pct" style="color:${label === "Home win" ? "#C6F135" : "#fff"}">0%</span></div><span class="cap">${label}</span></div>`);
+});
+const listEl = document.querySelector("#s5 .list");
+TOP.forEach(([who, h, a, call, c], i) => listEl.insertAdjacentHTML("beforeend",
+  `<div class="item ws"><span class="rank">${i + 1}</span><span class="who"><span class="crests"><span class="crest"><img src="${P}clubs/${h}"></span><span class="crest"><img src="${P}clubs/${a}"></span></span>${who}<span class="call">${call}</span></span>
+   <span class="bar"><span class="track"><span class="fill" data-c="${c}"></span></span><span class="pc">${Math.round(c * 100)}%</span></span></div>`));
+
+/* ——— motion helpers ——— */
+const clamp = (x) => Math.max(0, Math.min(1, x));
+const seg = (f, a, b) => clamp((f - a) / (b - a));
+const outCubic = (t) => 1 - Math.pow(1 - t, 3);
+const outQuart = (t) => 1 - Math.pow(1 - t, 4);
+const inQuart = (t) => t * t * t * t;
+const inOutCubic = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+const outBack = (t) => { const c1 = 1.2, c3 = c1 + 1; return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2); };
+const lerp = (a, b, t) => a + (b - a) * t;
+const H = () => window.innerHeight;
+function set(el, { x = 0, y = 0, s = 1, o = 1, r = 0, blur = 0 } = {}) {
+  el.style.transform = `translate(${x}px, ${y}px) scale(${s}) rotate(${r}deg)`;
+  el.style.opacity = o;
+  el.style.filter = blur ? `blur(${blur}px)` : "";
+}
+/* enter from below (the film's upward current), settle with ease-out */
+const rise = (f, a, d = 14, dist = 0.12) => { const t = outQuart(seg(f, a, a + d)); return { y: (1 - t) * H() * dist, o: t }; };
+/* exit up, accelerating (power4 in), so the next scene's rise reads as the same move */
+const leave = (f, a, d = 14) => { const t = inQuart(seg(f, a, a + d)); return { y: -t * H() * 0.6, o: 1 - t }; };
+const both = (f, inA, outA) => { const r = rise(f, inA), l = leave(f, outA); return { y: r.y + l.y, o: Math.min(r.o, l.o) }; };
+
+const SCENES = [["s1", 0, 89], ["s2", 90, 209], ["s3", 210, 359], ["s4", 360, 539], ["s5", 540, 689], ["s6", 690, 779], ["s7", 780, 899]];
+const $ = (s) => document.querySelector(s);
+const $$ = (s) => [...document.querySelectorAll(s)];
+
+window.renderFrame = function (f) {
+  for (const [id, a, b] of SCENES) $("#" + id).style.visibility = f >= a && f <= b ? "visible" : "hidden";
+  // Elements that escape their scene's visibility must be reset every frame
+  // (determinism: frame f never depends on which frame rendered before it).
+  $("#s3 .fly").style.visibility = "hidden";
+  const stackLeave = leave(f, 76);
+
+  /* S1 hook */
+  if (f <= 89) {
+    $$("#s1 .hash path").forEach((p, i) => (p.style.strokeDashoffset = String(1 - outCubic(seg(f, i * 3, i * 3 + 9)))));
+    $$("#s1 .word").forEach((w, i) => {
+      const a = 15 * (i + 1), t = seg(f, a - 4, a + 6);
+      set(w, { s: lerp(1.14, 1, outQuart(t)), o: t > 0 ? 1 : 0, y: stackLeave.y });
+      w.style.opacity = Math.min(t > 0 ? 1 : 0, stackLeave.o);
+    });
+    $("#s1 .hash").style.transform = `translateY(${stackLeave.y}px)`;
+    $("#s1 .hash").style.opacity = stackLeave.o;
+  }
+
+  /* S2 problem */
+  if (f >= 90 && f <= 209) {
+    set($("#s2 .title"), { ...both(f, 103, 195) });
+    $$("#s2 .card").forEach((c, i) => { const m = both(f, 90 + i * 3, 195 + (i % 4)); set(c, { ...m, o: Math.min(m.o, f >= 147 ? 1 - seg(f, 147, 150) * 0.75 : 1) }); });
+    $$("#s2 .wdl .w").forEach((w, i) => {
+      const a = 150 + i * 15, t = seg(f, a - 3, a + 5), out = i < 2 ? seg(f, a + 13, a + 15) : 0;
+      const l = leave(f, 195);
+      set(w, { s: lerp(1.2, 1, outQuart(t)), o: Math.min(t > 0 ? 1 - out : 0, l.o), y: l.y });
+    });
+  }
+
+  /* S3 leagues: flat row, then the Premier League logo flies to the dock */
+  if (f >= 210 && f <= 359) {
+    const slots = $$("#s3 .slot");
+    slots.forEach((s, i) => {
+      const r = rise(f, 210 + i * 4);
+      const sink = i === 0 ? 0 : outCubic(seg(f, 270, 290));
+      set(s, { y: r.y + sink * 80, o: Math.min(r.o, 1 - sink), s: 1 - sink * 0.2 });
+      if (i === 0) s.style.opacity = f >= 270 ? 0 : r.o;
+    });
+    const fly = $("#s3 .fly"), st = $("#stage").getBoundingClientRect();
+    const a = slots[0].getBoundingClientRect(), d = $("#s3 .dock").getBoundingClientRect();
+    const t = inOutCubic(seg(f, 270, 300)), l = leave(f, 345);
+    fly.style.left = lerp(a.left, d.left, t) - st.left + "px";
+    fly.style.top = lerp(a.top + (f < 270 ? 0 : 0), d.top, t) - st.top + "px";
+    fly.style.width = fly.style.height = lerp(a.width, d.width, t) + "px";
+    fly.style.visibility = f >= 270 && f <= 359 ? "visible" : "hidden";
+    fly.style.transform = `translateY(${l.y}px)`;
+    fly.style.opacity = l.o;
+    const nm = $("#s3 .head .name"), sub = $("#s3 .head .sub");
+    const tn = outCubic(seg(f, 292, 306)), ts = outCubic(seg(f, 305, 317));
+    set(nm, { y: (1 - tn) * 26 + l.y, o: Math.min(tn, l.o), blur: (1 - tn) * 8 });
+    set(sub, { y: (1 - ts) * 18 + l.y, o: Math.min(ts, l.o) });
+  }
+
+  /* S4 proof */
+  if (f >= 360 && f <= 539) {
+    const l = leave(f, 525);
+    const th = outQuart(seg(f, 360, 380)), ta = outQuart(seg(f, 364, 384));
+    set($("#tH"), { x: -(1 - th) * 260, o: Math.min(th, l.o), y: l.y });
+    set($("#tA"), { x: (1 - ta) * 260, o: Math.min(ta, l.o), y: l.y });
+    $$("#s4 .ring").forEach((rg, i) => {
+      const r = rise(f, 392 + i * 3);
+      set(rg, { y: r.y + l.y, o: Math.min(r.o, l.o) });
+      const v = RINGS[i][1], fill = outCubic(seg(f, 400 + i * 4, 445));
+      rg.querySelector(".arc").setAttribute("stroke-dashoffset", String(1 - v * fill));
+      rg.querySelector(".pct").textContent = (v * 100 * fill).toFixed(1) + "%";
+    });
+    const sc = seg(f, 447, 455);
+    set($("#s4 .score"), { s: lerp(1.25, 1, outQuart(sc)), o: Math.min(sc > 0 ? 1 : 0, l.o), y: l.y });
+    const sp = seg(f, 476, 484);
+    const stamp = $("#s4 .stamp");
+    stamp.style.transform = `translateX(-50%) translateY(${l.y}px) scale(${lerp(1.35, 1, outBack(sp))}) rotate(${lerp(-6, -2, sp)}deg)`;
+    stamp.style.opacity = Math.min(sp > 0 ? 1 : 0, l.o);
+  }
+
+  /* S5 top calls */
+  if (f >= 540 && f <= 689) {
+    const l = leave(f, 675);
+    set($("#s5 .title"), { ...both(f, 540, 675) });
+    $$("#s5 .item").forEach((it, i) => {
+      const r = rise(f, 552 + i * 6, 14, 0.08);
+      set(it, { y: r.y + l.y, o: Math.min(r.o, l.o) });
+      const fill = it.querySelector(".fill");
+      fill.style.width = Number(fill.dataset.c) * 100 * outCubic(seg(f, 560 + i * 6, 590 + i * 6)) + "%";
+    });
+    const n = outCubic(seg(f, 630, 644));
+    set($("#s5 .note"), { y: (1 - n) * 20 + l.y, o: Math.min(n, l.o) });
+  }
+
+  /* S6 honesty: stillness before the climax — no camera move, just arrivals */
+  if (f >= 690 && f <= 779) {
+    $$("#s6 .lines > *").forEach((el, i) => {
+      const a = [700, 715, 735][i], t = outCubic(seg(f, a, a + 12)), out = seg(f, 768, 779);
+      set(el, { y: (1 - t) * 24, o: t * (1 - out), blur: (1 - t) * 6 });
+    });
+  }
+
+  /* S7 close: the wordmark pills collide on the hit (792), then hold as the poster */
+  if (f >= 780) {
+    const t = outBack(seg(f, 780, 792));
+    set($("#s7 .pill.a"), { x: lerp(-window.innerWidth * 0.55, 0, t), o: f >= 780 ? 1 : 0 });
+    set($("#s7 .pill.b"), { x: lerp(window.innerWidth * 0.55, 0, t), o: f >= 780 ? 1 : 0 });
+    const squash = f >= 792 ? 1 + 0.06 * Math.max(0, 1 - (f - 792) / 6) : 1;
+    $("#s7 .mark").style.transform = `translate(-50%, -50%) scale(${squash})`;
+    const tg = outCubic(seg(f, 805, 818)), ur = outCubic(seg(f, 820, 832));
+    set($("#s7 .tag"), { y: (1 - tg) * 24, o: tg, blur: (1 - tg) * 6 });
+    set($("#s7 .url"), { y: (1 - ur) * 18, o: ur });
+    const sk = outCubic(seg(f, 830, 850));
+    const stk = $("#s7 .sticker");
+    stk.style.transform = `translateX(${(1 - sk) * 420}px) rotate(${(1 - sk) * 220}deg)`;
+    stk.style.opacity = sk;
+    $("#stickText").setAttribute("transform", `rotate(${(f - 830) * 1.2} 100 100)`);
+  }
+};
+
+window.ready = Promise.all([document.fonts.ready, ...[...document.images].map((im) => im.complete ? 1 : new Promise((r) => { im.onload = im.onerror = r; }))]).then(() => { window.renderFrame(0); return true; });
+</script>
+</body>
+</html>

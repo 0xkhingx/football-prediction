@@ -1,77 +1,47 @@
-import { useEffect, useState } from "react";
-import { pct } from "@/lib/format";
-import { ReelNumber } from "./AnimatedDigits";
+import { RingGauge } from "./RingGauge";
 import { Tooltip } from "./Tooltip";
 import type { Prediction } from "@/lib/types";
-import { OUTCOME_LABEL } from "@/lib/types";
 
-const BAR_COLOR: Record<string, string> = {
-  H: "bg-home",
-  D: "bg-draw",
-  A: "bg-away",
-};
+const RING_COLOR: Record<string, string> = { H: "#C6F135", D: "rgba(255,255,255,.75)", A: "#FF6A3D" };
 
+/** Three-way split on a blue surface: one ring per outcome + the call stamp. */
 export function ProbBar({ prediction }: { prediction: Prediction }) {
   const rows = [
-    { key: "H", label: "HOME", value: prediction.pH },
-    { key: "D", label: "DRAW", value: prediction.pD },
-    { key: "A", label: "AWAY", value: prediction.pA },
+    { key: "H", label: "Home win", value: prediction.pH },
+    { key: "D", label: "Draw", value: prediction.pD },
+    { key: "A", label: "Away win", value: prediction.pA },
   ];
-  // Grow bars from zero on each new matchup (decorative; disabled under reduced motion).
-  const [grown, setGrown] = useState(false);
-  useEffect(() => {
-    setGrown(false);
-    const frame = requestAnimationFrame(() => requestAnimationFrame(() => setGrown(true)));
-    return () => cancelAnimationFrame(frame);
-  }, [prediction.home, prediction.away]);
+
   return (
-    <div className="space-y-3">
-      {rows.map((r, i) => (
-        <div key={r.key}>
-          <div className="mb-1 flex justify-between font-mono text-xs tracking-[0.2em] text-coal/70">
-            <span>
-              {r.label}{" "}
-              {prediction.prediction === r.key && (
-                <span className="text-ember">
-                  ●<span className="sr-only"> (model pick)</span>
-                </span>
-              )}
-            </span>
-            <ReelNumber value={pct(r.value)} />
+    <div>
+      <div className="flex items-start justify-center gap-3 max-sm:[zoom:0.8] sm:gap-12">
+        {rows.map((r) => (
+          <div key={`${prediction.home}-${prediction.away}-${r.key}`} className={prediction.prediction === r.key ? "" : "opacity-80"}>
+            <RingGauge value={r.value} label={r.label} color={RING_COLOR[r.key]} emphasis={prediction.prediction === r.key} size={124} />
+            {prediction.prediction === r.key && <span className="sr-only"> (model pick)</span>}
           </div>
-          <div className="h-3 overflow-hidden rounded-full bg-coal/10">
-            <div
-              className={`bar-grow h-full rounded-full ${BAR_COLOR[r.key]}`}
-              style={{
-                width: grown ? `${Math.min(100, Math.max(0, r.value * 100))}%` : "0%",
-                transitionDelay: `${i * 60}ms`,
-              }}
-            />
-          </div>
-        </div>
-      ))}
-      <p className="pt-1 font-display text-2xl uppercase text-coal">
-        <Tooltip tip="Fair-play XGBoost on 23 pre-match signals. No bookmaker odds in, no tips out.">
-          <span>
-            {OUTCOME_LABEL[prediction.prediction]} · {pct(prediction.confidence)}
+        ))}
+      </div>
+      <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+        <Tooltip
+          tip={
+            prediction.call
+              ? "Confidence cleared 45%, so the model stamps this call."
+              : "Confidence under 45%: probabilities shown, but the model makes no call."
+          }
+        >
+          <span
+            className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold ${
+              prediction.call ? "bg-lime text-ink" : "border border-white/30 text-white/80"
+            }`}
+          >
+            {prediction.call && <span aria-hidden>●</span>}
+            {prediction.call
+              ? `Call: ${prediction.prediction === "H" ? `${prediction.home} win` : prediction.prediction === "A" ? `${prediction.away} win` : "draw"}`
+              : "Too close to call"}
           </span>
         </Tooltip>
-      </p>
-      <Tooltip
-        tip={
-          prediction.call
-            ? "Confidence cleared 45%, so the model stamps this call."
-            : "Confidence under 45%: probabilities shown, but the model makes no call."
-        }
-      >
-        <span
-          className={`inline-block rounded-full px-4 py-1.5 font-mono text-[11px] tracking-[0.25em] ${
-            prediction.call ? "bg-coal text-lime" : "bg-coal/10 text-coal/70"
-          }`}
-        >
-          {prediction.call_label}
-        </span>
-      </Tooltip>
+      </div>
     </div>
   );
 }

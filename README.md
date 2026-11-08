@@ -8,16 +8,19 @@ This repo covers the data pipeline and model. The live site consumes model outpu
 
 ## Results
 
-Test set: 146 matches, held out chronologically (trained on seasons 2015/16–2024/25, validated on 2025/26, tested on the 2026/27 partial window 2026-08-15 to 2026-09-07 — see [Methodology](#methodology)). Primary metric is log loss, benchmarked against bookmaker-implied probabilities as the practical ceiling.
+Test set: 297 matches, held out chronologically (trained on seasons 2015/16–2024/25, validated on 2025/26, tested on the 2026/27 partial window 2026-08-15 to 2026-10-12 — see [Methodology](#methodology)). Primary metric is log loss, benchmarked against bookmaker-implied probabilities as the practical ceiling.
 
-| Model                        | Log Loss ↓ | Notes                                                              |
-|------------------------------|-----------|---------------------------------------------------------------------|
-| Naive (training prior)       | 1.0781    | Always predicts the training class distribution                     |
-| Logistic Regression          | 1.0196    | Linear baseline (accuracy 48.6%)                                    |
-| XGBoost (tuned, fair-play)   | **0.9885**| Production model (`no_odds_xgb_tuned`, accuracy 50.7%) — no odds features |
-| Bookmaker (Bet365, benchmark)| n/a on this window | No B365 odds coverage for the 2026/27-partial test set (0/146), so no bookmaker log loss can be computed here — disclosed on purpose rather than substituted |
+| Model                          | Log Loss ↓ | Notes                                                              |
+|--------------------------------|-----------|---------------------------------------------------------------------|
+| Naive (training prior)         | 1.0674    | Always predicts the training class distribution                     |
+| Logistic Regression            | 0.9683    | Linear baseline                                                     |
+| XGBoost (tuned, fair-play)     | 0.9613    | `no_odds_xgb_tuned` alone — no odds features                        |
+| **Served: XGB+LR blend, temperature-calibrated** | **0.9596** | Production path (w=0.35 XGB, T=1.05, both fit on 2025/26 val; accuracy 53.5%) |
+| Bookmaker (Bet365, normalized) | 0.9698    | 297/297 odds coverage                                               |
 
-Because the current test window has no odds coverage, the locked full-season benchmark is the honest bookmaker comparison — archived in `models/evaluation_2425_locked.json` (2024/25 test, 1,752 matches, full B365 coverage):
+The served model edging Bet365 on this window is **not** evidence it beats the bookmaker: the paired-bootstrap 95% CI on the gap is [−0.007, +0.027] (n=297), i.e. noise. Over full seasons the bookmaker is still ahead (below).
+
+The locked full-season benchmark remains the honest bookmaker comparison — archived in `models/evaluation_2425_locked.json` (2024/25 test, 1,752 matches, full B365 coverage):
 
 | Model (2024/25 locked, n=1,752)      | Log Loss ↓ |
 |--------------------------------------|-----------|
@@ -26,14 +29,14 @@ Because the current test window has no odds coverage, the locked full-season ben
 | XGBoost-tuned, fair-play (PROD)      | **0.9853**|
 | Bookmaker (Bet365, normalized)       | 0.9647    |
 
-Secondary metrics tracked in `evaluate.py`: Brier score (tuned XGB 0.5868 vs. naive 0.6533 on the current window), accuracy, per-league breakdown, and a calibration curve (predicted probability vs. observed frequency) — see `notebooks/calibration_plot.png`.
+Secondary metrics tracked in `evaluate.py`: Brier score (served 0.5673 vs. naive 0.6451 on the current window), accuracy, per-league breakdown, and a calibration curve (predicted probability vs. observed frequency) — see `notebooks/calibration_plot.png`.
 
 **Read on the numbers:** the model beats a naive baseline by a meaningful margin (~0.09 log-loss points) and does so without ever seeing an odds-derived feature. It does not yet beat the bookmaker — on the full-season locked test the gap is ~0.02 log-loss points. That gap is expected (bookmakers price in information this model doesn't have, like team news and market sentiment) and is reported here deliberately rather than hidden.
 
 ## Approach
 
 - **Data source:** [football-data.co.uk](https://www.football-data.co.uk) — historical CSVs, seasons 2015/16 through 2024/25 — plus [openfootball/football.json](https://github.com/openfootball/football.json) for 2025/26–2026/27 via `src/pull_openfootball.py`
-- **Model:** XGBoost multiclass classifier (H/D/A), tuned (`max_depth=3`, `learning_rate=0.1`, `n_estimators=750`, subsample/colsample 0.5 — see `models/xgb_best_params.json`)
+- **Model:** XGBoost multiclass classifier (H/D/A), tuned (`max_depth=3`, `learning_rate=0.1`, `n_estimators=750`, subsample/colsample 0.5 — see `models/xgb_best_params.json`), blended with the logistic regression and temperature-calibrated (`src/calibration.py`). The blend was promoted on a 6-season walk-forward test, not the small live window: +0.0030 log loss, 95% CI [+0.0019, +0.0041], better in 6/6 seasons (`experiments/results_elo.json`)
 - **Baseline:** Logistic regression + "always predict training prior" naive
 - **Features (23 total):** Elo ratings (+ margin-adjusted Elo), rolling form (5/10-match windows), head-to-head streak, rest days, league context, recent goals/shots/shots-on-target/corners
 - **Evaluation:** Log loss vs. bookmaker-implied probabilities (where odds exist), with Brier score, accuracy, and calibration as secondary checks
@@ -53,7 +56,10 @@ This is the difference between a backtest that looks good and a model that would
 
 - **Elo dominates.** Per the tuned model's feature importances, margin-adjusted Elo difference (`EloDiffMargin`, 0.26) alone carries ~6× the weight of any single form or goals feature, with raw `EloDiff` second (0.13). Strength ratings do almost all the work; everything else is refinement.
 - **The surprise was what *didn't* matter.** Rest days (`HomeRest`/`AwayRest`, ~0.024 each) sit in the bottom half of importances, head-to-head streak is dead last (0.019), and gated walk-forward experiments (`experiments/results_batch.json`) explicitly REJECTED rest-differential, fixture congestion, game-number, derby, and points-per-game variants — none beat baseline across all folds. Shots-on-target averages outrank raw goals averages, i.e. chance quality beats scorelines.
-- **What I'd try next:** player-level availability (injuries/suspensions/lineups) is the biggest known blind spot vs. the bookmaker; then expanding beyond the top 5 leagues for more training volume, and ensembling the tuned XGB with the logistic regression (which wins on calibration stability even when it loses on log loss).
+- **Better Elo didn't make a better model.** Tuning Elo itself (K-factor, home advantage, between-season regression to the mean, promoted-team entry rating; `src/experiment_elo.py`, tuned only on seasons ≤2019/20) clearly improved Elo on its own, but inside the full model the gain vanished (+0.0003, 4/6 seasons) — form and goals features already capture what the tweaks add. REJECTED, prod Elo unchanged.
+- **Ensembling did.** Blending XGB with the logistic regression plus one temperature parameter passed the ship rule in all 6 seasons and now serves. The earlier isotonic calibration (rejected for overfitting) is gone.
+- **European results didn't help domestic predictions.** Feeding 2,312 Champions League / Europa League results (`src/pull_european.py`, openfootball) into Elo as rating-only updates linked the five leagues on one scale and helped Elo alone, but made the served model slightly *worse* (−0.0013, better in 1/6 seasons; `experiments/results_europe.json`). REJECTED. Likely cause: the model predicts within-league matches, where a cross-league scale adds noise rather than signal.
+- **What I'd try next:** player-level availability (injuries/suspensions/lineups) is the biggest known blind spot vs. the bookmaker; then expanding beyond the top 5 leagues for more training volume.
 
 ## Project Structure
 

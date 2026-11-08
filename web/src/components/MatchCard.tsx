@@ -1,41 +1,56 @@
 import Link from "next/link";
 import { formatDate } from "@/lib/weeks";
+import { leagueByCode } from "@/lib/constants";
 import type { Fixture } from "@/lib/types";
+import { LeagueMark } from "./LeagueMark";
+import { TeamCrest } from "./TeamCrest";
 
-export function MatchCard({ fixture, tone = "card" }: { fixture: Fixture; tone?: "card" | "inset" }) {
+/** Fixture card: crest vs crest, names, kickoff, predict pill. */
+export function MatchCard({ fixture }: { fixture: Fixture }) {
   const href = `/predict?home=${encodeURIComponent(fixture.home)}&away=${encodeURIComponent(fixture.away)}&date=${encodeURIComponent(fixture.date)}`;
-  // Runtime guards: schema-validated data should always be strings, but a
-  // malformed backend row must degrade to labels, never crash or print NaN.
+  // Runtime guards: a malformed backend row must degrade to labels, never crash.
+  const home = typeof fixture.home === "string" ? fixture.home : "TBC";
+  const away = typeof fixture.away === "string" ? fixture.away : "TBC";
+  const lg = leagueByCode(fixture.league);
   const leagueLabel =
-    typeof fixture.league_name === "string" && fixture.league_name.trim() !== ""
-      ? fixture.league_name.toUpperCase()
-      : typeof fixture.league === "string" && fixture.league.trim() !== ""
-        ? fixture.league.toUpperCase()
-        : "LEAGUE TBC";
-  const roundLabel =
-    typeof fixture.round === "string" && fixture.round.trim() !== "" ? `${fixture.round.toUpperCase()} · ` : "";
+    lg?.name ??
+    (typeof fixture.league_name === "string" && fixture.league_name.trim() !== "" ? fixture.league_name : "League TBC");
+  const round = typeof fixture.round === "string" && fixture.round.trim() !== "" ? fixture.round : null;
+
   return (
     <Link
       href={href}
-      aria-label={`Predict ${fixture.home} versus ${fixture.away}`}
-      className={`pressable lift block rounded-3xl p-5 hover:shadow-xl ${
-        tone === "inset" ? "bg-white" : "bg-cream"
-      }`}
+      aria-label={`Predict ${home} versus ${away}`}
+      className="pressable lift group flex flex-col rounded-2xl border border-ink/[0.07] bg-white p-5 transition-shadow duration-300 hover:shadow-[0_20px_40px_-20px_rgba(12,15,10,.35)]"
     >
-      <p className="font-mono text-[11px] tracking-[0.22em] text-coal/70">
-        <time dateTime={typeof fixture.date === "string" ? fixture.date : undefined}>
+      <div className="flex items-center justify-between gap-2">
+        <span className="flex min-w-0 items-center gap-2">
+          <LeagueMark code={fixture.league} className="h-6 w-10" />
+          <span className="truncate text-[11px] text-ink/60 font-medium">
+            {leagueLabel}
+            {round ? `, ${round}` : ""}
+          </span>
+        </span>
+      </div>
+      <div className="mt-5 grid grid-cols-[1fr_auto_1fr] items-start gap-2 text-center">
+        <div className="flex flex-col items-center gap-2">
+          <TeamCrest name={home} className="h-14 w-14 text-base" />
+          <p className="font-display text-xl uppercase leading-[0.95]">{home}</p>
+        </div>
+        <span className="mt-4 text-[11px] text-ink/60 font-medium">vs</span>
+        <div className="flex flex-col items-center gap-2">
+          <TeamCrest name={away} className="h-14 w-14 text-base" />
+          <p className="font-display text-xl uppercase leading-[0.95]">{away}</p>
+        </div>
+      </div>
+      <div className="mt-5 flex items-center justify-between gap-2 border-t border-ink/[0.07] pt-4">
+        <time dateTime={typeof fixture.date === "string" ? fixture.date : undefined} className="font-mono text-[11px] text-ink/60">
           {formatDate(fixture.date)}
         </time>
-        {" · "}
-        {roundLabel}
-        {leagueLabel}
-      </p>
-      <p className="mt-2 font-display text-2xl uppercase leading-none text-coal">
-        {fixture.home} <span className="text-ember">vs</span> {fixture.away}
-      </p>
-      <span className="mt-3 inline-flex min-h-[36px] items-center gap-2 rounded-full bg-coal px-4 py-1.5 font-mono text-[11px] tracking-[0.22em] text-cream">
-        VIEW PREDICTION <span aria-hidden="true">→</span>
-      </span>
+        <span className="inline-flex h-9 items-center gap-1.5 rounded-full bg-lime px-4 text-xs font-semibold text-ink transition-colors group-hover:bg-royal group-hover:text-white">
+          Predict
+        </span>
+      </div>
     </Link>
   );
 }

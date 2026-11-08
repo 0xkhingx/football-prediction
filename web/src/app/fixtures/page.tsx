@@ -1,20 +1,47 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
-import { LeagueAccordion } from "@/components/LeagueAccordion";
+import Link from "next/link";
+import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useSearchParams } from "next/navigation";
+import { MatchCard } from "@/components/MatchCard";
+import { FixtureTable } from "@/components/FixtureTable";
 import { SeasonRecord } from "@/components/SeasonRecord";
-import { PillCta } from "@/components/Motif";
-import { Kbd } from "@/components/Tooltip";
+import { LeagueMark } from "@/components/LeagueMark";
+import { Panel } from "@/components/PageHeader";
+import { FixturesPoster } from "@/components/FixturesPoster";
+import { LEAGUES, leagueByCode, type LeagueCode } from "@/lib/constants";
 import { FixtureSchema, type Fixture } from "@/lib/types";
-import { groupByLeague, groupWeeks, leadLeague, nearestWeekIndex } from "@/lib/weeks";
+import { formatDate, groupByLeague, groupWeeks, nearestWeekIndex } from "@/lib/weeks";
 
-export default function FixturesPage() {
+function StateCard({ title, body }: { title: string; body: string }) {
+  return (
+    <div className="hero-blue rounded-2xl p-8 text-center text-white" role="alert">
+      <p className="font-display text-4xl uppercase leading-none">{title}</p>
+      <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-white/80">{body}</p>
+      <Link
+        href="/predict"
+        className="pressable mt-5 inline-flex h-11 items-center gap-2 rounded-full bg-lime pl-5 pr-1.5 text-sm font-semibold text-ink"
+      >
+        Manual predictor
+        <span aria-hidden className="grid h-8 w-8 place-items-center rounded-full bg-royal text-white">→</span>
+      </Link>
+    </div>
+  );
+}
+
+function FixturesInner() {
+  const params = useSearchParams();
+  const initialLeague = params.get("league");
   const [fixtures, setFixtures] = useState<Fixture[]>([]);
   const [rawCount, setRawCount] = useState(0);
   const [loaded, setLoaded] = useState(false);
   const [backendError, setBackendError] = useState<string | null>(null);
   const [weekIdx, setWeekIdx] = useState<number | null>(null);
-  const [expanded, setExpanded] = useState<string | null>(null);
+  const [day, setDay] = useState<string | null>(null); // ISO date, null = whole week
+  const [view, setView] = useState<"cards" | "table">("cards");
+  const [league, setLeague] = useState<string>(
+    initialLeague && LEAGUES.some((l) => l.code === initialLeague) ? initialLeague : "ALL",
+  );
 
   useEffect(() => {
     fetch("/api/fixtures")
@@ -27,10 +54,7 @@ export default function FixturesPage() {
         setFixtures(valid);
         if (valid.length > 0) {
           const weeks = groupWeeks(valid);
-          const wi = nearestWeekIndex(weeks);
-          setWeekIdx((prev) => prev ?? wi);
-          const w = weeks[wi];
-          setExpanded((prev) => prev ?? (w ? leadLeague(groupByLeague(w.fixtures)) : null));
+          setWeekIdx((prev) => prev ?? nearestWeekIndex(weeks));
         }
         setLoaded(true);
       })
@@ -43,119 +67,193 @@ export default function FixturesPage() {
   const weeks = useMemo(() => groupWeeks(fixtures), [fixtures]);
   const week = weekIdx === null ? null : (weeks[weekIdx] ?? null);
   const groups = useMemo(() => (week ? groupByLeague(week.fixtures) : []), [week]);
+  const days = useMemo(() => Array.from(new Set((week?.fixtures ?? []).map((f) => f.date))).sort(), [week]);
+
+  // Open on the next match day (today or later) the first time fixtures load,
+  // so the page starts with one day's ties instead of the whole week. Picking
+  // "All days" afterwards is respected.
+  const autoDay = useRef(false);
+  useEffect(() => {
+    if (autoDay.current || days.length === 0) return;
+    autoDay.current = true;
+    const now = new Date();
+    const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+    setDay(days.find((d) => d >= today) ?? days[0]);
+  }, [days]);
+  const visible = useMemo(
+    () =>
+      groups
+        .map((g) => ({ ...g, fixtures: day ? g.fixtures.filter((f) => f.date === day) : g.fixtures }))
+        .filter((g) => g.fixtures.length > 0 && (league === "ALL" || g.code === league)),
+    [groups, league, day],
+  );
+  const dayCount = (d: string) =>
+    (week?.fixtures ?? []).filter((f) => f.date === d && (league === "ALL" || f.league === league)).length;
   // Backend returned rows but none survived validation: data is corrupt, and
   // saying "offseason" would be a lie. Surface it as a data problem instead.
   const corruptData = loaded && !backendError && rawCount > 0 && fixtures.length === 0;
+  const total = week?.fixtures.length ?? 0;
+
+  const pickLeague = useCallback((c: string | null) => {
+    setLeague(c ?? "ALL");
+    const url = new URL(window.location.href);
+    if (c) url.searchParams.set("league", c);
+    else url.searchParams.delete("league");
+    window.history.replaceState(null, "", url);
+  }, []);
+
+  const counts = useMemo(() => Object.fromEntries(groups.map((g) => [g.code, g.fixtures.length])), [groups]);
 
   function goWeek(next: number) {
-    const clamped = Math.max(0, Math.min(weeks.length - 1, next));
-    setWeekIdx(clamped);
-    const w = weeks[clamped];
-    setExpanded(w ? leadLeague(groupByLeague(w.fixtures)) : null);
+    setWeekIdx(Math.max(0, Math.min(weeks.length - 1, next)));
+    setDay(null);
   }
 
   return (
     <div className="space-y-3">
-      {/* FIXTURES FIRST — this is what users came to do. Season record
-          supports it from below rather than leading the page. */}
-      <section
-        className="rounded-[2rem] bg-emberdark/40 px-6 py-10 sm:px-10"
-        aria-labelledby="this-week-heading"
-      >
-        <div className="mb-5 flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <h1 id="this-week-heading" className="font-display text-3xl uppercase text-cream sm:text-5xl">
-              This week
-            </h1>
-            {week && (
-              <p className="mt-2 text-sm leading-relaxed text-cream/85">
-                {week.label} · {week.fixtures.length} {week.fixtures.length === 1 ? "tie" : "ties"} — tap a
-                league to see predictions
-              </p>
-            )}
-          </div>
-        </div>
-        {week && weeks.length > 1 && (
-          <div className="mb-5 flex flex-wrap items-center gap-2" role="group" aria-label="Fixture week">
-            <button
-              type="button"
-              disabled={weekIdx === 0}
-              onClick={() => goWeek((weekIdx ?? 0) - 1)}
-              className="pressable min-h-[44px] rounded-full bg-cream px-5 py-2 font-mono text-xs tracking-[0.2em] text-coal disabled:opacity-40"
-            >
-              ← PREV
-            </button>
-            <span className="font-mono text-xs tracking-[0.2em] text-cream/80">
-              {(weekIdx ?? 0) + 1} / {weeks.length}
-            </span>
-            <button
-              type="button"
-              disabled={weekIdx === weeks.length - 1}
-              onClick={() => goWeek((weekIdx ?? 0) + 1)}
-              className="pressable min-h-[44px] rounded-full bg-cream px-5 py-2 font-mono text-xs tracking-[0.2em] text-coal disabled:opacity-40"
-            >
-              NEXT →
-            </button>
-            <span className="ml-1 hidden font-mono text-[11px] tracking-[0.15em] text-cream/60 lg:inline">
-              <Kbd>↑</Kbd> <Kbd>↓</Kbd> MOVE · <Kbd>ENTER</Kbd> OPENS A LEAGUE
-            </span>
-          </div>
-        )}
-      {!loaded && (
-        <div className="grid gap-3 sm:grid-cols-2" aria-hidden>
-          {[0, 1, 2, 3].map((i) => (
-            <div key={i} className="rounded-3xl bg-cream p-5">
-              <div className="skeleton h-3 w-2/3 rounded-full bg-coal/15" />
-              <div className="skeleton mt-3 h-7 w-5/6 rounded-lg bg-coal/15" />
-              <div className="skeleton mt-4 h-7 w-24 rounded-full bg-coal/15" />
-            </div>
-          ))}
-        </div>
-      )}
-      {loaded && backendError && (
-        <div className="rounded-3xl bg-coal p-8 text-center" role="alert">
-          <p className="font-display text-3xl uppercase text-cream">Can&apos;t reach the model</p>
-          <p className="mx-auto mt-2 max-w-md font-mono text-xs tracking-[0.2em] text-cream/75">
-            {backendError.toUpperCase()} — START THE API OR TRY MANUAL PREDICT
-          </p>
-          <div className="mt-5">
-            <PillCta href="/predict">Manual predictor</PillCta>
-          </div>
-        </div>
-      )}
-      {loaded && !backendError && corruptData && (
-        <div className="rounded-3xl bg-coal p-8 text-center" role="alert">
-          <p className="font-display text-3xl uppercase text-cream">Fixture data looked wrong</p>
-          <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-cream/75">
-            The model returned {rawCount} {rawCount === 1 ? "row" : "rows"} but none had a usable
-            date and teams, so nothing is shown rather than guessing. Try the manual predictor.
-          </p>
-          <div className="mt-5">
-            <PillCta href="/predict">Manual predictor</PillCta>
-          </div>
-        </div>
-      )}
-      {loaded && !backendError && !corruptData && !week && (
-          <div className="rounded-3xl bg-cream p-8 text-center">
-            <p className="font-display text-3xl uppercase text-coal">Offseason — no ties right now</p>
-            <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-coal/75">
-              Pick any matchup manually and the model will still call it from history.
-            </p>
-            <div className="mt-5">
-              <PillCta href="/predict">Manual predictor</PillCta>
-            </div>
-          </div>
-        )}
+      <FixturesPoster
+        league={league === "ALL" ? null : (league as LeagueCode)}
+        onLeague={pickLeague}
+        weekLabel={week?.label ?? null}
+        counts={counts}
+      />
+
+      <Panel>
         {week && (
-          <LeagueAccordion
-            groups={groups}
-            expanded={expanded}
-            onToggle={(code) => setExpanded((prev) => (prev === code ? null : code))}
+          <div className="mb-8 flex flex-wrap items-center gap-3">
+            <div className="no-scrollbar -mx-1 flex min-w-0 flex-1 items-center gap-2 overflow-x-auto px-1 pb-1" role="group" aria-label="Fixture day">
+              <button
+                type="button"
+                disabled={weekIdx === 0}
+                onClick={() => goWeek((weekIdx ?? 0) - 1)}
+                aria-label="Previous week"
+                className="pressable grid h-14 w-11 shrink-0 place-items-center rounded-2xl border border-ink/10 bg-white text-ink hover:border-royal disabled:opacity-30"
+              >
+                ←
+              </button>
+              <button
+                type="button"
+                aria-pressed={day === null}
+                onClick={() => setDay(null)}
+                className={`pressable flex h-14 shrink-0 flex-col items-center justify-center rounded-2xl px-4 transition-colors ${
+                  day === null ? "bg-royal text-white" : "border border-ink/10 bg-white text-ink hover:border-royal"
+                }`}
+              >
+                <span className="text-[11px] opacity-70 font-medium">Week</span>
+                <span className="text-sm font-bold">All days</span>
+              </button>
+              {days.map((d) => {
+                const [dow, dd] = formatDate(d).split(" ");
+                const on = day === d;
+                const n = dayCount(d);
+                return (
+                  <button
+                    key={d}
+                    type="button"
+                    aria-pressed={on}
+                    aria-label={`${formatDate(d)}, ${n} ${n === 1 ? "tie" : "ties"}`}
+                    onClick={() => setDay(d)}
+                    disabled={n === 0}
+                    className={`pressable flex h-14 w-14 shrink-0 flex-col items-center justify-center rounded-2xl transition-colors disabled:opacity-35 ${
+                      on ? "bg-lime text-ink" : "border border-ink/10 bg-white text-ink hover:border-royal"
+                    }`}
+                  >
+                    <span className="text-[11px] opacity-60 font-medium">{dow}</span>
+                    <span className="text-lg font-bold leading-none">{dd}</span>
+                  </button>
+                );
+              })}
+              <button
+                type="button"
+                disabled={weekIdx === weeks.length - 1}
+                onClick={() => goWeek((weekIdx ?? 0) + 1)}
+                aria-label="Next week"
+                className="pressable grid h-14 w-11 shrink-0 place-items-center rounded-2xl border border-ink/10 bg-white text-ink hover:border-royal disabled:opacity-30"
+              >
+                →
+              </button>
+            </div>
+            <div className="hidden shrink-0 rounded-full border border-ink/10 bg-white p-1 md:flex" role="group" aria-label="View">
+              {(["cards", "table"] as const).map((v) => (
+                <button
+                  key={v}
+                  type="button"
+                  aria-pressed={view === v}
+                  onClick={() => setView(v)}
+                  className={`h-9 rounded-full px-4 text-sm font-medium capitalize transition-colors ${view === v ? "bg-royal text-white" : "text-ink/70 hover:text-ink"}`}
+                >
+                  {v}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {!loaded && (
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3" aria-hidden>
+            {[0, 1, 2, 3, 4, 5].map((i) => (
+              <div key={i} className="skeleton h-56 rounded-2xl bg-ink/[0.07]" />
+            ))}
+          </div>
+        )}
+        {loaded && backendError && (
+          <StateCard title="Can't reach the model" body={`${backendError}. Start the API, or call any tie by hand in the manual predictor.`} />
+        )}
+        {loaded && !backendError && corruptData && (
+          <StateCard
+            title="Fixture data looked wrong"
+            body={`The model returned ${rawCount} ${rawCount === 1 ? "row" : "rows"} but none had a usable date and teams, so nothing is shown rather than guessing.`}
           />
         )}
-      </section>
+        {loaded && !backendError && !corruptData && !week && (
+          <StateCard title="Offseason — no ties right now" body="Pick any matchup manually and the model will still call it from history." />
+        )}
+
+        {week && visible.length === 0 && (
+          <div className="rounded-2xl border border-dashed border-ink/20 p-10 text-center">
+            <p className="font-display text-3xl uppercase">No {leagueByCode(league)?.name} ties this week</p>
+            <button type="button" onClick={() => pickLeague(null)} className="pressable mt-4 inline-flex h-10 items-center rounded-full bg-royal px-5 text-sm font-medium text-white">
+              Show all leagues
+            </button>
+          </div>
+        )}
+
+        <div key={league} className="result-enter space-y-10">
+          {visible.map((g) => (
+            <section key={g.code} aria-labelledby={`lg-${g.code}`}>
+              {league === "ALL" && (
+                <div className="mb-4 flex items-center gap-3">
+                  <LeagueMark code={g.code} className="h-10 w-10" />
+                  <h2 id={`lg-${g.code}`} className="font-display text-3xl uppercase leading-none sm:text-4xl">
+                    {g.name}
+                  </h2>
+                  <span className="rounded-full bg-royal/[0.08] px-2.5 py-1 font-mono text-[11px] text-royal">{g.fixtures.length}</span>
+                </div>
+              )}
+              <div className={`grid gap-3 sm:grid-cols-2 lg:grid-cols-3 ${view === "table" ? "md:hidden" : ""}`}>
+                {g.fixtures.map((f) => (
+                  <MatchCard key={`${f.date}-${f.home}-${f.away}`} fixture={f} />
+                ))}
+              </div>
+              {view === "table" && (
+                <div className="hidden md:block">
+                  <FixtureTable fixtures={g.fixtures} showLeague={false} />
+                </div>
+              )}
+            </section>
+          ))}
+        </div>
+      </Panel>
 
       <SeasonRecord />
     </div>
+  );
+}
+
+export default function FixturesPage() {
+  return (
+    <Suspense>
+      <FixturesInner />
+    </Suspense>
   );
 }

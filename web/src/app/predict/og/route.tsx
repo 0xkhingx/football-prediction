@@ -3,13 +3,22 @@ import { API_BASE } from "@/lib/constants";
 
 export const runtime = "edge";
 
+const ROYAL = "#1B3FE4";
+const LIME = "#C6F135";
+const INK = "#0C0F0A";
+
+// Archivo Black (SIL OFL), static TTF: the renderer can't read our WOFF2 files.
+const poster = fetch(new URL("./ArchivoBlack-Regular.ttf", import.meta.url)).then((r) => r.arrayBuffer());
+const P = "Archivo Black";
+
+/** Share card (1200×630): the site's royal-blue poster, the call in words. */
 export async function GET(req: Request) {
   const { searchParams } = new URL(req.url);
-  const clip = (s: string | null, fallback: string) => (s ?? fallback).slice(0, 24).toUpperCase();
+  const clip = (s: string | null, fallback: string) => (s ?? fallback).slice(0, 26);
   const home = clip(searchParams.get("home"), "Arsenal");
   const away = clip(searchParams.get("away"), "Chelsea");
 
-  let call = "H";
+  let callText = "";
   let conf = "";
   let score = "";
   try {
@@ -18,22 +27,24 @@ export async function GET(req: Request) {
     const r = await fetch(`${API_BASE}/predict`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ home: searchParams.get("home") ?? "Arsenal", away: searchParams.get("away") ?? "Chelsea", date: searchParams.get("date") ?? undefined }),
+      body: JSON.stringify({ home, away, date: searchParams.get("date") ?? undefined }),
       signal: ctl.signal,
     });
     clearTimeout(timer);
     if (r.ok) {
       const b = await r.json();
-      call = b.prediction ?? "H";
+      const who = b.prediction === "H" ? `${b.home ?? home} win` : b.prediction === "A" ? `${b.away ?? away} win` : "Draw";
+      callText = b.call === false ? "Too close to call" : who;
       conf = typeof b.confidence === "number" ? `${Math.round(b.confidence * 100)}%` : "";
       if (b.scoreline?.shown) score = `${b.scoreline.h}–${b.scoreline.a}`;
     }
   } catch {
-    /* static fallback copy below */
+    /* card still renders with the matchup alone */
   }
 
-  const title = `${home} vs ${away}`;
-  const titleSize = title.length > 24 ? 64 : 92;
+  const fontData = await poster;
+  const title = `${home} v ${away}`;
+  const titleSize = title.length > 28 ? 66 : title.length > 20 ? 84 : 104;
 
   return new ImageResponse(
     (
@@ -42,44 +53,56 @@ export async function GET(req: Request) {
           width: "1200px",
           height: "630px",
           display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          background: "#2563EB",
+          flexDirection: "column",
+          justifyContent: "space-between",
+          padding: "64px 72px",
+          backgroundColor: ROYAL,
+          color: "white",
+          position: "relative",
         }}
       >
-        <div
-          style={{
-            width: "1080px",
-            height: "510px",
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "center",
-            justifyContent: "center",
-            background: "#FAF5EC",
-            borderRadius: "48px",
-          }}
-        >
-          <div style={{ fontFamily: "monospace", fontSize: 28, letterSpacing: 8, color: "#2563EB" }}>
-            MATCHDAY FATE
+        {/* the poster grid, drawn as lines (the renderer can't do gradient grids) */}
+        {Array.from({ length: 22 }, (_, i) => (
+          <div key={`v${i}`} style={{ position: "absolute", top: 0, bottom: 0, left: i * 56, width: 1, background: "rgba(255,255,255,0.08)" }} />
+        ))}
+        {Array.from({ length: 12 }, (_, i) => (
+          <div key={`h${i}`} style={{ position: "absolute", left: 0, right: 0, top: i * 56, height: 1, background: "rgba(255,255,255,0.08)" }} />
+        ))}
+        {/* wordmark: two pills, like the site nav */}
+        <div style={{ display: "flex", alignItems: "center" }}>
+          <div style={{ display: "flex", background: "white", color: ROYAL, borderRadius: 999, padding: "10px 22px", fontSize: 26, fontFamily: P }}>
+            MATCHDAY
           </div>
-          <div style={{ display: "flex", fontSize: titleSize, fontWeight: 900, color: "#161412", marginTop: 16 }}>
-            <span>
-              {home} vs {away}
-            </span>
+          <div style={{ display: "flex", background: LIME, color: INK, borderRadius: 999, padding: "10px 22px", fontSize: 26, fontWeight: 900, marginLeft: -6 }}>
+            FATE
           </div>
-          <div style={{ display: "flex", fontSize: 64, fontWeight: 900, color: "#2563EB", marginTop: 8 }}>
-            <span>
-              MODEL CALLS {call}
-              {conf ? ` · ${conf}` : ""}
-              {score ? ` · ${score}` : ""}
-            </span>
-          </div>
-          <div style={{ fontFamily: "monospace", fontSize: 22, letterSpacing: 4, color: "#16141299", marginTop: 24 }}>
-            FAIR-PLAY XGB · NO ODDS · NOT BETTING ADVICE
-          </div>
+        </div>
+
+        <div style={{ display: "flex", flexDirection: "column" }}>
+          <div style={{ display: "flex", fontSize: titleSize, fontFamily: P, letterSpacing: -2, lineHeight: 1 }}>{title}</div>
+          {callText ? (
+            <div style={{ display: "flex", alignItems: "center", marginTop: 36 }}>
+              <div style={{ display: "flex", background: LIME, color: INK, borderRadius: 999, padding: "14px 30px", fontSize: 40, fontFamily: P }}>
+                {callText}
+                {conf && callText !== "Too close to call" ? `, ${conf}` : ""}
+              </div>
+              {score ? (
+                <div style={{ display: "flex", marginLeft: 28, fontSize: 34, color: "rgba(255,255,255,0.9)" }}>Most likely score {score}</div>
+              ) : null}
+            </div>
+          ) : null}
+        </div>
+
+        <div style={{ display: "flex", fontSize: 24, color: "rgba(255,255,255,0.85)" }}>
+          A fair-play model with no betting odds. Not betting advice.
         </div>
       </div>
     ),
-    { width: 1200, height: 630, headers: { "Cache-Control": "public, max-age=86400" } }
+    {
+      width: 1200,
+      height: 630,
+      fonts: [{ name: P, data: fontData, weight: 400, style: "normal" }],
+      headers: { "Cache-Control": "public, max-age=86400" },
+    },
   );
 }

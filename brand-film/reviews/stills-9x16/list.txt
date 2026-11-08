@@ -1,0 +1,7 @@
+file 'f0060.png'
+file 'f0120.png'
+file 'f0320.png'
+file 'f0490.png'
+file 'f0600.png'
+file 'f0740.png'
+file 'f0860.png'

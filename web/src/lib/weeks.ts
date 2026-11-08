@@ -32,7 +32,7 @@ export function groupWeeks(fixtures: Fixture[]): Week[] {
     .filter((fs) => fs.length > 0 && fs[0])
     .map((fs) => ({
       key: typeof fs[0].date === "string" && fs[0].date ? fs[0].date : `tbc-${fs.length}`,
-      label: fs[0].date ? weekLabel(fs) : "DATE TBC",
+      label: fs[0].date ? weekLabel(fs) : "Date TBC",
       start: typeof fs[0].date === "string" ? fs[0].date : "",
       fixtures: fs,
     }));
@@ -58,39 +58,39 @@ function fmtDay(iso: unknown): string {
   // (An Invalid Date would otherwise render as "undefined NaN undefined".)
   try {
     const d = toDate(iso);
-    if (!d) return "DATE TBC";
+    if (!d) return "Date TBC";
     const day = d.getDay();
     const date = d.getDate();
     const month = d.getMonth();
-    if (!Number.isInteger(day) || !Number.isInteger(date) || !Number.isInteger(month)) return "DATE TBC";
-    const days = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
-    const months = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
+    if (!Number.isInteger(day) || !Number.isInteger(date) || !Number.isInteger(month)) return "Date TBC";
+    const days = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+    const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
     const dayName = days[day];
     const monthName = months[month];
-    if (!dayName || !monthName || !Number.isFinite(date)) return "DATE TBC";
+    if (!dayName || !monthName || !Number.isFinite(date)) return "Date TBC";
     return `${dayName} ${date} ${monthName}`;
   } catch {
-    return "DATE TBC";
+    return "Date TBC";
   }
 }
 
 export function formatDate(iso: unknown): string {
   // Safe for card eyebrows: never leak raw garbage like "NaN" or "undefined".
-  if (typeof iso !== "string" || iso.trim() === "") return "DATE TBC";
+  if (typeof iso !== "string" || iso.trim() === "") return "Date TBC";
   try {
     const t = Date.parse(`${iso}T12:00:00`);
-    if (Number.isNaN(t)) return "DATE TBC";
+    if (Number.isNaN(t)) return "Date TBC";
     return fmtDay(iso);
   } catch {
-    return "DATE TBC";
+    return "Date TBC";
   }
 }
 
 function weekLabel(fs: Fixture[]): string {
-  if (!fs.length || !fs[0]) return "DATE TBC";
+  if (!fs.length || !fs[0]) return "Date TBC";
   const first = fmtDay(fs[0].date);
   const last = fmtDay(fs[fs.length - 1]?.date);
-  if (first === "DATE TBC" && last === "DATE TBC") return "DATE TBC";
+  if (first === "Date TBC" && last === "Date TBC") return "Date TBC";
   return first === last ? first : `${first} – ${last}`;
 }
 
