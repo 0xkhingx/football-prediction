@@ -189,8 +189,8 @@ function SimulatorInner() {
               <table className="w-full text-sm tabular-nums">
                 <thead>
                   <tr className="bg-royal text-left text-white">
-                    <th scope="col" className="px-4 py-3 text-[11px] font-medium">#</th>
-                    <th scope="col" className="px-4 py-3 text-[11px] font-medium">Team</th>
+                    <th scope="col" className="whitespace-nowrap px-2 sm:px-4 py-3 text-[11px] font-medium">#</th>
+                    <th scope="col" className="whitespace-nowrap px-2 sm:px-4 py-3 text-[11px] font-medium">Team</th>
                     {(
                       [
                         { key: "pts", label: "Pts" },
@@ -202,7 +202,7 @@ function SimulatorInner() {
                         key={c.key}
                         scope="col"
                         aria-sort={sortKey === c.key ? (sortDir === -1 ? "descending" : "ascending") : "none"}
-                        className="px-4 py-3 text-right"
+                        className="whitespace-nowrap px-2 py-3 text-right sm:px-4"
                       >
                         <button
                           type="button"
@@ -222,15 +222,15 @@ function SimulatorInner() {
                 <tbody>
                   {sortedRows.map((r, i) => (
                     <tr key={r.team} className="border-t border-ink/[0.06] transition-colors hover:bg-royal/[0.05]">
-                      <td className="px-4 py-2.5 font-mono text-xs text-ink/60">{i + 1}</td>
-                      <th scope="row" className="px-4 py-2.5 text-left font-semibold">
+                      <td className="whitespace-nowrap px-2 sm:px-4 py-2.5 font-mono text-xs text-ink/60">{i + 1}</td>
+                      <th scope="row" className="whitespace-nowrap px-2 sm:px-4 py-2.5 text-left font-semibold">
                         <span className="flex items-center gap-2.5">
                           <TeamCrest name={String(r.team)} className="h-7 w-7 text-[9px]" />
                           <span className="max-w-44 truncate" title={String(r.team)}>{String(r.team)}</span>
                         </span>
                       </th>
-                      <td className="px-4 py-2.5 text-right font-mono">{Number(r.pts)}</td>
-                      <td className="px-4 py-2.5">
+                      <td className="whitespace-nowrap px-2 sm:px-4 py-2.5 text-right font-mono">{Number(r.pts)}</td>
+                      <td className="whitespace-nowrap px-2 sm:px-4 py-2.5">
                         <span className="flex items-center justify-end gap-3">
                           <span className="hidden h-1.5 w-24 overflow-hidden rounded-full bg-ink/[0.07] sm:block" aria-hidden>
                             <span className="block h-full rounded-full bg-royal" style={{ width: `${Math.max(2, (r.title_raw ?? 0) * 100)}%` }} />
@@ -238,7 +238,7 @@ function SimulatorInner() {
                           <span className="font-mono font-semibold text-royal">{String(r.title)}</span>
                         </span>
                       </td>
-                      <td className="px-4 py-2.5 text-right font-mono">{String(r.top4)}</td>
+                      <td className="whitespace-nowrap px-2 sm:px-4 py-2.5 text-right font-mono">{String(r.top4)}</td>
                     </tr>
                   ))}
                 </tbody>

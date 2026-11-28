@@ -10,65 +10,6 @@ import type { Fixture } from "@/lib/types";
 import { TeamCrest } from "./TeamCrest";
 import { DockedLogo, EASE, LeaguePills, LogoRow, swapText, type Code } from "./LeagueSwitch";
 
-/* ———————————————————— hand-drawn bits ———————————————————— */
-
-const LIME = "#C6F135";
-
-/** Brushy hash, like a marker tag on a poster. */
-function ScribbleHash({ className = "" }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 120 120" className={className} aria-hidden fill="none" stroke={LIME} strokeWidth="17" strokeLinecap="round">
-      <path pathLength={1} className="draw-in" d="M44 12 C 40 45, 36 78, 30 110" />
-      <path pathLength={1} className="draw-in" style={{ animationDelay: "120ms" }} d="M86 10 C 82 44, 78 78, 72 108" />
-      <path pathLength={1} className="draw-in" style={{ animationDelay: "240ms" }} d="M12 42 C 45 38, 80 36, 112 34" />
-      <path pathLength={1} className="draw-in" style={{ animationDelay: "360ms" }} d="M8 80 C 42 76, 76 74, 108 72" />
-    </svg>
-  );
-}
-
-/** Looping arrow that curls down from the headline. */
-function CurlArrow({ className = "" }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 220 260" className={className} aria-hidden fill="none" stroke={LIME} strokeWidth="11" strokeLinecap="round" strokeLinejoin="round">
-      <path pathLength={1} className="draw-in" style={{ animationDelay: "500ms" }} d="M30 30 C 120 0, 210 40, 180 110 C 160 160, 90 150, 100 110 C 110 70, 170 90, 160 170 C 152 215, 110 238, 70 236" />
-      <path pathLength={1} className="draw-in" style={{ animationDelay: "1300ms" }} d="M96 212 L 66 236 L 100 252" />
-    </svg>
-  );
-}
-
-/** Squiggle arrow pointing up-right at the cards. */
-function SquiggleArrow({ className = "" }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 200 140" className={className} aria-hidden fill="none" stroke={LIME} strokeWidth="11" strokeLinecap="round" strokeLinejoin="round">
-      <path pathLength={1} className="draw-in" style={{ animationDelay: "700ms" }} d="M10 120 C 30 70, 60 130, 80 85 C 98 45, 120 100, 150 50 L 182 22" />
-      <path pathLength={1} className="draw-in" style={{ animationDelay: "1500ms" }} d="M146 20 L 184 20 L 180 58" />
-    </svg>
-  );
-}
-
-/** Rotating lime sticker, links to the predictor. */
-function Sticker({ className = "" }: { className?: string }) {
-  const text = "PREDICT A MATCH • FREE • NO ODDS • ";
-  return (
-    <Link href="/predict" aria-label="Predict a match — free, no odds" className={`pressable group block rounded-full ${className}`}>
-      <span className="relative block h-full w-full rounded-full bg-lime shadow-[0_18px_40px_-12px_rgba(0,0,0,.45)] transition-transform duration-300 group-hover:scale-105">
-        <svg viewBox="0 0 200 200" className="spin-slow absolute inset-0 h-full w-full" aria-hidden>
-          <defs>
-            <path id="sticker-ring" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0" />
-          </defs>
-          <text fontFamily="var(--font-display), sans-serif" fontWeight={900} fontSize="19" letterSpacing="2.4" fill="#0C0F0A" style={{ fontStretch: "100%" }}>
-            <textPath href="#sticker-ring">{text + text}</textPath>
-          </text>
-        </svg>
-        <svg viewBox="0 0 200 200" className="absolute inset-0 h-full w-full" aria-hidden fill="none" stroke="#0C0F0A" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round">
-          <path d="M72 128 C 82 96, 102 128, 112 98 C 118 80, 126 76, 134 70" />
-          <path d="M112 66 L 136 68 L 132 92" />
-        </svg>
-      </span>
-    </Link>
-  );
-}
-
 /* ———————————————————— league logos: see LeagueSwitch.tsx ———————————————————— */
 
 const ALL_CODES = COMPETITIONS.map((c) => c.code);
@@ -160,7 +101,7 @@ function LeagueOpen({
           <p className="mt-6 pr-32 text-[11px] text-white/80 sm:pr-52 lg:pr-72 font-medium">
             {comp.country}, {weekLabel ?? "this week"}
           </p>
-          <h2 className="font-poster mt-2 text-[11.5vw] uppercase leading-[0.86] sm:pr-52 sm:text-7xl lg:pr-72 lg:text-8xl">{comp.name}</h2>
+          <h2 className="font-poster mt-2 text-[15vw] uppercase leading-[0.86] sm:pr-52 sm:text-8xl lg:pr-72 lg:text-9xl">{comp.name}</h2>
           <p className="mt-4 min-h-[1.5rem] text-sm text-white/80 sm:text-base">
             {isUcl
               ? "Not predicted yet — European nights are next on the build list."
@@ -252,8 +193,21 @@ export function Hero() {
       className="hero-blue relative left-1/2 w-screen -translate-x-1/2 overflow-hidden pb-24 pt-28 text-white sm:pt-32"
       aria-labelledby="hero-heading"
     >
-      {/* soft light so the grid fades toward the edges */}
-      <div aria-hidden className="pointer-events-none absolute inset-0" style={{ background: "radial-gradient(70% 60% at 50% 35%, rgba(255,255,255,.10), transparent 70%)" }} />
+      {/* poster scenery, full bleed: dark wedge, ghost 23 (the signal count), cut-out player */}
+      <div aria-hidden className="pointer-events-none absolute inset-0 bg-royaldeep/80 [clip-path:polygon(52%_0,100%_0,100%_100%,78%_100%)] lg:[clip-path:polygon(54%_0,76%_0,90%_100%,68%_100%)]" />
+      {open === null && (
+        <>
+          <p aria-hidden className="font-poster pointer-events-none absolute -left-4 top-10 select-none text-[30rem] leading-[0.8] text-white/[0.06] lg:left-[4vw] lg:text-[44rem]">
+            23
+          </p>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/hero-player.webp"
+            alt=""
+            className="pointer-events-none absolute right-0 top-0 h-80 w-auto max-w-none drop-shadow-[0_30px_40px_rgba(4,10,60,.6)] lg:h-[40rem]"
+          />
+        </>
+      )}
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-8">
         <LayoutGroup>
@@ -265,46 +219,29 @@ export function Hero() {
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0, transition: { duration: 0.2 } }}
               >
-                <h1 id="hero-heading" className="font-poster relative text-center uppercase leading-[0.8]">
-                  <span className="sr-only">Call every fixture — every fixture has a fate.</span>
-                  <span aria-hidden className="relative block text-[17vw] lg:text-[10.5rem]">
-                    <ScribbleHash className="absolute -left-[0.02em] top-[-0.18em] h-[1.05em] w-[1.05em] -rotate-6 sm:left-[4%] lg:left-[10%]" />
-                    <span className="relative">CALL</span>
-                  </span>
-                  <span aria-hidden className="block text-[17vw] lg:text-[10.5rem]">EVERY</span>
-                  <span aria-hidden className="block text-[17vw] lg:text-[10.5rem]">FIXTURE</span>
-                </h1>
-
-                <CurlArrow className="pointer-events-none absolute right-[4%] top-[-1.5rem] hidden h-56 w-48 rotate-6 lg:block" />
-                <SquiggleArrow className="pointer-events-none absolute left-[2%] top-[22rem] hidden h-20 w-32 -rotate-6 lg:block" />
-
-                <div className="mt-10 sm:mt-14">
-                  <LogoRow codes={ALL_CODES} onOpen={openLeague} label="Open a league's fixtures" />
-                </div>
-
-                <div className="mt-12 flex flex-col items-center gap-5 text-center">
-                  <p className="max-w-md text-base leading-relaxed text-white/85">
-                    Every fixture has a fate. Win, draw or loss — called from 23 pre-match signals across
-                    Europe&apos;s top five leagues. No odds in, no tips out.
-                  </p>
-                  <div className="flex flex-wrap items-center justify-center gap-3">
-                    <Link
-                      href="/fixtures"
-                      className="pressable inline-flex h-12 items-center gap-3 rounded-full bg-white pl-6 pr-1.5 font-semibold text-[#1b3fe4] hover:bg-white/90"
-                    >
-                      Explore fixtures
-                      <span aria-hidden className="grid h-9 w-9 place-items-center rounded-full bg-lime text-ink">→</span>
-                    </Link>
-                    <Link
-                      href="/model"
-                      className="pressable inline-flex h-12 items-center rounded-full border border-white/50 px-6 font-medium text-white hover:border-white hover:bg-white/10"
-                    >
-                      How it works
-                    </Link>
+                {/* phones: headline sits under the player; desktop: beside it */}
+                <div className="flex min-h-[34rem] flex-col justify-end lg:min-h-[30rem] lg:justify-center">
+                  <div className="relative max-w-xl">
+                    <h1 id="hero-heading" className="font-poster text-7xl uppercase leading-[0.86] sm:text-8xl lg:text-9xl">
+                      Call every
+                      <br />
+                      fixture
+                    </h1>
+                    <p className="font-display mt-2 text-2xl uppercase text-white/60 sm:text-3xl">Every fixture has a fate</p>
+                    <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+                      <Link href="/predict" className="pressable inline-flex h-11 items-center text-xs font-bold uppercase tracking-[0.18em] text-white underline decoration-lime decoration-2 underline-offset-8 hover:text-lime">
+                        Predict a match
+                      </Link>
+                      <Link href="/fixtures" className="pressable inline-flex h-11 items-center text-xs font-bold uppercase tracking-[0.18em] text-white/80 hover:text-white">
+                        Explore fixtures
+                      </Link>
+                    </div>
                   </div>
                 </div>
 
-                <Sticker className="absolute bottom-[-4rem] right-[3%] hidden h-36 w-36 lg:block" />
+                <div className="relative mt-14">
+                  <LogoRow codes={ALL_CODES} onOpen={openLeague} label="Open a league's fixtures" />
+                </div>
               </motion.div>
             ) : (
               <motion.div

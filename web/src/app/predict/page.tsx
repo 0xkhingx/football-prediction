@@ -13,13 +13,13 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
     title: `Predict ${home} vs ${away}`,
     description: `Fair-play XGBoost call for ${home} vs ${away} — no odds. Research demo, not betting advice.`,
     openGraph: {
-      title: `Matchday Fate: ${home} vs ${away}`,
+      title: `Matchday: ${home} vs ${away}`,
       description: "Every fixture has a fate. Fair-play XGBoost, no odds.",
       images: [{ url: og, width: 1200, height: 630, alt: `${home} vs ${away} prediction card` }],
     },
     twitter: {
       card: "summary_large_image",
-      title: `Matchday Fate: ${home} vs ${away}`,
+      title: `Matchday: ${home} vs ${away}`,
       images: [og],
     },
   };

@@ -18,10 +18,30 @@ export function MatchCard({ fixture }: { fixture: Fixture }) {
   const round = typeof fixture.round === "string" && fixture.round.trim() !== "" ? fixture.round : null;
 
   return (
+    <>
     <Link
       href={href}
       aria-label={`Predict ${home} versus ${away}`}
-      className="pressable lift group flex flex-col rounded-2xl border border-ink/[0.07] bg-white p-5 transition-shadow duration-300 hover:shadow-[0_20px_40px_-20px_rgba(12,15,10,.35)]"
+      className="pressable flex items-center gap-3 rounded-3xl bg-white py-3.5 pl-4 pr-3.5 sm:hidden"
+    >
+      <span className="flex min-w-0 flex-1 flex-col gap-1.5">
+        {[home, away].map((t) => (
+          <span key={t} className="flex items-center gap-2">
+            <TeamCrest name={t} className="h-7 w-7 shrink-0 text-[8px]" />
+            <span className="truncate font-display text-[22px] uppercase leading-none">{t}</span>
+          </span>
+        ))}
+      </span>
+      <time dateTime={typeof fixture.date === "string" ? fixture.date : undefined} className="shrink-0 text-right text-[11px] font-medium leading-tight text-ink/60">
+        {formatDate(fixture.date)}
+        {round ? <span className="block">{round.replace("Matchday", "MD")}</span> : null}
+      </time>
+      <span aria-hidden className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-lime text-ink">→</span>
+    </Link>
+    <Link
+      href={href}
+      aria-label={`Predict ${home} versus ${away}`}
+      className="pressable lift group hidden flex-col rounded-2xl sm:flex border border-ink/[0.07] bg-white p-5 transition-shadow duration-300 hover:shadow-[0_20px_40px_-20px_rgba(12,15,10,.35)]"
     >
       <div className="flex items-center justify-between gap-2">
         <span className="flex min-w-0 items-center gap-2">
@@ -52,5 +72,6 @@ export function MatchCard({ fixture }: { fixture: Fixture }) {
         </span>
       </div>
     </Link>
+    </>
   );
 }

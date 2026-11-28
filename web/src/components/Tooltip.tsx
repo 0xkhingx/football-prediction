@@ -3,7 +3,7 @@
 import { useId, useState } from "react";
 
 /**
- * Zero-dependency tooltip in Matchday Fate tokens. Shows on hover and
+ * Zero-dependency tooltip in Matchday tokens. Shows on hover and
  * keyboard focus, dismisses on Escape. For short explanations only —
  * anything interactive belongs in a popover, not here.
  */

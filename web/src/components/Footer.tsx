@@ -37,9 +37,9 @@ export function Footer() {
       </div>
       <p
         aria-hidden
-        className="pointer-events-none mt-10 select-none whitespace-nowrap text-center font-display text-[14vw] uppercase leading-[0.78] text-white/[0.09] xl:text-[11.5rem]"
+        className="pointer-events-none mt-10 select-none whitespace-nowrap text-center font-display text-[23vw] uppercase leading-[0.78] text-white/[0.09] xl:text-[19rem]"
       >
-        Matchday Fate
+        Matchday
       </p>
     </footer>
   );

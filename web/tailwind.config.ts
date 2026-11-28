@@ -35,7 +35,7 @@ const config: Config = {
       },
       fontFamily: {
         display: ["var(--font-display)", "Impact", "sans-serif"],
-        mono: ["var(--font-mono)", "monospace"],
+        mono: ["var(--font-sans)", "sans-serif"], // no mono in the brand; Sofia Sans tabular figures
         sans: ["var(--font-sans)", "sans-serif"],
       },
       borderRadius: {

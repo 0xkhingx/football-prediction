@@ -14,3 +14,7 @@ are used here only to identify each competition.
 | ligue-1.svg | commons.wikimedia.org/wiki/File:Logo_Ligue_1_McDonald's_2024.svg | sponsor arches removed, viewBox cropped |
 | champions-league.svg | commons.wikimedia.org/wiki/File:UEFA_Champions_League_logo_no_text.svg | starball only |
 | bundesliga-on-dark.svg | derived from bundesliga.svg | wordmark recoloured white for dark/blue backgrounds |
+
+## Hero player
+
+`hero-player.webp`: cut out (locally, rembg) from https://www.pexels.com/photo/person-kicking-a-soccer-ball-8941651/ — Pexels licence, free to use.

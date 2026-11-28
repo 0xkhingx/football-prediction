@@ -7,9 +7,9 @@ const ROYAL = "#1B3FE4";
 const LIME = "#C6F135";
 const INK = "#0C0F0A";
 
-// Archivo Black (SIL OFL), static TTF: the renderer can't read our WOFF2 files.
-const poster = fetch(new URL("./ArchivoBlack-Regular.ttf", import.meta.url)).then((r) => r.arrayBuffer());
-const P = "Archivo Black";
+// Sofia Sans Extra Condensed Black (SIL OFL), static TTF: the renderer can't read our WOFF2 files.
+const poster = fetch(new URL("./SofiaSansExtraCondensed-Black.ttf", import.meta.url)).then((r) => r.arrayBuffer());
+const P = "Sofia Sans Extra Condensed";
 
 /** Share card (1200×630): the site's royal-blue poster, the call in words. */
 export async function GET(req: Request) {

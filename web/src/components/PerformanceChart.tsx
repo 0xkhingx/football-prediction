@@ -5,7 +5,7 @@ type Key = "served" | "bookmaker" | "xgb";
 const SERIES: { key: Key; label: string; color: string; dash?: string; width: number }[] = [
   { key: "bookmaker", label: "Bet365", color: "rgba(255,255,255,.85)", dash: "6 6", width: 2.5 },
   { key: "xgb", label: "XGBoost alone", color: "rgba(255,255,255,.35)", width: 2 },
-  { key: "served", label: "Matchday Fate", color: "#C6F135", width: 3.5 },
+  { key: "served", label: "Matchday", color: "#C6F135", width: 3.5 },
 ];
 
 /**
@@ -40,7 +40,7 @@ export function PerformanceChart() {
           </span>
         ))}
       </div>
-      <svg viewBox={`0 0 ${W} ${H}`} className="mt-3 h-auto w-full" role="img" aria-label="Log-loss by season for Matchday Fate, XGBoost alone and Bet365">
+      <svg viewBox={`0 0 ${W} ${H}`} className="mt-3 h-auto w-full" role="img" aria-label="Log-loss by season for Matchday, XGBoost alone and Bet365">
         {ticks.map((t) => (
           <g key={t}>
             <line x1={pad.l} x2={W - pad.r} y1={y(t)} y2={y(t)} stroke="rgba(255,255,255,.14)" strokeDasharray="2 6" />

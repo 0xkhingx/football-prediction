@@ -25,7 +25,7 @@ function LeagueHeading({ code, weekLabel, count }: { code: Code; weekLabel: stri
       <p className="mt-6 pr-32 text-[11px] text-white/75 sm:pr-52 lg:pr-72 font-medium">
         {comp.country}, {weekLabel ?? "this week"}
       </p>
-      <h1 className="font-poster mt-2 text-[11.5vw] uppercase leading-[0.86] sm:pr-52 sm:text-7xl lg:pr-72 lg:text-8xl">{comp.name}</h1>
+      <h1 className="font-poster mt-2 text-[15vw] uppercase leading-[0.86] sm:pr-52 sm:text-8xl lg:pr-72 lg:text-9xl">{comp.name}</h1>
       <p className="mt-4 min-h-[1.5rem] text-sm text-white/85 sm:text-base">
         {count} {count === 1 ? "tie" : "ties"} this week{fav ? `, title favourite ${fav.team} (${fav.title})` : ""}
       </p>
@@ -80,7 +80,7 @@ export function FixturesPoster({
                   <span className="h-1.5 w-1.5 rounded-full bg-lime" />
                   {weekLabel ?? "Fixtures"}
                 </p>
-                <h1 className="font-poster mt-4 text-balance text-[8.5vw] uppercase leading-[0.9] sm:text-6xl lg:text-[5.5rem]">
+                <h1 className="font-poster mt-4 text-balance text-[17vw] uppercase leading-[0.86] sm:text-8xl lg:text-9xl">
                   This week&apos;s ties.
                 </h1>
                 <Underline />

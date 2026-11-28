@@ -1,7 +1,7 @@
 /**
  * Vendored from interior.dev — https://www.interior.dev/docs/copy-button
  * by Ozzy (https://x.com/ozzyxs1a), MIT licensed. Motion logic unchanged.
- * Surfaces restyled to the Matchday Fate token system (see RESTYLE notes).
+ * Surfaces restyled to the Matchday token system (see RESTYLE notes).
  */
 "use client";
 

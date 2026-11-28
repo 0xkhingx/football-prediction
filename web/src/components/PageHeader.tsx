@@ -41,7 +41,7 @@ export function PageHeader({
         {eyebrow && (
           <p className="text-sm font-medium text-white/80">{eyebrow}</p>
         )}
-        <h1 className={`font-poster relative mt-4 text-balance text-[8.5vw] uppercase leading-[0.9] sm:text-6xl ${aside ? "lg:text-[4.25rem]" : "lg:text-[5.5rem]"}`}>
+        <h1 className={`font-poster relative mt-4 text-balance text-[17vw] uppercase leading-[0.86] sm:text-8xl ${aside ? "lg:text-8xl" : "lg:text-9xl"}`}>
           {title}
         </h1>
         <svg aria-hidden viewBox="0 0 300 24" className="mt-2 h-3.5 w-40 sm:h-4 sm:w-52" fill="none" stroke="#C6F135" strokeWidth="9" strokeLinecap="round">

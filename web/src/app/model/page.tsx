@@ -38,7 +38,7 @@ export default async function ModelPage() {
   const rows = [
     { model: "Naive guess", note: "always the training average", ll: data.naive?.log_loss },
     { model: "XGBoost alone", note: "23 fair-play signals", ll: data.prod_tuned?.xgboost_tuned?.log_loss },
-    { model: "Matchday Fate", note: "XGBoost + logistic blend, calibrated", ll: data.served?.log_loss, prod: true },
+    { model: "Matchday", note: "XGBoost + logistic blend, calibrated", ll: data.served?.log_loss, prod: true },
     { model: "Bookmaker", note: "Bet365, the benchmark", ll: data.bookmaker?.log_loss, book: true },
   ];
   const vals = rows.map((r) => r.ll).filter((x): x is number => typeof x === "number");

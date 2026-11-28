@@ -15,7 +15,7 @@ import { TeamCrest } from "@/components/TeamCrest";
 import { PredictionSchema, type Prediction } from "@/lib/types";
 
 export function callText(r: Pick<Prediction, "home" | "away" | "prediction" | "confidence">): string {
-  return `${r.home} vs ${r.away} — MODEL CALLS ${r.prediction} ${Math.round(r.confidence * 100)}% (Matchday Fate, fair-play XGB, no odds)`;
+  return `${r.home} vs ${r.away} — MODEL CALLS ${r.prediction} ${Math.round(r.confidence * 100)}% (Matchday, fair-play XGB, no odds)`;
 }
 
 function ShareRow({ result, date }: { result: Prediction; date?: string }) {

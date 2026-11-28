@@ -7,38 +7,27 @@ import "./globals.css";
 
 // Fonts are self-hosted (src/fonts, latin subset from Google Fonts, all OFL)
 // so builds never depend on reaching fonts.googleapis.com.
-// Display: Archivo variable — weight 100–900 and width 62–125%, used heavy +
-// condensed (.font-display) and heavy + wide (.font-poster).
+// Display: Sofia Sans Extra Condensed, used in black capitals (brand/fonts.md).
+// Text and figures: Sofia Sans (tabular figures are on via body tnum).
 const display = localFont({
-  src: "../fonts/Archivo-Variable.woff2",
+  src: "../fonts/SofiaSansExtraCondensed-Variable.woff2",
   variable: "--font-display",
-  weight: "100 900",
-  display: "swap",
-  declarations: [{ prop: "font-stretch", value: "62% 125%" }],
-});
-
-const mono = localFont({
-  src: [
-    { path: "../fonts/IBMPlexMono-400.woff2", weight: "400" },
-    { path: "../fonts/IBMPlexMono-500.woff2", weight: "500" },
-    { path: "../fonts/IBMPlexMono-600.woff2", weight: "600" },
-  ],
-  variable: "--font-mono",
+  weight: "1 1000",
   display: "swap",
 });
 
 const sans = localFont({
-  src: "../fonts/InterTight-Variable.woff2",
+  src: "../fonts/SofiaSans-Variable.woff2",
   variable: "--font-sans",
-  weight: "100 900",
+  weight: "1 1000",
   display: "swap",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
   title: {
-    default: "Matchday Fate — fair-play football predictor",
-    template: "%s | Matchday Fate",
+    default: "Matchday — fair-play football predictor",
+    template: "%s | Matchday",
   },
   description:
     "Every fixture has a fate. A fair-play model reads 23 pre-match signals — no odds — across Europe's top five leagues. Research demo, not betting advice.",
@@ -48,11 +37,12 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: "#1B3FE4",
+  viewportFit: "cover",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${mono.variable} ${sans.variable}`}>
+    <html lang="en" className={`${display.variable} ${sans.variable}`}>
       <body className="min-h-screen font-sans text-ink antialiased" suppressHydrationWarning>
         {process.env.NEXT_PUBLIC_PLAUSIBLE_DOMAIN && (
           <Script
@@ -67,7 +57,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to content
         </a>
-        <div className="relative mx-auto max-w-7xl px-3 pb-3 sm:px-5">
+        <div className="relative mx-auto max-w-7xl px-3 pb-24 sm:px-5 md:pb-3">
           <NavBar />
           <main id="content">{children}</main>
           <Footer />

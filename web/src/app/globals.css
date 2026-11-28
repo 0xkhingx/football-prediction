@@ -22,16 +22,10 @@ a,
   color: #0c0f0a;
 }
 
-/* Display type: Archivo variable, heavy + condensed (width axis 62–125).
-   Poster headlines everywhere; .font-display-wide relaxes the width for
-   small sizes where condensed type would get cramped. */
+/* Display type: Sofia Sans Extra Condensed, black, tracked +5 (brand/fonts.md). */
 .font-display {
-  font-weight: 800;
-  font-stretch: 68%;
-  letter-spacing: -0.01em;
-}
-.font-display-wide {
-  font-stretch: 88%;
+  font-weight: 900;
+  letter-spacing: 0.005em;
 }
 
 /* Motion system: one ease-out token, press states, result reveals. */
@@ -232,13 +226,6 @@ a,
   animation: skeleton-pulse 1.4s ease-in-out infinite;
 }
 
-@keyframes ticker-scroll {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
-}
-.ticker { animation: ticker-scroll 30s linear infinite; }
-@media (prefers-reduced-motion: reduce) { .ticker { animation: none; } }
-
 @keyframes result-enter {
   from { opacity: 0; transform: translateY(14px); }
   to { opacity: 1; transform: translateY(0); }
@@ -343,14 +330,11 @@ a,
   background-position: center top;
 }
 
-/* Heavy + wide poster type (Archivo 900 at the wide end of its axis). */
+/* Poster headlines: same display face, black. */
 .font-poster {
   font-family: var(--font-display), Impact, sans-serif;
   font-weight: 900;
-  font-stretch: 115%;
-  letter-spacing: -0.035em;
-  /* tight tracking otherwise collapses the gaps between words */
-  word-spacing: 0.08em;
+  letter-spacing: 0.005em;
 }
 
 /* Frosted card that reads on saturated blue. */
@@ -377,11 +361,3 @@ a,
   .draw-in { animation: none; stroke-dashoffset: 0; }
   .spin-slow { animation: none; }
 }
-
-/* Ball ground shadow: in step with .float-y (5s), smallest when the ball is highest. */
-@keyframes ball-shadow {
-  0%, 100% { transform: translateX(-50%) scale(1); opacity: 0.9; }
-  50% { transform: translateX(-50%) scale(0.82); opacity: 0.55; }
-}
-.ball-shadow { animation: ball-shadow 5s ease-in-out infinite; }
-@media (prefers-reduced-motion: reduce) { .ball-shadow { animation: none; } }

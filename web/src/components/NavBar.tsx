@@ -2,77 +2,49 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { Sash } from "./Sash";
 
 const ITEMS = [
-  { href: "/fixtures", label: "Fixtures", hint: "This week" },
-  { href: "/predict", label: "Predict", hint: "Name your tie" },
-  { href: "/simulator", label: "Simulator", hint: "Title odds" },
-  { href: "/model", label: "Model", hint: "Honest numbers" },
+  { href: "/", label: "Home", icon: "M4 11.5 12 4l8 7.5V20a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z" },
+  { href: "/fixtures", label: "Fixtures", icon: "M6.5 5h11a3 3 0 0 1 3 3v9.5a3 3 0 0 1-3 3h-11a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3zM8 3v4M16 3v4M3.5 10h17" },
+  { href: "/predict", label: "Predict", icon: "M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17zM12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3" },
+  { href: "/simulator", label: "Simulator", icon: "M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.5 20h7" },
+  { href: "/model", label: "Model", icon: "M5 20v-9M12 20V4M19 20v-6" },
 ];
 
-/** Two-pill wordmark: solid MATCHDAY + lime FATE with a speech-bubble tail. */
+/** Sash symbol + MATCHDAY wordmark (brand/matchday-guidelines.pdf). */
 export function BrandMark({ onBlue = false }: { onBlue?: boolean }) {
   return (
-    <span className="inline-flex items-center font-display text-[13px] font-black uppercase leading-none tracking-tight" style={{ fontStretch: "100%" }}>
-      <span className={`rounded-full px-3 py-2 ${onBlue ? "bg-white text-[#1b3fe4]" : "bg-ink text-cream"}`}>Matchday</span>
-      <span className="relative -ml-1 rounded-full border-2 border-lime bg-lime px-3 py-[6px] text-ink">
-        Fate
-        <svg viewBox="0 0 12 10" className="absolute -bottom-[7px] right-3 h-2.5 w-3" aria-hidden>
-          <path d="M0 0h12L3 10z" fill="#C6F135" />
-        </svg>
-      </span>
+    <span className={`inline-flex items-center gap-2 font-display text-[26px] uppercase leading-none ${onBlue ? "text-white" : "text-royal"}`}>
+      <Sash className="h-8 w-8" />
+      <span className={onBlue ? "" : "text-ink"}>Matchday</span>
     </span>
   );
 }
 
 export function NavBar() {
-  const [open, setOpen] = useState(false);
-  const rootRef = useRef<HTMLElement>(null);
   const pathname = usePathname();
-  // Every page opens on a royal-blue poster, so the nav always sits on blue.
-  const onBlue = true;
-
-  useEffect(() => setOpen(false), [pathname]);
-
-  useEffect(() => {
-    if (!open) return;
-    function onDown(e: MouseEvent) {
-      if (rootRef.current && !rootRef.current.contains(e.target as Node)) setOpen(false);
-    }
-    function onKey(e: KeyboardEvent) {
-      if (e.key === "Escape") setOpen(false);
-    }
-    document.addEventListener("mousedown", onDown);
-    document.addEventListener("keydown", onKey);
-    return () => {
-      document.removeEventListener("mousedown", onDown);
-      document.removeEventListener("keydown", onKey);
-    };
-  }, [open]);
-
-  const pill = onBlue
-    ? "border-white/45 text-white hover:border-white hover:bg-white/10"
-    : "border-ink/20 text-ink hover:border-ink hover:bg-ink/5";
-  const activePill = onBlue ? "border-white bg-white text-[#1b3fe4]" : "border-ink bg-ink text-cream";
 
   return (
     <>
-      <nav aria-label="Primary" ref={rootRef} className="absolute inset-x-0 top-0 z-40">
-        <div className="relative mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-5 sm:px-8">
-          <Link href="/" aria-label="Matchday Fate home" className="pressable rounded-full">
-            <BrandMark onBlue={onBlue} />
+      {/* top bar: every page opens on a royal-blue poster, so it sits on blue */}
+      <nav aria-label="Primary" className="absolute inset-x-0 top-0 z-40">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-5 sm:px-8">
+          <Link href="/" aria-label="Matchday home" className="pressable rounded-full">
+            <BrandMark onBlue />
           </Link>
 
           <div className="hidden items-center gap-2 md:flex">
-            {ITEMS.map((item) => {
+            {ITEMS.slice(1).map((item) => {
               const active = pathname === item.href;
               return (
                 <Link
                   key={item.href}
                   href={item.href}
                   aria-current={active ? "page" : undefined}
-                  className={`pressable rounded-full border px-4 py-1.5 text-[13px] font-medium transition-colors ${active ? activePill : pill}`}
+                  className={`pressable rounded-full border px-4 py-1.5 text-[13px] font-medium transition-colors ${
+                    active ? "border-white bg-white text-[#1b3fe4]" : "border-white/45 text-white hover:border-white hover:bg-white/10"
+                  }`}
                 >
                   {item.label}
                 </Link>
@@ -80,53 +52,48 @@ export function NavBar() {
             })}
           </div>
 
-          <div className="flex items-center gap-2">
+          <Link
+            href="/predict"
+            className="pressable hidden h-10 items-center rounded-full border border-white px-5 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-[#1b3fe4] md:inline-flex"
+          >
+            Predict a match
+          </Link>
+        </div>
+      </nav>
+
+      {/* phones: floating frosted pill; the active tab expands to show its label */}
+      <nav
+        aria-label="Primary, mobile"
+        className="fixed inset-x-4 bottom-[max(1rem,env(safe-area-inset-bottom))] z-50 mx-auto flex h-16 max-w-md items-center justify-between rounded-full border border-white/80 bg-white/60 p-2 shadow-[0_18px_40px_-16px_rgba(6,18,90,.5),inset_0_1px_0_rgba(255,255,255,.9)] backdrop-blur-xl backdrop-saturate-150 md:hidden"
+      >
+        {ITEMS.map((item) => {
+          const active = pathname === item.href;
+          return (
             <Link
-              href="/predict"
-              className={`pressable hidden h-10 items-center rounded-full border px-5 text-sm font-semibold transition-colors sm:inline-flex ${
-                onBlue ? "border-white text-white hover:bg-white hover:text-[#1b3fe4]" : "border-ink text-ink hover:bg-ink hover:text-cream"
+              key={item.href}
+              href={item.href}
+              aria-current={active ? "page" : undefined}
+              aria-label={active ? undefined : item.label}
+              className={`pressable inline-flex h-12 items-center justify-center gap-2 rounded-full text-sm font-semibold ${
+                active ? "bg-ink pl-3.5 pr-4 text-white" : "w-12 text-ink"
               }`}
             >
-              Predict a match
-            </Link>
-            <button
-              type="button"
-              aria-expanded={open}
-              aria-controls="nav-menu"
-              aria-label={open ? "Close menu" : "Open menu"}
-              onClick={() => setOpen((v) => !v)}
-              className={`pressable grid h-10 w-10 place-items-center rounded-full border md:hidden ${onBlue ? "border-white/60 text-white" : "border-ink/30 text-ink"}`}
-            >
-              <span aria-hidden className="relative block h-3 w-4">
-                <span className={`absolute left-0 h-[2px] w-4 rounded bg-current transition-transform duration-200 ${open ? "top-[5px] rotate-45" : "top-0"}`} />
-                <span className={`absolute left-0 h-[2px] w-4 rounded bg-current transition-transform duration-200 ${open ? "top-[5px] -rotate-45" : "top-[10px]"}`} />
-              </span>
-            </button>
-          </div>
-
-          <div
-            id="nav-menu"
-            aria-hidden={!open}
-            ref={(el) => {
-              if (el) (el as HTMLElement & { inert?: boolean }).inert = !open;
-            }}
-            className={`absolute left-4 right-4 top-full overflow-hidden rounded-3xl bg-white p-2 text-ink shadow-2xl transition-[opacity,transform] duration-150 ease-out sm:left-8 sm:right-8 md:hidden ${
-              open ? "visible opacity-100" : "invisible -translate-y-1 opacity-0"
-            }`}
-          >
-            {ITEMS.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                onClick={() => setOpen(false)}
-                className="flex items-center justify-between rounded-2xl px-5 py-4 hover:bg-royal/[0.06]"
+              <svg
+                viewBox="0 0 24 24"
+                className={`h-[22px] w-[22px] ${active ? "text-lime" : ""}`}
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.9"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden
               >
-                <span className="font-display text-2xl uppercase">{item.label}</span>
-                <span className="text-[11px] text-ink/60 font-medium">{item.hint}</span>
-              </Link>
-            ))}
-          </div>
-        </div>
+                <path d={item.icon} />
+              </svg>
+              {active && item.label}
+            </Link>
+          );
+        })}
       </nav>
     </>
   );
