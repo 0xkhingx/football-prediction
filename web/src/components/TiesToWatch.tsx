@@ -53,7 +53,7 @@ export function TiesToWatch() {
 
   return (
     <section className="rounded-panel bg-chalk px-5 py-12 sm:px-10" aria-labelledby="ties-heading">
-      <h2 id="ties-heading" className="font-display text-5xl uppercase leading-[0.9] sm:text-6xl">
+      <h2 id="ties-heading" className="font-display text-4xl uppercase leading-[0.9] sm:text-6xl">
         Ties to watch
       </h2>
       <div className="mt-8 grid gap-3 sm:grid-cols-3">

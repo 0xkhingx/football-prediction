@@ -70,8 +70,6 @@ function LeagueOpen({
 }) {
   const comp = COMPETITIONS.find((c) => c.code === code)!;
   const isUcl = code === "UCL";
-  const sim = useSimulation(isUcl ? null : code);
-  const fav = favourite(sim.data?.table);
   const list = weekFixtures.filter((f) => f.league === code);
   const backRef = useRef<HTMLButtonElement>(null);
   const reduce = useReducedMotion();
@@ -98,17 +96,9 @@ function LeagueOpen({
 
       <AnimatePresence mode="wait" initial={!reduce}>
         <motion.div key={code} variants={reduce ? undefined : swapText} initial="initial" animate="animate" exit="exit">
-          <p className="mt-6 pr-32 text-[11px] text-white/80 sm:pr-52 lg:pr-72 font-medium">
-            {comp.country}, {weekLabel ?? "this week"}
-          </p>
-          <h2 className="font-poster mt-2 text-[15vw] uppercase leading-[0.86] sm:pr-52 sm:text-8xl lg:pr-72 lg:text-9xl">
+          <h2 className="font-poster mt-6 pr-32 text-5xl uppercase leading-[0.86] sm:pr-52 sm:text-6xl lg:pr-72 lg:text-7xl">
         <span className="sr-only">{comp.name}: </span>This week
       </h2>
-          <p className="mt-4 min-h-[1.5rem] text-sm text-white/80 sm:text-base">
-            {isUcl
-              ? "Not predicted yet — European nights are next on the build list."
-              : `${list.length} ${list.length === 1 ? "tie" : "ties"} this week${fav ? `, title favourite ${fav.team} (${fav.title})` : ""}`}
-          </p>
         </motion.div>
       </AnimatePresence>
 
@@ -224,7 +214,7 @@ export function Hero() {
                 {/* phones: headline sits under the player; desktop: beside it */}
                 <div className="flex min-h-[26rem] flex-col justify-end lg:min-h-[30rem] lg:justify-center">
                   <div className="relative max-w-xl">
-                    <h1 id="hero-heading" className="rise-in font-poster text-[22vw] uppercase leading-[0.86] sm:text-8xl lg:text-9xl">
+                    <h1 id="hero-heading" className="rise-in font-poster text-[18vw] uppercase leading-[0.86] sm:text-8xl lg:text-9xl">
                       Call every
                       <br />
                       fixture

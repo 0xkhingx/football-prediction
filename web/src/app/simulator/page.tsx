@@ -88,13 +88,13 @@ function SimulatorInner() {
         title={<>Who lifts it?</>}
         aside={
           podium[0] ? (
-            <div key={league} className="glass-light result-enter rounded-3xl p-6 sm:p-7">
+            <div key={league} className="glass-light result-enter rounded-3xl p-5 sm:p-7">
               <p className="text-[11px] text-white/75 font-medium">Title favourite</p>
-              <div className="mt-5 flex items-center gap-6">
+              <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-4">
                 <RingGauge value={podium[0].title_raw ?? 0} display={String(podium[0].title)} label="Title chance" color="#C6F135" emphasis size={128} />
                 <div className="min-w-0">
                   <TeamCrest name={podium[0].team} className="h-14 w-14 text-sm" />
-                  <p className="mt-3 font-display text-4xl uppercase leading-[0.9]">{podium[0].team}</p>
+                  <p className="mt-3 break-words font-display text-3xl uppercase leading-[0.9] sm:text-4xl">{podium[0].team}</p>
                   <p className="mt-2 text-sm text-white/80">
                     {podium[0].pts} points so far. Top four: {podium[0].top4}
                   </p>
@@ -107,7 +107,7 @@ function SimulatorInner() {
           ) : undefined
         }
         below={
-        <div role="tablist" aria-label="League" className="no-scrollbar -mx-5 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:px-0 lg:flex-wrap lg:overflow-visible">
+        <div role="tablist" aria-label="League" className="grid grid-cols-5 gap-1.5 sm:flex sm:gap-2">
           {LEAGUES.map((l, i) => {
             const on = l.code === league;
             return (
@@ -121,12 +121,12 @@ function SimulatorInner() {
                 tabIndex={on ? 0 : -1}
                 onKeyDown={onTabKey}
                 onClick={() => setLeague(l.code)}
-                className={`pressable relative isolate inline-flex h-12 shrink-0 items-center rounded-full px-2 transition-colors ${
+                className={`pressable relative isolate inline-flex h-12 w-full items-center justify-center rounded-full px-1 transition-colors sm:w-auto sm:px-2 ${
                   on ? "text-ink" : "glass text-cream/85 hover:bg-white/15"
                 }`}
               >
                 {on && <Thumb id="sim-league" />}
-                <LeagueMark code={l.code} className="h-8 w-12" tone={on ? "light" : "blue"} />
+                <LeagueMark code={l.code} className="h-8 w-full max-w-12 sm:w-12" tone={on ? "light" : "blue"} />
                 <span className="sr-only">{l.name}</span>
               </button>
             );
@@ -185,23 +185,23 @@ function SimulatorInner() {
           </div>
           <div className="swap-enter overflow-hidden rounded-2xl border border-ink/[0.08] bg-white">
             <div className="overflow-x-auto">
-              <table className="w-full text-sm tabular-nums">
+              <table className="w-full table-fixed text-sm tabular-nums">
                 <thead>
                   <tr className="bg-royal text-left text-white">
-                    <th scope="col" className="hidden whitespace-nowrap px-4 py-3 text-[11px] font-medium sm:table-cell">#</th>
+                    <th scope="col" className="hidden w-14 whitespace-nowrap px-4 py-3 text-[11px] font-medium sm:table-cell">#</th>
                     <th scope="col" className="whitespace-nowrap px-1.5 sm:px-4 py-3 text-[11px] font-medium">Team</th>
                     {(
                       [
-                        { key: "pts", label: "Pts" },
-                        { key: "title", label: "Title" },
-                        { key: "top4", label: "Top 4" },
+                        { key: "pts", label: "Pts", w: "w-11 sm:w-24" },
+                        { key: "title", label: "Title", w: "w-[4.5rem] sm:w-64" },
+                        { key: "top4", label: "Top 4", w: "w-[4.5rem] sm:w-28" },
                       ] as const
                     ).map((c) => (
                       <th
                         key={c.key}
                         scope="col"
                         aria-sort={sortKey === c.key ? (sortDir === -1 ? "descending" : "ascending") : "none"}
-                        className="whitespace-nowrap px-1.5 py-3 text-right sm:px-4"
+                        className={`whitespace-nowrap px-1.5 py-3 text-right sm:px-4 ${c.w}`}
                       >
                         <button
                           type="button"
@@ -222,10 +222,10 @@ function SimulatorInner() {
                   {sortedRows.map((r, i) => (
                     <tr key={r.team} className="border-t border-ink/[0.06] transition-colors hover:bg-royal/[0.05]">
                       <td className="hidden whitespace-nowrap px-4 py-2.5 font-mono text-xs text-ink/60 sm:table-cell">{i + 1}</td>
-                      <th scope="row" className="whitespace-nowrap px-1.5 sm:px-4 py-2.5 text-left font-semibold">
+                      <th scope="row" className="overflow-hidden whitespace-nowrap px-1.5 sm:px-4 py-2.5 text-left font-semibold">
                         <span className="flex items-center gap-2.5">
-                          <TeamCrest name={String(r.team)} className="h-7 w-7 text-[9px]" />
-                          <span className="max-w-[5.5rem] truncate sm:max-w-44" title={String(r.team)}>{String(r.team)}</span>
+                          <TeamCrest name={String(r.team)} className="h-7 w-7 shrink-0 text-[9px]" />
+                          <span className="min-w-0 truncate" title={String(r.team)}>{String(r.team)}</span>
                         </span>
                       </th>
                       <td className="whitespace-nowrap px-1.5 sm:px-4 py-2.5 text-right font-mono">{Number(r.pts)}</td>

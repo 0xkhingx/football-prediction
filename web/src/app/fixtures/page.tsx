@@ -6,7 +6,6 @@ import { useSearchParams } from "next/navigation";
 import { MatchCard } from "@/components/MatchCard";
 import { Thumb } from "@/components/Thumb";
 import { FixtureTable } from "@/components/FixtureTable";
-import { SeasonRecord } from "@/components/SeasonRecord";
 import { LeagueMark } from "@/components/LeagueMark";
 import { Panel } from "@/components/PageHeader";
 import { FixturesPoster } from "@/components/FixturesPoster";
@@ -104,6 +103,17 @@ function FixturesInner() {
   }, []);
 
   const counts = useMemo(() => Object.fromEntries(groups.map((g) => [g.code, g.fixtures.length])), [groups]);
+
+  // Swipe the list sideways to step through match days (All days sits before the first).
+  const swipeStart = useRef<{ x: number; y: number } | null>(null);
+  const [swipeDir, setSwipeDir] = useState(0);
+  function stepDay(step: 1 | -1) {
+    const order: (string | null)[] = [null, ...days.filter((d) => dayCount(d) > 0)];
+    const next = order[order.indexOf(day) + step];
+    if (next === undefined) return;
+    setSwipeDir(step);
+    setDay(next);
+  }
 
   function goWeek(next: number) {
     setWeekIdx(Math.max(0, Math.min(weeks.length - 1, next)));
@@ -221,7 +231,27 @@ function FixturesInner() {
           </div>
         )}
 
-        <div key={`${league}-${day}`} className="swap-enter space-y-10">
+        <div
+          className="touch-pan-y"
+          onTouchStart={(e) => {
+            swipeStart.current = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+          }}
+          onTouchEnd={(e) => {
+            const from = swipeStart.current;
+            swipeStart.current = null;
+            if (!from) return;
+            const dx = e.changedTouches[0].clientX - from.x;
+            const dy = e.changedTouches[0].clientY - from.y;
+            // a deliberate sideways flick, not a slightly crooked scroll
+            if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) stepDay(dx < 0 ? 1 : -1);
+          }}
+        >
+        <div
+          key={`${league}-${day}`}
+          className="swap-enter space-y-10"
+          style={swipeDir ? ({ "--swap-x": `${swipeDir * 28}px`, "--swap-y": "0px" } as React.CSSProperties) : undefined}
+          onAnimationEnd={() => setSwipeDir(0)}
+        >
           {visible.map((g) => (
             <section key={g.code} aria-labelledby={`lg-${g.code}`}>
               {league === "ALL" && (
@@ -246,11 +276,9 @@ function FixturesInner() {
             </section>
           ))}
         </div>
+        </div>
       </Panel>
 
-      <div className="hidden sm:block">
-        <SeasonRecord />
-      </div>
     </div>
   );
 }

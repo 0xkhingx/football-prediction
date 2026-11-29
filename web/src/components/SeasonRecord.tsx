@@ -58,8 +58,7 @@ export function SeasonRecord() {
     <section className="hero-blue relative overflow-hidden rounded-panel p-6 text-white sm:p-10">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <p className="inline-flex rounded-full bg-white/10 px-3 py-1 text-[11px] text-cream/80 font-medium">Season record</p>
-          <h2 className="mt-3 font-display text-5xl uppercase leading-[0.9] sm:text-6xl">The receipts.</h2>
+          <h2 className="font-display text-4xl uppercase leading-[0.9] sm:text-6xl">The receipts.</h2>
         </div>
         <div
           className="flex rounded-full bg-white/10 p-1 text-sm font-medium"

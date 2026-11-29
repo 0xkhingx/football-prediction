@@ -23,7 +23,7 @@ export function Intelligence() {
   return (
     <section className="rounded-panel bg-chalk px-5 py-12 sm:px-10" aria-labelledby="intel-heading">
       <div className="flex flex-wrap items-end justify-between gap-6">
-        <h2 id="intel-heading" className="font-display text-5xl uppercase leading-[0.9] sm:text-6xl">
+        <h2 id="intel-heading" className="font-display text-4xl uppercase leading-[0.9] sm:text-6xl">
           What the model reads
         </h2>
       </div>
@@ -76,7 +76,7 @@ export function LeagueIndex() {
     <section className="rounded-panel bg-chalk px-5 py-10 sm:px-10" aria-labelledby="leagues-heading">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h2 id="leagues-heading" className="font-display text-5xl uppercase leading-[0.9] sm:text-6xl">
+          <h2 id="leagues-heading" className="font-display text-4xl uppercase leading-[0.9] sm:text-6xl">
             Who lifts it?
           </h2>
         </div>

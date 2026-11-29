@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { useJson } from "@/lib/useData";
 import { formatDate } from "@/lib/weeks";
@@ -47,12 +48,13 @@ export function TopPicks() {
     return Array.isArray(list) ? (list as Bucket[]) : null;
   });
   const reduce = useReducedMotion();
+  const [showAll, setShowAll] = useState(false);
   const hitRate = (c: number) => record.data?.find((x) => x.bucket === bandOf(c));
 
   return (
     <section className="rounded-panel bg-chalk px-5 py-12 sm:px-10" aria-labelledby="top-picks-heading">
       <div className="flex flex-wrap items-end justify-between gap-6">
-        <h2 id="top-picks-heading" className="max-w-xl font-display text-5xl uppercase leading-[0.9] sm:text-6xl">
+        <h2 id="top-picks-heading" className="max-w-xl font-display text-4xl uppercase leading-[0.9] sm:text-6xl">
           The model&apos;s strongest calls
         </h2>
       </div>
@@ -72,11 +74,11 @@ export function TopPicks() {
 
       {picks.data && picks.data.picks.length > 0 && (
         <ol className="mt-8 divide-y divide-ink/[0.08] overflow-hidden rounded-2xl border border-ink/[0.08] bg-white">
-          {picks.data.picks.map((p, i) => {
+          {picks.data.picks.slice(0, showAll ? undefined : 3).map((p, i) => {
             const hr = hitRate(p.confidence);
             const href = `/predict?home=${encodeURIComponent(p.home)}&away=${encodeURIComponent(p.away)}&date=${encodeURIComponent(p.date)}`;
             return (
-              <li key={`${p.date}-${p.home}-${p.away}`} className={i >= 5 ? "hidden sm:block" : undefined}>
+              <li key={`${p.date}-${p.home}-${p.away}`}>
                 <Link
                   href={href}
                   aria-label={`${i + 1}. ${p.home} versus ${p.away}: model calls ${callText(p)}, ${Math.round(p.confidence * 100)} percent. See the full call.`}
@@ -134,6 +136,16 @@ export function TopPicks() {
             );
           })}
         </ol>
+      )}
+      {picks.data && picks.data.picks.length > 3 && (
+        <button
+          type="button"
+          aria-expanded={showAll}
+          onClick={() => setShowAll((v) => !v)}
+          className="pressable mt-4 inline-flex h-11 items-center rounded-full border border-ink/15 px-5 text-sm font-semibold hover:border-royal"
+        >
+          {showAll ? "Show fewer" : `Show all ${picks.data.picks.length}`}
+        </button>
       )}
     </section>
   );

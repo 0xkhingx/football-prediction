@@ -4,14 +4,14 @@ import { LeagueMark } from "./LeagueMark";
 
 export function Footer() {
   return (
-    <footer className="hero-blue relative left-1/2 mt-3 w-screen -translate-x-1/2 overflow-hidden rounded-t-[2.5rem] pb-28 pt-12 text-white md:pb-4">
+    <footer className="hero-blue relative left-1/2 mt-3 w-screen -translate-x-1/2 pb-28 pt-8 text-white md:pb-8">
       <div className="mx-auto grid max-w-7xl gap-8 px-6 sm:grid-cols-[1.4fr_1fr_1fr] sm:px-10">
         <div>
           <p className="hidden max-w-xs text-sm leading-relaxed text-white/80 sm:block">
             A fair-play model for Europe&apos;s top five leagues. No odds in, no tips out — just
             the numbers, shown honestly.
           </p>
-          <div className="flex gap-2 sm:mt-5">
+          <div className="flex flex-wrap gap-2 sm:mt-5">
             {LEAGUES.map((l) => (
               <Link key={l.code} href={`/fixtures?league=${l.code}`} aria-label={`${l.name} fixtures`} className="pressable lift rounded-xl">
                 <LeagueMark code={l.code} className="h-9 w-14" tone="blue" />
@@ -35,12 +35,6 @@ export function Footer() {
           </p>
         </div>
       </div>
-      <p
-        aria-hidden
-        className="pointer-events-none mt-10 select-none whitespace-nowrap text-center font-display text-[26vw] uppercase leading-[0.78] text-white/[0.12] xl:text-[21rem]"
-      >
-        Matchday
-      </p>
     </footer>
   );
 }

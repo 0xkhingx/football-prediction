@@ -273,8 +273,8 @@ nav a {
 
 /* Content that swaps in place (fixture day, league table): short, because it happens often. */
 @keyframes swap-enter {
-  from { opacity: 0; transform: translateY(6px); }
-  to { opacity: 1; transform: translateY(0); }
+  from { opacity: 0; transform: translate(var(--swap-x, 0px), var(--swap-y, 6px)); } /* swipes set the vars to enter from the side */
+  to { opacity: 1; transform: translate(0, 0); }
 }
 .swap-enter { animation: swap-enter 180ms var(--ease-out) both; }
 
