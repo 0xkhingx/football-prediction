@@ -1,0 +1,50 @@
+name: weekly-refresh
+
+# New results in, ratings/form/record/simulation rebuilt, committed back.
+# Weights stay frozen (retrain is a separate, gated step: make train).
+on:
+  schedule:
+    - cron: "0 6 * * 2" # Tuesdays 06:00 UTC, after the weekend and Monday games
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: weekly-refresh
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      # data/raw is not tracked. The clean file holds every column the pipeline
+      # keeps, and clean -> raw -> clean round-trips byte-identical, so seed from it.
+      - run: cp data/processed/matches_clean.csv data/raw/matches_raw.csv
+      - run: echo "ROWS_BEFORE=$(wc -l < data/processed/matches_clean.csv)" >> "$GITHUB_ENV"
+
+      # football-data first: its rows carry shots and corners; openfootball only
+      # refreshes the fixture list and must not claim a match before it does.
+      - run: python -m src.data_pull
+      - run: python -m src.pull_openfootball
+      - run: python -m src.clean
+      - run: python -m src.features
+      - run: python -m src.split
+      - run: python -m src.score_live
+      - run: python -m src.simulate
+
+      - name: Never commit a shrunken history
+        run: test "$(wc -l < data/processed/matches_clean.csv)" -ge "$ROWS_BEFORE"
+      - run: python -m pytest tests/ -q
+
+      - name: Commit refreshed data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/processed data/fixtures_2627.csv data/season_record.csv data/simulation_2627.json
+          git diff --cached --quiet || (git commit -m "Weekly data refresh" && git push)

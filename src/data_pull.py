@@ -19,8 +19,9 @@ UA = {"User-Agent": "football-prediction/1.0 (research project)"}
 def main():
     all_dfs = []
 
-    # Past seasons never change: once a raw file exists, only the live season is re-pulled.
-    for season in (SEASONS[-1:] if OUTPUT.exists() else SEASONS):
+    # Past seasons never change: pull the live season plus any season the raw file lacks.
+    have = set(pd.read_csv(OUTPUT, usecols=["Season"])["Season"].astype(str)) if OUTPUT.exists() else set()
+    for season in [s for s in SEASONS if s == SEASONS[-1] or s not in have]:
         for code in LEAGUES:
             url = URL_TEMPLATE.format(season=season, code=code)
             for attempt in range(2):
