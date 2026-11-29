@@ -5,6 +5,7 @@ name: weekly-refresh
 on:
   schedule:
     - cron: "0 6 * * 2" # Tuesdays 06:00 UTC, after the weekend and Monday games
+    - cron: "0 12 * * 5" # Fridays 12:00 UTC, so the availability snapshot is close to kick-off
   workflow_dispatch:
 
 permissions:
@@ -37,6 +38,8 @@ jobs:
       - run: python -m src.split
       - run: python -m src.score_live
       - run: python -m src.simulate
+      # Premier League availability record (no history exists upstream, so we build one).
+      - run: python -m src.pull_fpl || echo "availability snapshot skipped"
 
       - name: Never commit a shrunken history
         run: test "$(wc -l < data/processed/matches_clean.csv)" -ge "$ROWS_BEFORE"
@@ -46,5 +49,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/processed data/fixtures_2627.csv data/season_record.csv data/simulation_2627.json
+          git add data/processed data/fixtures_2627.csv data/season_record.csv data/simulation_2627.json data/availability_fpl.csv
           git diff --cached --quiet || (git commit -m "Weekly data refresh" && git push)
