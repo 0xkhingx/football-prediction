@@ -1,0 +1,52 @@
+{
+  "question": "do injury lists, weighted by recent minutes, capture the confirmed-lineup signal?",
+  "design": "leave-one-season-out LR stack on log(served probs) with vs without the columns",
+  "caveat": "exploratory: 3 seasons; list publication time unknown",
+  "seasons": [
+    2223,
+    2324,
+    2425
+  ],
+  "listed_players": 35605,
+  "matched_players": 22662,
+  "results": {
+    "injury_lists_weighted": {
+      "mean_gain": 0.0019005722035208973,
+      "ci95": [
+        0.00016450097750820937,
+        0.0038112198376228975
+      ],
+      "folds_positive": "3/3",
+      "verdict": "PROMISING",
+      "fold_ll": {
+        "2223": 0.9942118830586213,
+        "2324": 0.9756264334385996,
+        "2425": 0.9818071239807327
+      },
+      "base_fold_ll": {
+        "2223": 0.9953673223254723,
+        "2324": 0.9773522124702965,
+        "2425": 0.9846590948026297
+      }
+    },
+    "confirmed_xi_yardstick": {
+      "mean_gain": 0.0017168921855603072,
+      "ci95": [
+        -0.00038759949308380157,
+        0.0036294758312638968
+      ],
+      "folds_positive": "3/3",
+      "verdict": "NO SIGNAL",
+      "fold_ll": {
+        "2223": 0.9933540430681546,
+        "2324": 0.9772543740557813,
+        "2425": 0.9816320545498081
+      },
+      "base_fold_ll": {
+        "2223": 0.9953673223254723,
+        "2324": 0.9773522124702965,
+        "2425": 0.9846590948026297
+      }
+    }
+  }
+}

@@ -1,21 +1,21 @@
-SnapshotDate,Team,MinutesOutShare,Out,Doubt
-2026-11-29,Arsenal,0.0865,2,1
-2026-11-29,Aston Villa,0.0134,1,0
-2026-11-29,Bournemouth,0.0068,2,2
-2026-11-29,Brentford,0.1347,4,2
-2026-11-29,Brighton,0.0925,3,3
-2026-11-29,Chelsea,0.1587,4,0
-2026-11-29,Coventry,0.0855,2,1
-2026-11-29,Crystal Palace,0.1128,5,0
-2026-11-29,Everton,0.0886,1,0
-2026-11-29,Fulham,0.077,2,1
-2026-11-29,Hull,0.06,4,0
-2026-11-29,Ipswich,0.0,0,0
-2026-11-29,Leeds,0.0832,1,0
-2026-11-29,Liverpool,0.0901,1,2
-2026-11-29,Manchester City,0.0503,1,0
-2026-11-29,Manchester United,0.1426,4,0
-2026-11-29,Newcastle United,0.0485,1,1
-2026-11-29,Nottingham Forest,0.0062,1,0
-2026-11-29,Tottenham Hotspur,0.0852,3,2
-2026-11-29,Sunderland,0.2185,6,1
+SnapshotDate,Team,MinutesOutShare,Out,Doubt,InjShare
+2026-11-29,Arsenal,0.0865,2,1,0.1109
+2026-11-29,Aston Villa,0.0134,1,0,0.0182
+2026-11-29,Bournemouth,0.0068,2,2,0.0077
+2026-11-29,Brentford,0.1347,4,2,0.1733
+2026-11-29,Brighton,0.0925,3,3,0.1098
+2026-11-29,Chelsea,0.1587,4,0,0.2228
+2026-11-29,Coventry,0.0855,2,1,0.1154
+2026-11-29,Crystal Palace,0.1128,5,0,0.145
+2026-11-29,Everton,0.0886,1,0,0.1025
+2026-11-29,Fulham,0.077,2,1,0.0897
+2026-11-29,Hull,0.06,4,0,0.0747
+2026-11-29,Ipswich,0.0,0,0,0.0
+2026-11-29,Leeds,0.0832,1,0,0.0977
+2026-11-29,Liverpool,0.0901,1,2,0.1078
+2026-11-29,Manchester City,0.0503,1,0,0.0643
+2026-11-29,Manchester United,0.1426,4,0,0.1864
+2026-11-29,Newcastle United,0.0485,1,1,0.0647
+2026-11-29,Nottingham Forest,0.0062,1,0,0.0074
+2026-11-29,Tottenham Hotspur,0.0852,3,2,0.1149
+2026-11-29,Sunderland,0.2185,6,1,0.2836

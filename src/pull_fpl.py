@@ -4,9 +4,15 @@ The feed has no history, so a feature built on it cannot be back-tested yet:
 this script only starts the record. Each run appends one row per club to
 data/availability_fpl.csv:
 
-  SnapshotDate, Team, MinutesOutShare, Out, Doubt
+  SnapshotDate, Team, MinutesOutShare, InjShare, Out, Doubt
     MinutesOutShare  share of the squad's season minutes expected to miss the
                      next round (each player's minutes x (1 - chance of playing))
+    InjShare         the same minutes over the minutes of the 11 most-used
+                     players: the definition that tested as promising in
+                     experiments/results_injuries_weighted.json
+                     shortcut: season minutes stand in for the last-10-games
+                     window; switch to per-fixture minutes once the season is
+                     much longer than 10 games
     Out / Doubt      players with minutes this season at 0% / at 1-99%
 
 Only these club-level numbers are stored. The feed's terms allow personal use
@@ -50,10 +56,13 @@ def snapshot(feed: dict, clubs: list[str], today: str) -> pd.DataFrame:
     for tid, team in names.items():
         squad = [p for p in feed["elements"] if p["team"] == tid and p["status"] != "u" and p["minutes"] > 0]
         total = sum(p["minutes"] for p in squad)
+        missing = sum(p["minutes"] * (1 - chance(p)) for p in squad)
+        regular = sum(sorted((p["minutes"] for p in squad), reverse=True)[:11])
         rows.append({
             "SnapshotDate": today,
             "Team": team,
-            "MinutesOutShare": round(sum(p["minutes"] * (1 - chance(p)) for p in squad) / total, 4) if total else 0.0,
+            "MinutesOutShare": round(missing / total, 4) if total else 0.0,
+            "InjShare": round(missing / regular, 4) if regular else 0.0,
             "Out": sum(chance(p) == 0 for p in squad),
             "Doubt": sum(0 < chance(p) < 1 for p in squad),
         })
