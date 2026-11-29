@@ -59,7 +59,7 @@ export function Panel({
   const blue = tone === "blue" || tone === "ink";
   return (
     <section
-      className={`rounded-panel px-5 py-8 sm:px-10 sm:py-10 ${blue ? "hero-blue relative overflow-hidden text-white" : "bg-chalk"} ${className}`}
+      className={`rounded-panel px-4 py-6 sm:px-10 sm:py-10 ${blue ? "hero-blue relative overflow-hidden text-white" : "bg-chalk"} ${className}`}
     >
       {children}
     </section>

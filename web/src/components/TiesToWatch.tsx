@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo } from "react";
-import { useFixtures, useSimulation, type SimRow } from "@/lib/useData";
+import { pickKey, useFixtures, useSimulation, useWeekPicks, type SimRow } from "@/lib/useData";
 import { groupWeeks, nearestWeekIndex } from "@/lib/weeks";
 import type { Fixture } from "@/lib/types";
 import { MatchCard } from "./MatchCard";
@@ -50,6 +50,7 @@ function useBigTies(): { ties: Fixture[]; loading: boolean } {
 
 export function TiesToWatch() {
   const { ties, loading } = useBigTies();
+  const picks = useWeekPicks().data?.byFixture;
 
   return (
     <section className="rounded-panel bg-chalk px-5 py-12 sm:px-10" aria-labelledby="ties-heading">
@@ -58,7 +59,7 @@ export function TiesToWatch() {
       </h2>
       <div className="mt-8 grid gap-3 sm:grid-cols-3">
         {loading && [0, 1, 2].map((i) => <div key={i} className="skeleton h-56 rounded-2xl bg-ink/[0.06]" />)}
-        {!loading && ties.map((f) => <MatchCard key={`${f.date}-${f.home}-${f.away}`} fixture={f} />)}
+        {!loading && ties.map((f) => <MatchCard key={`${f.date}-${f.home}-${f.away}`} fixture={f} pick={picks?.get(pickKey(f))} />)}
         {!loading && ties.length === 0 && (
           <p className="rounded-2xl border border-dashed border-ink/20 p-10 text-center text-sm text-ink/60 sm:col-span-3">
             No fixtures this week.

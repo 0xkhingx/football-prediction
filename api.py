@@ -264,7 +264,7 @@ def top_picks(request: Request, n: int = 10):
     import time
 
     rate_limit(request, "top-picks")
-    n = max(1, min(int(n), 25))
+    n = max(1, min(int(n), 100))
     if _TOP_CACHE["picks"] is None or time.monotonic() - _TOP_CACHE["at"] > _TOP_TTL_S:
         _compute_top_picks()
     start, end = _TOP_CACHE["key"]

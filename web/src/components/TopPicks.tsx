@@ -3,21 +3,11 @@
 import Link from "next/link";
 import { useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
-import { useJson } from "@/lib/useData";
+import { useJson, useWeekPicks, type Pick } from "@/lib/useData";
 import { formatDate } from "@/lib/weeks";
 import { LeagueMark } from "./LeagueMark";
 import { TeamCrest } from "./TeamCrest";
 
-type Pick = {
-  date: string;
-  league: string;
-  league_name: string;
-  home: string;
-  away: string;
-  prediction: "H" | "D" | "A";
-  confidence: number;
-  call: boolean;
-};
 type Bucket = { bucket: string; n: number; acc: number | null };
 
 /** Same bands the season record uses. */
@@ -39,10 +29,7 @@ function callText(p: Pick) {
  * this season (from the season record).
  */
 export function TopPicks() {
-  const picks = useJson<{ picks: Pick[]; considered: number }>("/api/top-picks?n=10", (b) => {
-    const body = b as { picks?: unknown; considered?: unknown };
-    return Array.isArray(body?.picks) ? { picks: body.picks as Pick[], considered: Number(body.considered) || 0 } : null;
-  });
+  const picks = useWeekPicks();
   const record = useJson<Bucket[]>("/api/season-record", (b) => {
     const list = (b as { buckets?: unknown })?.buckets;
     return Array.isArray(list) ? (list as Bucket[]) : null;
@@ -74,7 +61,7 @@ export function TopPicks() {
 
       {picks.data && picks.data.picks.length > 0 && (
         <ol className="mt-8 divide-y divide-ink/[0.08] overflow-hidden rounded-2xl border border-ink/[0.08] bg-white">
-          {picks.data.picks.slice(0, showAll ? undefined : 3).map((p, i) => {
+          {picks.data.picks.slice(0, showAll ? 10 : 3).map((p, i) => {
             const hr = hitRate(p.confidence);
             const href = `/predict?home=${encodeURIComponent(p.home)}&away=${encodeURIComponent(p.away)}&date=${encodeURIComponent(p.date)}`;
             return (
@@ -144,7 +131,7 @@ export function TopPicks() {
           onClick={() => setShowAll((v) => !v)}
           className="pressable mt-4 inline-flex h-11 items-center rounded-full border border-ink/15 px-5 text-sm font-semibold hover:border-royal"
         >
-          {showAll ? "Show fewer" : `Show all ${picks.data.picks.length}`}
+          {showAll ? "Show fewer" : `Show top ${Math.min(10, picks.data.picks.length)}`}
         </button>
       )}
     </section>

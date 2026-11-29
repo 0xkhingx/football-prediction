@@ -46,6 +46,31 @@ export function useFixtures() {
   });
 }
 
+export type Pick = {
+  date: string;
+  league: string;
+  home: string;
+  away: string;
+  prediction: "H" | "D" | "A";
+  confidence: number;
+  pH: number;
+  pD: number;
+  pA: number;
+  call: boolean;
+};
+
+export const pickKey = (f: { date: string; home: string; away: string }) => `${f.date}|${f.home}|${f.away}`;
+
+/** Every call for this week's fixtures, most confident first. */
+export function useWeekPicks() {
+  return useJson<{ picks: Pick[]; considered: number; byFixture: Map<string, Pick> }>("/api/top-picks?n=100", (b) => {
+    const body = b as { picks?: unknown; considered?: unknown };
+    if (!Array.isArray(body?.picks)) return null;
+    const picks = body.picks as Pick[];
+    return { picks, considered: Number(body.considered) || 0, byFixture: new Map(picks.map((x) => [pickKey(x), x])) };
+  });
+}
+
 export type SimRow = { team: string; pts: number; title: string; top4: string; title_raw?: number; top4_raw?: number };
 
 export function useSimulation(league: string | null) {

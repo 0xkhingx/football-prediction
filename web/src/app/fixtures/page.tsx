@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { MatchCard } from "@/components/MatchCard";
+import { pickKey, useWeekPicks } from "@/lib/useData";
 import { Thumb } from "@/components/Thumb";
 import { FixtureTable } from "@/components/FixtureTable";
 import { LeagueMark } from "@/components/LeagueMark";
@@ -32,6 +33,7 @@ function StateCard({ title, body }: { title: string; body: string }) {
 function FixturesInner() {
   const params = useSearchParams();
   const initialLeague = params.get("league");
+  const picks = useWeekPicks().data?.byFixture;
   const [fixtures, setFixtures] = useState<Fixture[]>([]);
   const [rawCount, setRawCount] = useState(0);
   const [loaded, setLoaded] = useState(false);
@@ -131,7 +133,7 @@ function FixturesInner() {
 
       <Panel>
         {week && (
-          <div className="mb-8 flex flex-wrap items-center gap-3">
+          <div className="mb-6 flex flex-wrap items-center gap-3 max-md:sticky max-md:top-2 max-md:z-30 max-md:-mx-2 max-md:rounded-3xl max-md:bg-chalk/75 max-md:p-2 max-md:backdrop-blur-xl">
             <div className="no-scrollbar -mx-1 flex min-w-0 flex-1 items-center gap-2 overflow-x-auto px-1 pb-1" role="group" aria-label="Fixture day">
               <button
                 type="button"
@@ -265,7 +267,7 @@ function FixturesInner() {
               )}
               <div className={`grid gap-3 sm:grid-cols-2 lg:grid-cols-3 ${view === "table" ? "md:hidden" : ""}`}>
                 {g.fixtures.map((f) => (
-                  <MatchCard key={`${f.date}-${f.home}-${f.away}`} fixture={f} />
+                  <MatchCard key={`${f.date}-${f.home}-${f.away}`} fixture={f} pick={picks?.get(pickKey(f))} />
                 ))}
               </div>
               {view === "table" && (

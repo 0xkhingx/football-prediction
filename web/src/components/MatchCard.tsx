@@ -2,11 +2,30 @@ import Link from "next/link";
 import { formatDate } from "@/lib/weeks";
 import { leagueByCode } from "@/lib/constants";
 import type { Fixture } from "@/lib/types";
+import type { Pick } from "@/lib/useData";
 import { LeagueMark } from "./LeagueMark";
 import { TeamCrest } from "./TeamCrest";
 
+/** The model's call: home (blue) / draw (grey) / away (coral) split, and the verdict. */
+function Call({ pick }: { pick: Pick }) {
+  const verdict = !pick.call ? "Too close to call" : pick.prediction === "H" ? `${pick.home} win` : pick.prediction === "A" ? `${pick.away} win` : "Draw";
+  return (
+    <span className="block">
+      <span className="flex h-1.5 gap-0.5 overflow-hidden rounded-full" aria-hidden>
+        <span className="bg-royal" style={{ width: `${pick.pH * 100}%` }} />
+        <span className="bg-ink/15" style={{ width: `${pick.pD * 100}%` }} />
+        <span className="bg-coral" style={{ width: `${pick.pA * 100}%` }} />
+      </span>
+      <span className="mt-1.5 flex items-baseline justify-between gap-2 text-xs font-semibold">
+        <span className="truncate">{verdict}</span>
+        {pick.call && <span className="text-ink/60">{Math.round(pick.confidence * 100)}%</span>}
+      </span>
+    </span>
+  );
+}
+
 /** Fixture card: crest vs crest, names, kickoff, predict pill. */
-export function MatchCard({ fixture }: { fixture: Fixture }) {
+export function MatchCard({ fixture, pick }: { fixture: Fixture; pick?: Pick }) {
   const href = `/predict?home=${encodeURIComponent(fixture.home)}&away=${encodeURIComponent(fixture.away)}&date=${encodeURIComponent(fixture.date)}`;
   // Runtime guards: a malformed backend row must degrade to labels, never crash.
   const home = typeof fixture.home === "string" ? fixture.home : "TBC";
@@ -35,6 +54,7 @@ export function MatchCard({ fixture }: { fixture: Fixture }) {
             <span className="truncate font-display text-[22px] uppercase leading-none">{t}</span>
           </span>
         ))}
+        {pick && <span className="mt-1 block"><Call pick={pick} /></span>}
       </span>
       <span aria-hidden className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-lime text-ink">→</span>
     </Link>
@@ -61,6 +81,7 @@ export function MatchCard({ fixture }: { fixture: Fixture }) {
           <p className="font-display text-xl uppercase leading-[0.95]">{away}</p>
         </div>
       </div>
+      {pick && <span className="mt-5 block"><Call pick={pick} /></span>}
       <div className="mt-5 flex items-center justify-between gap-2 border-t border-ink/[0.07] pt-4">
         <time dateTime={typeof fixture.date === "string" ? fixture.date : undefined} className="font-mono text-[11px] text-ink/60">
           {formatDate(fixture.date)}
