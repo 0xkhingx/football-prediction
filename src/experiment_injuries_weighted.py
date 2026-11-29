@@ -57,14 +57,14 @@ def load_lists() -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def main():
+def dataset():
+    """(df with Inj*/XI* columns, seasons, served out-of-sample probs, targets, listed, matched)."""
     df = pd.read_csv(FEATURIZED_FILE, low_memory=False)
     df["Date"] = pd.to_datetime(df["Date"])
     df = df[df["FTR"].isin(TARGET_MAP)].reset_index(drop=True)
     df["target"] = df["FTR"].map(TARGET_MAP)
     with open(TUNED_PARAMS_FILE) as f:
         params = json.load(f)
-    rng = np.random.default_rng(SEED)
 
     df = attach(df, xi_strength())  # also fills WINDOWS and the tm_* ids
     names = pd.read_csv(TM_DIR / "appearances.csv.gz", usecols=["player_id", "player_name"]).drop_duplicates("player_id")
@@ -113,6 +113,12 @@ def main():
         fi, va, te = df[df.Season.isin(prior[:-1])], df[df.Season == prior[-1]], df[df.Season == s]
         served[s] = heads(fit_fold(fi, va, te, cols, params), va["target"].values)["blend_temp"][0]
         ys[s] = te["target"].values
+    return df, seasons, served, ys, listed, matched
+
+
+def main():
+    df, seasons, served, ys, listed, matched = dataset()
+    rng = np.random.default_rng(SEED)
 
     def stack(extra_cols: list[str]) -> dict:
         X = {s: np.hstack([np.log(np.clip(served[s], 1e-15, 1)), df.loc[df.Season == s, extra_cols].fillna(0).to_numpy()])

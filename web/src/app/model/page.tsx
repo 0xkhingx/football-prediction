@@ -30,8 +30,8 @@ const HIGHLIGHTS = [
   { big: "Beats naive", small: "trails Bet365 by ~0.02 log-loss", icon: "M5 12l4 4 10-10" },
 ];
 
-const IN = ["Elo strength (plain + margin-adjusted)", "Form over last 5 and 10", "Goals, shots, shots on target, corners", "Rest days", "Head-to-head streak"];
-const OUT = ["Betting odds of any kind", "Anything known only after kickoff", "Lineups and injuries (no free source yet)"];
+const IN = ["Elo strength (plain + margin-adjusted)", "Form over last 5 and 10", "Goals, shots, shots on target, corners", "Rest days", "Head-to-head streak", "Premier League injuries, weighted by minutes played (provisional)"];
+const OUT = ["Betting odds of any kind", "Anything known only after kickoff", "Lineups, and injuries outside the Premier League (no free source yet)"];
 
 export default async function ModelPage() {
   const data = await getEval();

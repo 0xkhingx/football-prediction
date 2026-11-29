@@ -1,0 +1,28 @@
+{
+  "c": 0.6242026079904002,
+  "trained_on": [
+    2223,
+    2324,
+    2425
+  ],
+  "matches": 5330,
+  "leave_one_season_out": {
+    "2223": {
+      "c": 0.5959915888879368,
+      "served_ll": 0.9887559896252845,
+      "adjusted_ll": 0.9866952735911644
+    },
+    "2324": {
+      "c": 0.6596723595999356,
+      "served_ll": 0.9783723491297086,
+      "adjusted_ll": 0.9767285254748229
+    },
+    "2425": {
+      "c": 0.6194286330724756,
+      "served_ll": 0.9838922117354524,
+      "adjusted_ll": 0.9819307193235534
+    }
+  },
+  "seasons_better": "3/3",
+  "status": "provisional: three seasons of evidence, below the six-season ship rule"
+}

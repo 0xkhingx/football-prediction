@@ -385,6 +385,12 @@ def predict_one(home: str, away: str, date, elo, margin_elo, team_history, imput
             blended_by += "+cal"
         except Exception:
             pass
+    # Provisional: shift by who is missing, where a live availability snapshot exists (EPL).
+    from .injury_adjust import adjust
+
+    probs, availability = adjust(probs, home, away, date)
+    if availability:
+        blended_by += "+inj"
     idx = int(np.argmax(probs))
     gate = apply_honesty_gate(probs)
     scoreline = score_for_fixture(home, away, date, league, INV_TARGET_MAP[idx], gate["call"]) if with_scoreline else None
@@ -400,6 +406,7 @@ def predict_one(home: str, away: str, date, elo, margin_elo, team_history, imput
         "scoreline": scoreline,
         "features": feats,
         "served_by": blended_by,
+        "availability": availability,
     }
 
 
