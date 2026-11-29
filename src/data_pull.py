@@ -4,10 +4,12 @@ from pathlib import Path
 import pandas as pd
 import requests
 
+from .clean import TEAM_NAME_MAP
+
 RAW_DIR = Path("data/raw")
 RAW_DIR.mkdir(parents=True, exist_ok=True)
 
-SEASONS = [f"{y}{y+1}" for y in range(15, 26)]
+SEASONS = [f"{y}{y+1}" for y in range(15, 27)]
 LEAGUES = ["E0", "SP1", "I1", "D1", "F1"]
 URL_TEMPLATE = "https://www.football-data.co.uk/mmz4281/{season}/{code}.csv"
 OUTPUT = RAW_DIR / "matches_raw.csv"
@@ -17,7 +19,8 @@ UA = {"User-Agent": "football-prediction/1.0 (research project)"}
 def main():
     all_dfs = []
 
-    for season in SEASONS:
+    # Past seasons never change: once a raw file exists, only the live season is re-pulled.
+    for season in (SEASONS[-1:] if OUTPUT.exists() else SEASONS):
         for code in LEAGUES:
             url = URL_TEMPLATE.format(season=season, code=code)
             for attempt in range(2):
@@ -57,6 +60,12 @@ def main():
 
         old = pd.read_csv(OUTPUT, low_memory=False)
         cols = ["Season", "League", "Date", "HomeTeam", "AwayTeam"]
+        # Stored rows use canonical club names and ISO dates; match on the same form,
+        # or "Newcastle" vs "Newcastle United" appends every such match twice.
+        fresh["HomeTeam"] = fresh["HomeTeam"].replace(TEAM_NAME_MAP)
+        fresh["AwayTeam"] = fresh["AwayTeam"].replace(TEAM_NAME_MAP)
+        fresh["Date"] = fresh["Date"].apply(_norm_date)
+        fresh = fresh.dropna(subset=["HomeTeam", "AwayTeam", "FTR"])
 
         def _key(df):
             d = df.copy()
@@ -66,6 +75,7 @@ def main():
         old_key = set(_key(old))
         fresh = fresh[[t not in old_key for t in _key(fresh)]]
         full = pd.concat([old, fresh], ignore_index=True)
+        assert not full[full["Season"].astype(str) == SEASONS[-1]].duplicated(["Date", "HomeTeam", "AwayTeam"]).any(), "duplicate matches after merge"
         print(f"Merged {len(fresh)} new rows ({len(full)} total)")
     else:
         full = fresh
