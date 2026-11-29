@@ -90,7 +90,7 @@ export function FixturesPoster({
                     : "Every upcoming tie across Europe's top five leagues."}
                 </p>
                 <div className="mt-8">
-                  <LogoRow codes={CODES} onOpen={onLeague} label="Filter fixtures by league" size="h-16 w-16 lg:h-24 lg:w-24" />
+                  <LogoRow codes={CODES} onOpen={onLeague} label="Filter fixtures by league" size="h-14 w-14 sm:h-16 sm:w-16 lg:h-24 lg:w-24" />
                 </div>
               </motion.div>
             ) : (

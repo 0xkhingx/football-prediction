@@ -76,7 +76,7 @@ export function LogoRow({
   codes,
   onOpen,
   label,
-  size = "h-20 w-20 lg:h-28 lg:w-28",
+  size = "h-14 w-14 sm:h-20 sm:w-20 lg:h-28 lg:w-28",
 }: {
   codes: readonly Code[];
   onOpen: (c: Code) => void;
@@ -85,7 +85,7 @@ export function LogoRow({
 }) {
   const cols = codes.length === 5 ? "sm:grid-cols-5" : "sm:grid-cols-6";
   return (
-    <div role="group" aria-label={label} className={`grid grid-cols-3 gap-x-4 gap-y-8 sm:gap-6 ${cols}`}>
+    <div role="group" aria-label={label} className={`grid grid-cols-3 gap-x-4 gap-y-5 sm:gap-6 ${cols}`}>
       {codes.map((code) => {
         const c = compByCode(code);
         return (
@@ -99,7 +99,7 @@ export function LogoRow({
             <span className="transition-transform duration-300 group-hover:-translate-y-1.5 group-hover:scale-[1.08]">
               <MorphLogo code={code} className={size} />
             </span>
-            <span className="text-[11px] text-white/80 transition-colors group-hover:text-white font-medium">
+            <span className="hidden text-[11px] font-medium text-white/80 transition-colors group-hover:text-white sm:inline">
               {c.tag}
             </span>
           </button>

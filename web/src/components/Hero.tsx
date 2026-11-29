@@ -190,7 +190,7 @@ export function Hero() {
   return (
     <section
       ref={sectionRef}
-      className="hero-blue relative left-1/2 w-screen -translate-x-1/2 overflow-hidden pb-24 pt-28 text-white sm:pt-32"
+      className="hero-blue relative left-1/2 w-screen -translate-x-1/2 overflow-hidden pb-20 pt-20 text-white sm:pb-24 sm:pt-32"
       aria-labelledby="hero-heading"
     >
       {/* poster scenery, full bleed: dark wedge, ghost 23 (the signal count), cut-out player */}
@@ -204,7 +204,7 @@ export function Hero() {
           <img
             src="/hero-player.webp"
             alt=""
-            className="pointer-events-none absolute right-0 top-0 h-80 w-auto max-w-none drop-shadow-[0_30px_40px_rgba(4,10,60,.6)] lg:h-[40rem]"
+            className="pointer-events-none absolute right-0 top-0 h-60 w-auto max-w-none drop-shadow-[0_30px_40px_rgba(4,10,60,.6)] lg:h-[40rem]"
           />
         </>
       )}
@@ -220,9 +220,9 @@ export function Hero() {
                 exit={{ opacity: 0, transition: { duration: 0.2 } }}
               >
                 {/* phones: headline sits under the player; desktop: beside it */}
-                <div className="flex min-h-[34rem] flex-col justify-end lg:min-h-[30rem] lg:justify-center">
+                <div className="flex min-h-[26rem] flex-col justify-end lg:min-h-[30rem] lg:justify-center">
                   <div className="relative max-w-xl">
-                    <h1 id="hero-heading" className="font-poster text-7xl uppercase leading-[0.86] sm:text-8xl lg:text-9xl">
+                    <h1 id="hero-heading" className="font-poster text-[22vw] uppercase leading-[0.86] sm:text-8xl lg:text-9xl">
                       Call every
                       <br />
                       fixture
@@ -239,7 +239,7 @@ export function Hero() {
                   </div>
                 </div>
 
-                <div className="relative mt-14">
+                <div className="relative mt-8 sm:mt-14">
                   <LogoRow codes={ALL_CODES} onOpen={openLeague} label="Open a league's fixtures" />
                 </div>
               </motion.div>

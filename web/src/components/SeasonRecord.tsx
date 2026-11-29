@@ -132,9 +132,9 @@ export function SeasonRecord() {
           How often my predictions came true, grouped by how confident I was
         </p>
       )}
-      <div className={`grid gap-2 sm:grid-cols-5 ${detailed ? "mt-6" : "mt-4"}`}>
+      <div className={`grid grid-cols-3 gap-2 sm:grid-cols-5 ${detailed ? "mt-6" : "mt-4"}`}>
         {buckets.map((b) => (
-          <div key={b.bucket} className="rounded-2xl border border-white/25 bg-white/10 p-4 backdrop-blur transition-colors hover:border-lime">
+          <div key={b.bucket} className="rounded-2xl border border-white/25 bg-white/10 p-3 backdrop-blur sm:p-4 transition-colors hover:border-lime">
             <p className="font-mono text-[11px] tracking-[0.15em] text-cream/75">{b.bucket}</p>
             <p className="mt-1 font-display text-4xl leading-none text-cream">
               {b.acc === null ? (

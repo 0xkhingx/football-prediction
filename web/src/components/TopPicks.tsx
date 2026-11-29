@@ -113,7 +113,7 @@ export function TopPicks() {
                     </span>
                   </span>
 
-                  <span className="col-start-2 text-sm text-ink/70 md:col-start-auto md:text-right">
+                  <span className="hidden text-sm text-ink/70 md:block md:text-right">
                     {record.loading ? (
                       <span className="skeleton inline-block h-4 w-40 rounded bg-ink/[0.07] align-middle" aria-hidden />
                     ) : hr && hr.acc !== null ? (

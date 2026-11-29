@@ -25,6 +25,10 @@ export function MatchCard({ fixture }: { fixture: Fixture }) {
       className="pressable flex items-center gap-3 rounded-3xl bg-white py-3.5 pl-4 pr-3.5 sm:hidden"
     >
       <span className="flex min-w-0 flex-1 flex-col gap-1.5">
+        <time dateTime={typeof fixture.date === "string" ? fixture.date : undefined} className="text-[11px] font-medium text-ink/60">
+          {formatDate(fixture.date)}
+          {round ? `, ${round}` : ""}
+        </time>
         {[home, away].map((t) => (
           <span key={t} className="flex items-center gap-2">
             <TeamCrest name={t} className="h-7 w-7 shrink-0 text-[8px]" />
@@ -32,10 +36,6 @@ export function MatchCard({ fixture }: { fixture: Fixture }) {
           </span>
         ))}
       </span>
-      <time dateTime={typeof fixture.date === "string" ? fixture.date : undefined} className="shrink-0 text-right text-[11px] font-medium leading-tight text-ink/60">
-        {formatDate(fixture.date)}
-        {round ? <span className="block">{round.replace("Matchday", "MD")}</span> : null}
-      </time>
       <span aria-hidden className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-lime text-ink">→</span>
     </Link>
     <Link
