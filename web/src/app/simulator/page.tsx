@@ -183,7 +183,7 @@ function SimulatorInner() {
             </div>
             <p className="font-mono text-[11px] text-ink/60">{note || "Title chances as rounded bands"}</p>
           </div>
-          <div className="overflow-hidden rounded-2xl border border-ink/[0.08] bg-white">
+          <div className="swap-enter overflow-hidden rounded-2xl border border-ink/[0.08] bg-white">
             <div className="overflow-x-auto">
               <table className="w-full text-sm tabular-nums">
                 <thead>

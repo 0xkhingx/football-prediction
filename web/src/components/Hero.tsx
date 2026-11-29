@@ -206,7 +206,7 @@ export function Hero() {
           <img
             src="/hero-player.webp"
             alt=""
-            className="pointer-events-none absolute right-0 top-0 h-60 w-auto max-w-none drop-shadow-[0_30px_40px_rgba(4,10,60,.6)] lg:h-[40rem]"
+            className="slide-in-right pointer-events-none absolute right-0 top-0 h-60 w-auto max-w-none drop-shadow-[0_30px_40px_rgba(4,10,60,.6)] lg:h-[40rem]"
           />
         </>
       )}
@@ -224,13 +224,13 @@ export function Hero() {
                 {/* phones: headline sits under the player; desktop: beside it */}
                 <div className="flex min-h-[26rem] flex-col justify-end lg:min-h-[30rem] lg:justify-center">
                   <div className="relative max-w-xl">
-                    <h1 id="hero-heading" className="font-poster text-[22vw] uppercase leading-[0.86] sm:text-8xl lg:text-9xl">
+                    <h1 id="hero-heading" className="rise-in font-poster text-[22vw] uppercase leading-[0.86] sm:text-8xl lg:text-9xl">
                       Call every
                       <br />
                       fixture
                     </h1>
-                    <p className="font-display mt-2 text-2xl uppercase text-white/60 sm:text-3xl">Every fixture has a fate</p>
-                    <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+                    <p className="rise-in font-display mt-2 text-2xl uppercase text-white/60 sm:text-3xl" style={{ animationDelay: "90ms" }}>Every fixture has a fate</p>
+                    <div className="rise-in mt-8 flex flex-wrap items-center gap-x-6 gap-y-3" style={{ animationDelay: "180ms" }}>
                       <Link href="/predict" className="pressable inline-flex h-11 items-center text-xs font-bold uppercase tracking-[0.18em] text-white underline decoration-lime decoration-2 underline-offset-8 hover:text-lime">
                         Predict a match
                       </Link>

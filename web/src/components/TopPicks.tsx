@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { motion, useReducedMotion } from "motion/react";
 import { useJson } from "@/lib/useData";
 import { formatDate } from "@/lib/weeks";
 import { LeagueMark } from "./LeagueMark";
@@ -45,6 +46,7 @@ export function TopPicks() {
     const list = (b as { buckets?: unknown })?.buckets;
     return Array.isArray(list) ? (list as Bucket[]) : null;
   });
+  const reduce = useReducedMotion();
   const hitRate = (c: number) => record.data?.find((x) => x.bucket === bandOf(c));
 
   return (
@@ -102,7 +104,14 @@ export function TopPicks() {
                     <span className="block text-sm font-semibold">{callText(p)}</span>
                     <span className="mt-1.5 flex items-center gap-2">
                       <span className="h-2 w-28 overflow-hidden rounded-full bg-ink/[0.07]" aria-hidden>
-                        <span className="block h-full rounded-full bg-lime" style={{ width: `${p.confidence * 100}%` }} />
+                        <motion.span
+                          className="block h-full origin-left rounded-full bg-lime"
+                          style={{ width: `${p.confidence * 100}%` }}
+                          initial={reduce ? false : { scaleX: 0 }}
+                          whileInView={{ scaleX: 1 }}
+                          viewport={{ once: true }}
+                          transition={{ duration: 0.55, ease: [0.23, 1, 0.32, 1], delay: 0.15 + i * 0.04 }}
+                        />
                       </span>
                       <span className="font-mono text-sm font-semibold">{Math.round(p.confidence * 100)}%</span>
                     </span>

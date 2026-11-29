@@ -221,7 +221,7 @@ function FixturesInner() {
           </div>
         )}
 
-        <div key={league} className="result-enter space-y-10">
+        <div key={`${league}-${day}`} className="swap-enter space-y-10">
           {visible.map((g) => (
             <section key={g.code} aria-labelledby={`lg-${g.code}`}>
               {league === "ALL" && (
