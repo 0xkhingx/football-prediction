@@ -248,7 +248,9 @@ function FixturesInner() {
         </div>
       </Panel>
 
-      <SeasonRecord />
+      <div className="hidden sm:block">
+        <SeasonRecord />
+      </div>
     </div>
   );
 }

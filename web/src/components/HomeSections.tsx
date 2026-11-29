@@ -27,12 +27,12 @@ export function Intelligence() {
           What the model reads
         </h2>
       </div>
-      <ol className="mt-8 grid gap-x-8 gap-y-8 border-t border-ink/10 pt-8 sm:grid-cols-2 lg:grid-cols-4">
+      <ol className="mt-8 grid grid-cols-2 gap-x-8 gap-y-6 border-t border-ink/10 pt-8 sm:gap-y-8 lg:grid-cols-4">
         {SIGNALS.map((s, i) => (
           <li key={s.title}>
             <p className="font-display text-2xl leading-none text-royal">0{i + 1}</p>
             <p className="mt-3 font-display text-2xl uppercase leading-none">{s.title}</p>
-            <p className="mt-2 text-sm leading-relaxed text-ink/65">{s.body}</p>
+            <p className="mt-2 hidden text-sm leading-relaxed text-ink/65 sm:block">{s.body}</p>
           </li>
         ))}
       </ol>

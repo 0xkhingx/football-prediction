@@ -145,7 +145,7 @@ function SimulatorInner() {
       )}
 
       {loaded && !failed && podium.length === 3 && (
-        <Panel tone="ink">
+        <Panel tone="ink" className="hidden sm:block">
           <p className="text-[11px] text-lime font-medium">Title race</p>
           <div className="mt-6 grid gap-3 sm:grid-cols-3">
             {podium.map((r, i) => (
@@ -244,7 +244,7 @@ function SimulatorInner() {
               </table>
             </div>
           </div>
-          <p className="mt-4 max-w-xl text-xs leading-relaxed text-ink/60">
+          <p className="mt-4 hidden max-w-xl text-xs leading-relaxed text-ink/60 sm:block">
             Bands round the simulated frequency, so 45–50% means roughly that share of the 2,000 seasons —
             not a bookmaker price. Full method on the{" "}
             <Link href="/model" className="font-medium text-royal underline decoration-2 underline-offset-2">

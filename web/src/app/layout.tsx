@@ -38,6 +38,7 @@ export const viewport: Viewport = {
   initialScale: 1,
   themeColor: "#1B3FE4",
   viewportFit: "cover",
+  interactiveWidget: "resizes-content", // Android: the keyboard shrinks the sheet instead of covering it
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

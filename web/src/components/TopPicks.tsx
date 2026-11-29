@@ -53,7 +53,7 @@ export function TopPicks() {
     <section className="rounded-panel bg-chalk px-5 py-12 sm:px-10" aria-labelledby="top-picks-heading">
       <div className="flex flex-wrap items-end justify-between gap-6">
         <h2 id="top-picks-heading" className="max-w-xl font-display text-5xl uppercase leading-[0.9] sm:text-6xl">
-          The model&apos;s ten strongest calls
+          The model&apos;s strongest calls
         </h2>
       </div>
 
@@ -76,7 +76,7 @@ export function TopPicks() {
             const hr = hitRate(p.confidence);
             const href = `/predict?home=${encodeURIComponent(p.home)}&away=${encodeURIComponent(p.away)}&date=${encodeURIComponent(p.date)}`;
             return (
-              <li key={`${p.date}-${p.home}-${p.away}`}>
+              <li key={`${p.date}-${p.home}-${p.away}`} className={i >= 5 ? "hidden sm:block" : undefined}>
                 <Link
                   href={href}
                   aria-label={`${i + 1}. ${p.home} versus ${p.away}: model calls ${callText(p)}, ${Math.round(p.confidence * 100)} percent. See the full call.`}

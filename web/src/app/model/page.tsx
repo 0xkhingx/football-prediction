@@ -52,7 +52,7 @@ export default async function ModelPage() {
         aside={<PerformanceChart />}
       />
 
-      <section aria-label="Model highlights" className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+      <section aria-label="Model highlights" className="hidden grid-cols-2 gap-3 sm:grid lg:grid-cols-4">
         {HIGHLIGHTS.map((h) => (
           <div key={h.big} className="rounded-panel bg-chalk p-6">
             <span className="grid h-11 w-11 place-items-center rounded-full bg-royal text-lime">
@@ -75,7 +75,7 @@ export default async function ModelPage() {
               <div key={r.model} className="grid items-center gap-2 sm:grid-cols-[14rem_1fr_5rem] sm:gap-5">
                 <div>
                   <p className={`font-display text-2xl uppercase leading-none ${r.prod ? "text-royal" : ""}`}>{r.model}</p>
-                  <p className="mt-1 text-xs text-ink/60">{r.note}</p>
+                  <p className="mt-1 hidden text-xs text-ink/60 sm:block">{r.note}</p>
                 </div>
                 <div className="h-4 overflow-hidden rounded-full bg-ink/[0.06]">
                   <div
@@ -88,7 +88,7 @@ export default async function ModelPage() {
             );
           })}
         </div>
-        <p className="mt-8 max-w-2xl text-sm leading-relaxed text-ink/65">
+        <p className="mt-8 hidden max-w-2xl text-sm leading-relaxed text-ink/65 sm:block">
           On this small window the model edges the bookmaker, but that gap is inside the noise. Over full
           seasons the bookmaker is still ahead by about 0.02 — expected, since it prices in team news this
           model never sees. Every change to the model has to beat the old one in all six past seasons
