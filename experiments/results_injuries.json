@@ -1,0 +1,36 @@
+{
+  "question": "do injury counts add signal on top of the served probabilities?",
+  "design": "leave-one-season-out LR stack on log(served probs) with vs without injury counts",
+  "caveat": "exploratory: 3 seasons only; publication time of each list unknown (possible post-kick-off entries)",
+  "seasons": [
+    2223,
+    2324,
+    2425
+  ],
+  "columns": [
+    "HomeOut",
+    "AwayOut",
+    "OutDiff",
+    "HomeQ",
+    "AwayQ"
+  ],
+  "records": 41188,
+  "matches": 5330,
+  "mean_gain": 0.0007137827791415765,
+  "ci95": [
+    -0.0012486053601166356,
+    0.0027675114509906414
+  ],
+  "folds_positive": "2/3",
+  "fold_ll": {
+    "2223": 0.9944361994725568,
+    "2324": 0.9775100901479117,
+    "2425": 0.9833001715294662
+  },
+  "base_fold_ll": {
+    "2223": 0.9953673223254723,
+    "2324": 0.9773522124702965,
+    "2425": 0.9846590948026297
+  },
+  "verdict": "NO SIGNAL"
+}
