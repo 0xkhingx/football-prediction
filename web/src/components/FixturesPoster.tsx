@@ -25,7 +25,9 @@ function LeagueHeading({ code, weekLabel, count }: { code: Code; weekLabel: stri
       <p className="mt-6 pr-32 text-[11px] text-white/75 sm:pr-52 lg:pr-72 font-medium">
         {comp.country}, {weekLabel ?? "this week"}
       </p>
-      <h1 className="font-poster mt-2 text-[15vw] uppercase leading-[0.86] sm:pr-52 sm:text-8xl lg:pr-72 lg:text-9xl">{comp.name}</h1>
+      <h1 className="font-poster mt-2 text-[15vw] uppercase leading-[0.86] sm:pr-52 sm:text-8xl lg:pr-72 lg:text-9xl">
+        <span className="sr-only">{comp.name}: </span>This week
+      </h1>
       <p className="mt-4 min-h-[1.5rem] text-sm text-white/85 sm:text-base">
         {count} {count === 1 ? "tie" : "ties"} this week{fav ? `, title favourite ${fav.team} (${fav.title})` : ""}
       </p>
@@ -84,11 +86,6 @@ export function FixturesPoster({
                   This week&apos;s ties.
                 </h1>
                 <Underline />
-                <p className="mt-4 max-w-xl text-base leading-relaxed text-white/85">
-                  {total > 0
-                    ? `${total} ${total === 1 ? "match" : "matches"} across the top five. Pick a league, or tap any tie below for the model's call.`
-                    : "Every upcoming tie across Europe's top five leagues."}
-                </p>
                 <div className="mt-8">
                   <LogoRow codes={CODES} onOpen={onLeague} label="Filter fixtures by league" size="h-14 w-14 sm:h-16 sm:w-16 lg:h-24 lg:w-24" />
                 </div>

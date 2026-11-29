@@ -49,11 +49,6 @@ export default async function ModelPage() {
     <div className="space-y-3">
       <PageHeader
         title={<>Honest numbers.</>}
-        sub={
-          data.test_set_size
-            ? `Scored on ${data.test_set_size} matches it never saw in training. Lower log-loss is better.`
-            : "Live model numbers unavailable — start the API to populate this page."
-        }
         aside={<PerformanceChart />}
       />
 

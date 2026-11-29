@@ -26,10 +26,6 @@ export function Intelligence() {
         <h2 id="intel-heading" className="font-display text-5xl uppercase leading-[0.9] sm:text-6xl">
           What the model reads
         </h2>
-        <p className="max-w-xs text-sm leading-relaxed text-ink/65">
-          Everything the model reads is known before kickoff. Nothing leaks from the future, and
-          nothing comes from the betting market.
-        </p>
       </div>
       <ol className="mt-8 grid gap-x-8 gap-y-8 border-t border-ink/10 pt-8 sm:grid-cols-2 lg:grid-cols-4">
         {SIGNALS.map((s, i) => (
@@ -61,15 +57,13 @@ function LeagueRow({ code, index }: { code: (typeof LEAGUES)[number]["code"]; in
         className="group relative flex items-center gap-4 overflow-hidden border-b border-ink/10 px-2 py-5 transition-colors duration-300 hover:bg-royal sm:gap-6 sm:px-4"
         style={{ ["--hue" as string]: lg.hue }}
       >
-        <LeagueMark code={code} tone="hover" className="h-10 w-10 transition-transform duration-200 ease-out group-hover:rotate-[-8deg] group-hover:scale-110 sm:h-14 sm:w-14" />
-        <span className="font-display text-4xl uppercase leading-none transition-colors group-hover:text-lime sm:text-6xl lg:text-7xl">
-          {lg.name}
-        </span>
-        <span className="ml-auto hidden text-right md:block">
+        <LeagueMark code={code} tone="hover" className="h-14 w-20 transition-transform duration-200 ease-out group-hover:scale-110 sm:h-20 sm:w-28" />
+        <span className="sr-only">{lg.name}</span>
+        <span className="ml-auto text-right">
           <span className="block text-[11px] text-ink/60 group-hover:text-white/80 font-medium">Title favourite</span>
           <span className="block font-display text-xl uppercase group-hover:text-cream">{fav ? `${fav.team}, ${fav.title}` : "—"}</span>
         </span>
-        <span className="ml-auto grid h-10 w-10 shrink-0 place-items-center rounded-full border border-ink/15 transition-[transform,background-color,border-color,color] duration-200 ease-out group-hover:-rotate-45 group-hover:border-lime group-hover:bg-lime group-hover:text-ink md:ml-4">
+        <span className="ml-4 grid h-10 w-10 shrink-0 place-items-center rounded-full border border-ink/15 transition-[transform,background-color,border-color,color] duration-200 ease-out group-hover:-rotate-45 group-hover:border-lime group-hover:bg-lime group-hover:text-ink">
           →
         </span>
       </Link>
@@ -86,9 +80,6 @@ export function LeagueIndex() {
             Who lifts it?
           </h2>
         </div>
-        <p className="max-w-xs text-sm leading-relaxed text-ink/65">
-          2,000 simulated seasons per league, from today&apos;s table and every remaining fixture.
-        </p>
       </div>
       <ul className="mt-6 border-t border-ink/10">
         {LEAGUES.map((l, i) => (

@@ -46,10 +46,8 @@ export function MatchCard({ fixture }: { fixture: Fixture }) {
       <div className="flex items-center justify-between gap-2">
         <span className="flex min-w-0 items-center gap-2">
           <LeagueMark code={fixture.league} className="h-6 w-10" />
-          <span className="truncate text-[11px] text-ink/60 font-medium">
-            {leagueLabel}
-            {round ? `, ${round}` : ""}
-          </span>
+          <span className="sr-only">{leagueLabel}</span>
+          {round && <span className="truncate text-[11px] font-medium text-ink/60">{round}</span>}
         </span>
       </div>
       <div className="mt-5 grid grid-cols-[1fr_auto_1fr] items-start gap-2 text-center">

@@ -4,8 +4,8 @@ import { LeagueMark } from "./LeagueMark";
 
 export function Footer() {
   return (
-    <footer className="hero-blue relative mt-3 overflow-hidden rounded-panel px-6 pb-4 pt-10 text-white sm:px-10">
-      <div className="grid gap-8 sm:grid-cols-[1.4fr_1fr_1fr]">
+    <footer className="hero-blue relative left-1/2 mt-3 w-screen -translate-x-1/2 overflow-hidden rounded-t-[2.5rem] pb-28 pt-12 text-white md:pb-4">
+      <div className="mx-auto grid max-w-7xl gap-8 px-6 sm:grid-cols-[1.4fr_1fr_1fr] sm:px-10">
         <div>
           <p className="max-w-xs text-sm leading-relaxed text-white/80">
             A fair-play model for Europe&apos;s top five leagues. No odds in, no tips out — just
@@ -37,7 +37,7 @@ export function Footer() {
       </div>
       <p
         aria-hidden
-        className="pointer-events-none mt-10 select-none whitespace-nowrap text-center font-display text-[23vw] uppercase leading-[0.78] text-white/[0.09] xl:text-[19rem]"
+        className="pointer-events-none mt-10 select-none whitespace-nowrap text-center font-display text-[26vw] uppercase leading-[0.78] text-white/[0.12] xl:text-[21rem]"
       >
         Matchday
       </p>

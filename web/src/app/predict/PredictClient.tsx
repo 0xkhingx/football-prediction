@@ -142,7 +142,6 @@ function PredictInner() {
     <div className="space-y-3">
       <PageHeader
         title={<>Name your tie.</>}
-        sub="Pick any two clubs from the top five leagues. You get win/draw/loss chances, last-5 form, the head-to-head and the model's likeliest scoreline."
         aside={
           <div className={`glass-light rounded-3xl p-5 sm:p-7 ${shaking ? "is-shaking" : ""}`}>
             <div className="grid gap-3">

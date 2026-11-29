@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Sash } from "./Sash";
+import { Thumb } from "./Thumb";
 
 const ITEMS = [
   { href: "/", label: "Home", icon: "M4 11.5 12 4l8 7.5V20a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z" },
@@ -74,10 +75,11 @@ export function NavBar() {
               href={item.href}
               aria-current={active ? "page" : undefined}
               aria-label={active ? undefined : item.label}
-              className={`pressable inline-flex h-12 items-center justify-center gap-2 rounded-full text-sm font-semibold ${
-                active ? "bg-ink pl-3.5 pr-4 text-white" : "w-12 text-ink"
+              className={`pressable relative isolate inline-flex h-12 items-center justify-center gap-2 rounded-full text-sm font-semibold ${
+                active ? "pl-3.5 pr-4 text-white" : "w-12 text-ink"
               }`}
             >
+              {active && <Thumb id="nav-pill" className="bg-ink" />}
               <svg
                 viewBox="0 0 24 24"
                 className={`h-[22px] w-[22px] ${active ? "text-lime" : ""}`}

@@ -9,6 +9,7 @@ import { LeagueMark } from "@/components/LeagueMark";
 import { TeamCrest } from "@/components/TeamCrest";
 import { RingGauge } from "@/components/RingGauge";
 import { PageHeader, Panel } from "@/components/PageHeader";
+import { Thumb } from "@/components/Thumb";
 
 type Row = { team: string; pts: number; title: string; top4: string; title_raw?: number; top4_raw?: number };
 type SortKey = "pts" | "title" | "top4";
@@ -85,11 +86,10 @@ function SimulatorInner() {
     <div className="space-y-3">
       <PageHeader
         title={<>Who lifts it?</>}
-        sub="Today's table plus every remaining fixture, played out 2,000 times. Chances are rounded bands — ranges, not precision."
         aside={
           podium[0] ? (
             <div key={league} className="glass-light result-enter rounded-3xl p-6 sm:p-7">
-              <p className="text-[11px] text-white/75 font-medium">{lg.name}, title favourite</p>
+              <p className="text-[11px] text-white/75 font-medium">Title favourite</p>
               <div className="mt-5 flex items-center gap-6">
                 <RingGauge value={podium[0].title_raw ?? 0} display={String(podium[0].title)} label="Title chance" color="#C6F135" emphasis size={128} />
                 <div className="min-w-0">
@@ -121,14 +121,13 @@ function SimulatorInner() {
                 tabIndex={on ? 0 : -1}
                 onKeyDown={onTabKey}
                 onClick={() => setLeague(l.code)}
-                className={`pressable inline-flex h-12 shrink-0 items-center gap-2 rounded-full pl-1.5 pr-4 text-sm font-medium transition-colors ${
-                  on ? "bg-lime text-ink" : "glass text-cream/85 hover:bg-white/15"
+                className={`pressable relative isolate inline-flex h-12 shrink-0 items-center rounded-full px-2 transition-colors ${
+                  on ? "text-ink" : "glass text-cream/85 hover:bg-white/15"
                 }`}
               >
+                {on && <Thumb id="sim-league" />}
                 <LeagueMark code={l.code} className="h-8 w-12" tone={on ? "light" : "blue"} />
-                <span className="sm:hidden">{l.name}</span>
-                <span className="hidden sm:inline" aria-hidden>{l.tag}</span>
-                <span className="sr-only hidden sm:inline">{l.name}</span>
+                <span className="sr-only">{l.name}</span>
               </button>
             );
           })}
@@ -179,8 +178,8 @@ function SimulatorInner() {
         <Panel>
           <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
             <div className="flex items-center gap-3">
-              <LeagueMark code={league} className="h-12 w-12" />
-              <h2 className="font-display text-4xl uppercase leading-none">{lg.name}</h2>
+              <LeagueMark code={league} className="h-14 w-20" />
+              <h2 className="sr-only">{lg.name}</h2>
             </div>
             <p className="font-mono text-[11px] text-ink/60">{note || "Title chances as rounded bands"}</p>
           </div>

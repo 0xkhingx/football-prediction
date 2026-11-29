@@ -57,7 +57,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to content
         </a>
-        <div className="relative mx-auto max-w-7xl px-3 pb-24 sm:px-5 md:pb-3">
+        <div className="relative mx-auto max-w-7xl px-3 sm:px-5">
           <NavBar />
           <main id="content">{children}</main>
           <Footer />

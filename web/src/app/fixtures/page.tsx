@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { MatchCard } from "@/components/MatchCard";
+import { Thumb } from "@/components/Thumb";
 import { FixtureTable } from "@/components/FixtureTable";
 import { SeasonRecord } from "@/components/SeasonRecord";
 import { LeagueMark } from "@/components/LeagueMark";
@@ -135,10 +136,11 @@ function FixturesInner() {
                 type="button"
                 aria-pressed={day === null}
                 onClick={() => setDay(null)}
-                className={`pressable flex h-14 shrink-0 flex-col items-center justify-center rounded-2xl px-4 transition-colors ${
-                  day === null ? "bg-royal text-white" : "border border-ink/10 bg-white text-ink hover:border-royal"
+                className={`pressable relative isolate flex h-14 shrink-0 flex-col items-center justify-center rounded-2xl border px-4 transition-colors ${
+                  day === null ? "border-transparent text-ink" : "border-ink/10 bg-white text-ink hover:border-royal"
                 }`}
               >
+                {day === null && <Thumb id="fixture-day" />}
                 <span className="text-[11px] opacity-70 font-medium">Week</span>
                 <span className="text-sm font-bold">All days</span>
               </button>
@@ -154,10 +156,11 @@ function FixturesInner() {
                     aria-label={`${formatDate(d)}, ${n} ${n === 1 ? "tie" : "ties"}`}
                     onClick={() => setDay(d)}
                     disabled={n === 0}
-                    className={`pressable flex h-14 w-14 shrink-0 flex-col items-center justify-center rounded-2xl transition-colors disabled:opacity-35 ${
-                      on ? "bg-lime text-ink" : "border border-ink/10 bg-white text-ink hover:border-royal"
+                    className={`pressable relative isolate flex h-14 w-14 shrink-0 flex-col items-center justify-center rounded-2xl border transition-colors disabled:opacity-35 ${
+                      on ? "border-transparent text-ink" : "border-ink/10 bg-white text-ink hover:border-royal"
                     }`}
                   >
+                    {on && <Thumb id="fixture-day" />}
                     <span className="text-[11px] opacity-60 font-medium">{dow}</span>
                     <span className="text-lg font-bold leading-none">{dd}</span>
                   </button>
@@ -223,8 +226,8 @@ function FixturesInner() {
             <section key={g.code} aria-labelledby={`lg-${g.code}`}>
               {league === "ALL" && (
                 <div className="mb-4 flex items-center gap-3">
-                  <LeagueMark code={g.code} className="h-10 w-10" />
-                  <h2 id={`lg-${g.code}`} className="font-display text-3xl uppercase leading-none sm:text-4xl">
+                  <LeagueMark code={g.code} className="h-12 w-16" />
+                  <h2 id={`lg-${g.code}`} className="sr-only">
                     {g.name}
                   </h2>
                   <span className="rounded-full bg-royal/[0.08] px-2.5 py-1 font-mono text-[11px] text-royal">{g.fixtures.length}</span>

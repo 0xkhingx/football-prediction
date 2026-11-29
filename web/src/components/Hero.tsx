@@ -101,7 +101,9 @@ function LeagueOpen({
           <p className="mt-6 pr-32 text-[11px] text-white/80 sm:pr-52 lg:pr-72 font-medium">
             {comp.country}, {weekLabel ?? "this week"}
           </p>
-          <h2 className="font-poster mt-2 text-[15vw] uppercase leading-[0.86] sm:pr-52 sm:text-8xl lg:pr-72 lg:text-9xl">{comp.name}</h2>
+          <h2 className="font-poster mt-2 text-[15vw] uppercase leading-[0.86] sm:pr-52 sm:text-8xl lg:pr-72 lg:text-9xl">
+        <span className="sr-only">{comp.name}: </span>This week
+      </h2>
           <p className="mt-4 min-h-[1.5rem] text-sm text-white/80 sm:text-base">
             {isUcl
               ? "Not predicted yet — European nights are next on the build list."

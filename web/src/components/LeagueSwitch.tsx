@@ -99,9 +99,6 @@ export function LogoRow({
             <span className="transition-transform duration-300 group-hover:-translate-y-1.5 group-hover:scale-[1.08]">
               <MorphLogo code={code} className={size} />
             </span>
-            <span className="hidden text-[11px] font-medium text-white/80 transition-colors group-hover:text-white sm:inline">
-              {c.tag}
-            </span>
           </button>
         );
       })}
@@ -123,7 +120,7 @@ export function LeaguePills({ codes, active, onSwitch }: { codes: readonly Code[
             type="button"
             aria-pressed={on}
             onClick={() => !on && onSwitch(code)}
-            className={`pressable inline-flex h-10 items-center gap-1.5 rounded-full pl-1 pr-3 text-xs font-semibold transition-colors duration-300 sm:h-12 sm:gap-2 sm:pl-1.5 sm:pr-4 sm:text-sm ${
+            className={`pressable inline-flex h-11 items-center rounded-full px-1.5 transition-colors duration-300 sm:h-12 ${
               on ? "bg-lime text-ink" : "border border-white/25 bg-white/[0.07] text-white/85 hover:border-white/60 hover:bg-white/15"
             }`}
           >
@@ -140,7 +137,7 @@ export function LeaguePills({ codes, active, onSwitch }: { codes: readonly Code[
                 <MorphLogo code={code} className="h-7 w-7 sm:h-8 sm:w-8" />
               )}
             </span>
-            {c.tag}
+            <span className="sr-only">{c.name}</span>
           </button>
         );
       })}

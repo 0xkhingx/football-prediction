@@ -53,11 +53,6 @@ export function TopPicks() {
         <h2 id="top-picks-heading" className="max-w-xl font-display text-5xl uppercase leading-[0.9] sm:text-6xl">
           The model&apos;s ten strongest calls
         </h2>
-        <p className="max-w-sm text-sm leading-relaxed text-ink/70">
-          {picks.data
-            ? `Out of ${picks.data.considered} matches this week, ranked by how sure the model is. Sure isn't certain — the hit rate shows how often calls that confident came true this season.`
-            : "Ranked by how sure the model is. Sure isn't certain."}
-        </p>
       </div>
 
       {picks.loading && (

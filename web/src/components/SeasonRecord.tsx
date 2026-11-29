@@ -1,5 +1,6 @@
 "use client";
 
+import { Thumb } from "./Thumb";
 import { useEffect, useState } from "react";
 import { PopDigits } from "./AnimatedDigits";
 
@@ -61,7 +62,7 @@ export function SeasonRecord() {
           <h2 className="mt-3 font-display text-5xl uppercase leading-[0.9] sm:text-6xl">The receipts.</h2>
         </div>
         <div
-          className="flex overflow-hidden rounded-full border border-white/25 text-xs font-medium"
+          className="flex rounded-full bg-white/10 p-1 text-sm font-medium"
           role="group"
           aria-label="Record display mode"
         >
@@ -71,10 +72,11 @@ export function SeasonRecord() {
               type="button"
               aria-pressed={mode === m}
               onClick={() => setMode(m)}
-              className={`px-3 py-1.5 capitalize transition-colors ${
-                mode === m ? "bg-lime text-coal" : "text-white/80 hover:text-cream"
+              className={`relative isolate h-10 rounded-full px-4 capitalize transition-colors ${
+                mode === m ? "text-coal" : "text-white/80 hover:text-cream"
               }`}
             >
+              {mode === m && <Thumb id="record-mode" />}
               {m}
             </button>
           ))}
@@ -92,12 +94,6 @@ export function SeasonRecord() {
             </>
           )}
           . The more confident I say I am, the more often I&rsquo;m correct.
-        </p>
-      )}
-      {!detailed && (
-        <p className="mt-3 max-w-xl text-xs leading-relaxed text-white/80">
-          A &ldquo;preseason replay&rdquo; means a past match re-run as if predicted live, before
-          knowing the score. Live calls take over from the ship date.
         </p>
       )}
       <div className="mt-3 flex flex-wrap items-baseline gap-x-8 gap-y-2">
@@ -127,11 +123,6 @@ export function SeasonRecord() {
           </p>
         )}
       </div>
-      {!detailed && (
-        <p className="mt-6 text-sm text-white/80">
-          How often my predictions came true, grouped by how confident I was
-        </p>
-      )}
       <div className={`grid grid-cols-3 gap-2 sm:grid-cols-5 ${detailed ? "mt-6" : "mt-4"}`}>
         {buckets.map((b) => (
           <div key={b.bucket} className="rounded-2xl border border-white/25 bg-white/10 p-3 backdrop-blur sm:p-4 transition-colors hover:border-lime">
