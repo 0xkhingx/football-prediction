@@ -15,7 +15,7 @@
   "test_season": 2627,
   "train_size": 18011,
   "val_size": 1752,
-  "test_size": 596,
+  "test_size": 608,
   "train_date_range": [
     "2015-08-07",
     "2025-05-25"
@@ -26,7 +26,7 @@
   ],
   "test_date_range": [
     "2026-08-15",
-    "2026-11-30"
+    "2026-12-03"
   ],
   "feature_cols_no_odds": [
     "EloHome",
