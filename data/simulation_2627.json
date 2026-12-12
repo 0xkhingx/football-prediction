@@ -10,7 +10,7 @@
           "pts": 31,
           "title": "70-75%",
           "top4": ">95%",
-          "title_raw": 0.7285,
+          "title_raw": 0.724,
           "top4_raw": 0.9935
         },
         {
@@ -18,16 +18,16 @@
           "pts": 27,
           "title": "20-25%",
           "top4": "95-100%",
-          "title_raw": 0.222,
-          "top4_raw": 0.9565
+          "title_raw": 0.228,
+          "top4_raw": 0.9585
         },
         {
           "team": "Liverpool",
           "pts": 25,
           "title": "0-5%",
           "top4": "70-75%",
-          "title_raw": 0.032,
-          "top4_raw": 0.7125
+          "title_raw": 0.0305,
+          "top4_raw": 0.7005
         },
         {
           "team": "Brighton",
@@ -35,7 +35,7 @@
           "title": "<5%",
           "top4": "50-55%",
           "title_raw": 0.0125,
-          "top4_raw": 0.544
+          "top4_raw": 0.5405
         },
         {
           "team": "Leeds",
@@ -43,7 +43,7 @@
           "title": "<5%",
           "top4": "5-10%",
           "title_raw": 0.001,
-          "top4_raw": 0.0895
+          "top4_raw": 0.095
         },
         {
           "team": "Bournemouth",
@@ -51,7 +51,7 @@
           "title": "<5%",
           "top4": "20-25%",
           "title_raw": 0.0015,
-          "top4_raw": 0.235
+          "top4_raw": 0.2385
         },
         {
           "team": "Brentford",
@@ -59,7 +59,7 @@
           "title": "<5%",
           "top4": "25-30%",
           "title_raw": 0.002,
-          "top4_raw": 0.2795
+          "top4_raw": 0.2875
         },
         {
           "team": "Chelsea",
@@ -67,7 +67,7 @@
           "title": "<5%",
           "top4": "5-10%",
           "title_raw": 0.0005,
-          "top4_raw": 0.0965
+          "top4_raw": 0.0925
         },
         {
           "team": "Hull",
@@ -91,7 +91,7 @@
           "title": "<5%",
           "top4": "5-10%",
           "title_raw": 0.0,
-          "top4_raw": 0.064
+          "top4_raw": 0.0645
         },
         {
           "team": "Newcastle United",
@@ -175,9 +175,9 @@
         {
           "team": "Barcelona",
           "pts": 45,
-          "title": "90-95%",
+          "title": "85-90%",
           "top4": ">95%",
-          "title_raw": 0.905,
+          "title_raw": 0.8965,
           "top4_raw": 1.0
         },
         {
@@ -185,24 +185,24 @@
           "pts": 37,
           "title": "5-10%",
           "top4": ">95%",
-          "title_raw": 0.0895,
-          "top4_raw": 1.0
+          "title_raw": 0.095,
+          "top4_raw": 0.999
         },
         {
           "team": "Atletico Madrid",
           "pts": 34,
           "title": "<5%",
           "top4": ">95%",
-          "title_raw": 0.0045,
-          "top4_raw": 0.979
+          "title_raw": 0.0085,
+          "top4_raw": 0.9825
         },
         {
           "team": "Betis",
           "pts": 30,
           "title": "<5%",
-          "top4": "80-85%",
-          "title_raw": 0.001,
-          "top4_raw": 0.816
+          "top4": "75-80%",
+          "title_raw": 0.0,
+          "top4_raw": 0.7985
         },
         {
           "team": "Sevilla",
@@ -210,7 +210,15 @@
           "title": "<5%",
           "top4": "0-5%",
           "title_raw": 0.0,
-          "top4_raw": 0.0375
+          "top4_raw": 0.033
+        },
+        {
+          "team": "Athletic Bilbao",
+          "pts": 23,
+          "title": "<5%",
+          "top4": "5-10%",
+          "title_raw": 0.0,
+          "top4_raw": 0.057
         },
         {
           "team": "Real Sociedad",
@@ -218,7 +226,7 @@
           "title": "<5%",
           "top4": "<5%",
           "title_raw": 0.0,
-          "top4_raw": 0.004
+          "top4_raw": 0.0055
         },
         {
           "team": "Villarreal",
@@ -226,7 +234,7 @@
           "title": "<5%",
           "top4": "10-15%",
           "title_raw": 0.0,
-          "top4_raw": 0.124
+          "top4_raw": 0.109
         },
         {
           "team": "Alaves",
@@ -234,15 +242,7 @@
           "title": "<5%",
           "top4": "<5%",
           "title_raw": 0.0,
-          "top4_raw": 0.006
-        },
-        {
-          "team": "Athletic Bilbao",
-          "pts": 20,
-          "title": "<5%",
-          "top4": "<5%",
-          "title_raw": 0.0,
-          "top4_raw": 0.022
+          "top4_raw": 0.008
         },
         {
           "team": "Racing",
@@ -250,7 +250,7 @@
           "title": "<5%",
           "top4": "<5%",
           "title_raw": 0.0,
-          "top4_raw": 0.003
+          "top4_raw": 0.0035
         },
         {
           "team": "Osasuna",
@@ -274,7 +274,7 @@
           "title": "<5%",
           "top4": "<5%",
           "title_raw": 0.0,
-          "top4_raw": 0.008
+          "top4_raw": 0.0025
         },
         {
           "team": "Espanol",
@@ -290,7 +290,7 @@
           "title": "<5%",
           "top4": "<5%",
           "title_raw": 0.0,
-          "top4_raw": 0.0
+          "top4_raw": 0.001
         },
         {
           "team": "Celta",

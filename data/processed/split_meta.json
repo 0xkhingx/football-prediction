@@ -15,7 +15,7 @@
   "test_season": 2627,
   "train_size": 18011,
   "val_size": 1752,
-  "test_size": 656,
+  "test_size": 657,
   "train_date_range": [
     "2015-08-07",
     "2025-05-25"
