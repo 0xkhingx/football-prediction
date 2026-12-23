@@ -46,7 +46,7 @@ Secondary metrics tracked in `evaluate.py`: Brier score (served 0.5673 vs. naive
 The single most important engineering constraint on this project: **no feature is allowed to use information that wouldn't be available before kickoff.**
 
 Concretely:
-- The train/val/test split (`split.py`) is chronological, not random — train on seasons ≤2024/25 (n=18,011), validate on 2025/26 (n=1,751), test on 2026/27-partial (n=146). Pinned windows fail loudly on unmapped seasons rather than silently redefining the test set. The model is always evaluated on matches that happened *after* everything it was trained on, which mirrors how it would actually be used.
+- The train/val/test split (`split.py`) is chronological, not random — train on seasons ≤2024/25 (n=18,011), validate on 2025/26 (n=1,751), test on 2026/27-partial (n=297). Pinned windows fail loudly on unmapped seasons rather than silently redefining the test set. The model is always evaluated on matches that happened *after* everything it was trained on, which mirrors how it would actually be used.
 - Rolling form, Elo, and head-to-head features are computed as of the match date, not recalculated with hindsight.
 - No betting-market features are included, by design — the goal was to see how far pure match signal (form, strength, rest, history) can get without leaning on the market's own pricing. A with-odds variant exists in `train.py` only as a diagnostic control.
 
