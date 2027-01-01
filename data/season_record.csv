@@ -381,7 +381,7 @@ Date,League,Home,Away,Prediction,Confidence,PH,PD,PA,Actual,Correct,Call,Source
 2026-10-25,SP1,Real Sociedad,Levante,H,0.5635,0.5635,0.238,0.1985,H,True,True,backfill
 2026-10-25,I1,Udinese,Milan,A,0.5237,0.2327,0.2435,0.5237,A,True,True,backfill
 2026-10-25,F1,Rennes,Strasbourg,H,0.5587,0.5587,0.2305,0.2108,H,True,True,backfill
-2026-10-25,E0,Manchester United,Bournemouth,H,0.5155,0.5155,0.2367,0.2478,A,False,True,backfill
+2026-10-25,F1,Monaco,Lille,H,0.4061,0.4061,0.2782,0.3158,D,False,False,backfill
 2026-10-25,F1,Marseille,Le Havre,H,0.6354,0.6354,0.2101,0.1545,H,True,True,backfill
 2026-10-25,D1,Freiburg,Bayern Munich,A,0.6077,0.1918,0.2005,0.6077,A,True,True,backfill
 2026-10-25,E0,Crystal Palace,Newcastle United,H,0.3585,0.3585,0.2939,0.3476,A,False,False,backfill
@@ -391,7 +391,7 @@ Date,League,Home,Away,Prediction,Confidence,PH,PD,PA,Actual,Correct,Call,Source
 2026-10-25,E0,Sunderland,Leeds,A,0.4067,0.309,0.2843,0.4067,D,False,False,backfill
 2026-10-25,F1,Angers,Lorient,A,0.411,0.3202,0.2688,0.411,D,False,False,backfill
 2026-10-25,F1,Auxerre,Le Mans,H,0.4659,0.4659,0.2684,0.2657,D,False,True,backfill
-2026-10-25,F1,Monaco,Lille,H,0.4061,0.4061,0.2782,0.3158,D,False,False,backfill
+2026-10-25,E0,Manchester United,Bournemouth,H,0.5155,0.5155,0.2367,0.2478,A,False,True,backfill
 2026-10-26,F1,Paris Saint-Germain,Lyon,H,0.6237,0.6237,0.2141,0.1623,H,True,True,backfill
 2026-10-26,SP1,Sevilla,Osasuna,H,0.4344,0.4344,0.2746,0.2909,H,True,False,backfill
 2026-10-27,I1,Roma,Cagliari,H,0.7594,0.7594,0.1338,0.1068,H,True,True,backfill
@@ -558,11 +558,11 @@ Date,League,Home,Away,Prediction,Confidence,PH,PD,PA,Actual,Correct,Call,Source
 2026-11-28,SP1,Elche,Atletico Madrid,A,0.5496,0.2166,0.2339,0.5496,A,True,True,backfill
 2026-11-28,SP1,Betis,Rayo Vallecano,H,0.6159,0.6159,0.2242,0.1599,A,False,True,backfill
 2026-11-28,I1,Torino,Lazio,A,0.5224,0.2416,0.236,0.5224,A,True,True,backfill
-2026-11-28,SP1,Real Madrid,Alaves,H,0.7555,0.7555,0.1383,0.1062,A,False,True,backfill
+2026-11-28,I1,Inter,Genoa,H,0.7617,0.7617,0.1396,0.0987,H,True,True,backfill
 2026-11-28,I1,Frosinone,Parma,H,0.545,0.545,0.2348,0.2202,H,True,True,backfill
 2026-11-28,F1,Paris Saint-Germain,Lorient,H,0.7559,0.7559,0.1399,0.1043,H,True,True,backfill
 2026-11-28,F1,Le Mans,Lille,A,0.5354,0.2229,0.2416,0.5354,H,False,True,backfill
-2026-11-28,I1,Inter,Genoa,H,0.7617,0.7617,0.1396,0.0987,H,True,True,backfill
+2026-11-28,SP1,Real Madrid,Alaves,H,0.7555,0.7555,0.1383,0.1062,A,False,True,backfill
 2026-11-28,F1,Angers,Lens,A,0.5499,0.2231,0.227,0.5499,A,True,True,backfill
 2026-11-28,D1,FC Cologne,Elversberg,H,0.4022,0.4022,0.2772,0.3205,H,True,False,backfill
 2026-11-28,D1,Hamburg,Bayern Munich,A,0.6606,0.1555,0.1839,0.6606,D,False,True,backfill
@@ -573,30 +573,31 @@ Date,League,Home,Away,Prediction,Confidence,PH,PD,PA,Actual,Correct,Call,Source
 2026-11-28,E0,Leeds,Coventry,H,0.5452,0.5452,0.2546,0.2002,H,True,True,backfill
 2026-11-28,E0,Manchester United,Brentford,H,0.4451,0.4451,0.2625,0.2923,A,False,False,backfill
 2026-11-28,D1,Stuttgart,Eintracht Frankfurt,H,0.5523,0.5523,0.2519,0.1959,D,False,True,backfill
-2026-11-29,SP1,Valencia,Osasuna,H,0.4617,0.4617,0.2891,0.2492,D,False,True,backfill
+2026-11-29,F1,Toulouse,Rennes,H,0.3738,0.3738,0.2751,0.3511,H,True,False,backfill
 2026-11-29,SP1,Real Sociedad,Sevilla,H,0.5439,0.5439,0.2476,0.2085,A,False,True,backfill
 2026-11-29,SP1,La Coruna,Barcelona,A,0.7036,0.1495,0.1469,0.7036,A,True,True,backfill
 2026-11-29,SP1,Celta,Villarreal,A,0.4047,0.3237,0.2716,0.4047,A,True,False,backfill
+2026-11-29,I1,Udinese,Fiorentina,H,0.4372,0.4372,0.262,0.3008,H,True,False,backfill
 2026-11-29,I1,Sassuolo,Napoli,A,0.5448,0.2127,0.2425,0.5448,D,False,True,backfill
 2026-11-29,I1,Roma,Monza,H,0.8087,0.8087,0.1038,0.0875,H,True,True,backfill
 2026-11-29,I1,Como,Juventus,H,0.4473,0.4473,0.2698,0.283,H,True,False,backfill
-2026-11-29,F1,Toulouse,Rennes,H,0.3738,0.3738,0.2751,0.3511,H,True,False,backfill
 2026-11-29,F1,Lyon,Monaco,H,0.4954,0.4954,0.2541,0.2506,A,False,True,backfill
-2026-11-29,I1,Udinese,Fiorentina,H,0.4372,0.4372,0.262,0.3008,H,True,False,backfill
+2026-11-29,E0,Crystal Palace,Hull,H,0.4543,0.4543,0.2782,0.2675,A,False,True,backfill
 2026-11-29,E0,Sunderland,Tottenham Hotspur,H,0.3577,0.3577,0.2907,0.3516,A,False,False,backfill
 2026-11-29,E0,Fulham,Bournemouth,A,0.3815,0.3273,0.2912,0.3815,A,True,False,backfill
 2026-11-29,E0,Everton,Liverpool,A,0.4645,0.2638,0.2718,0.4645,D,False,True,backfill
-2026-11-29,E0,Crystal Palace,Hull,H,0.4543,0.4543,0.2782,0.2675,A,False,True,backfill
+2026-11-29,SP1,Valencia,Osasuna,H,0.4617,0.4617,0.2891,0.2492,D,False,True,backfill
 2026-11-29,E0,Brighton,Newcastle United,H,0.5749,0.5749,0.2294,0.1956,A,False,True,backfill
-2026-11-29,F1,Auxerre,Marseille,A,0.4982,0.2566,0.2453,0.4982,A,True,True,backfill
 2026-11-29,E0,Arsenal,Manchester City,H,0.4309,0.4309,0.2862,0.2828,D,False,False,backfill
 2026-11-29,D1,Hoffenheim,Augsburg,H,0.5371,0.5371,0.2525,0.2104,A,False,True,backfill
 2026-11-29,D1,Freiburg,RB Leipzig,A,0.3924,0.3523,0.2553,0.3924,D,False,False,backfill
 2026-11-29,D1,Dortmund,Leverkusen,H,0.5566,0.5566,0.2296,0.2138,A,False,True,backfill
-2026-11-30,I1,Lecce,Atalanta,A,0.4895,0.266,0.2446,0.4895,A,True,True,backfill
+2026-11-29,F1,Auxerre,Marseille,A,0.4982,0.2566,0.2453,0.4982,A,True,True,backfill
 2026-11-30,SP1,Espanol,Getafe,H,0.4392,0.4392,0.286,0.2748,D,False,False,backfill
 2026-11-30,I1,Cagliari,Milan,A,0.5571,0.217,0.2259,0.5571,A,True,True,backfill
+2026-11-30,I1,Lecce,Atalanta,A,0.4895,0.266,0.2446,0.4895,A,True,True,backfill
 2026-12-01,E0,Coventry,Ipswich,H,0.4915,0.4915,0.2733,0.2352,H,True,True,backfill
+2026-12-02,SP1,Barcelona,Atletico Madrid,H,0.6511,0.6511,0.2013,0.1476,H,True,True,backfill
 2026-12-02,E0,Aston Villa,Everton,H,0.5624,0.5624,0.2341,0.2035,H,True,True,backfill
 2026-12-02,E0,Bournemouth,Brighton,H,0.4592,0.4592,0.2711,0.2697,D,False,True,backfill
 2026-12-02,E0,Brentford,Arsenal,A,0.4949,0.2858,0.2194,0.4949,D,False,True,backfill
@@ -605,31 +606,30 @@ Date,League,Home,Away,Prediction,Confidence,PH,PD,PA,Actual,Correct,Call,Source
 2026-12-02,E0,Liverpool,Sunderland,H,0.7516,0.7516,0.1412,0.1071,H,True,True,backfill
 2026-12-02,E0,Manchester City,Leeds,H,0.6578,0.6578,0.1762,0.166,H,True,True,backfill
 2026-12-02,E0,Newcastle United,Manchester United,H,0.4313,0.4313,0.2596,0.309,H,True,False,backfill
-2026-12-02,SP1,Barcelona,Atletico Madrid,H,0.6511,0.6511,0.2013,0.1476,H,True,True,backfill
 2026-12-02,SP1,Real Sociedad,Real Madrid,A,0.5724,0.2159,0.2116,0.5724,A,True,True,backfill
 2026-12-03,E0,Tottenham Hotspur,Fulham,H,0.4669,0.4669,0.2566,0.2766,D,False,True,backfill
 2026-12-04,SP1,Alaves,Espanol,H,0.4838,0.4838,0.282,0.2343,D,False,True,backfill
 2026-12-04,I1,Bologna,Roma,A,0.5045,0.2655,0.23,0.5045,H,False,True,backfill
-2026-12-04,D1,Bayern Munich,Paderborn,H,0.7757,0.7757,0.1301,0.0942,H,True,True,backfill
 2026-12-04,F1,Toulouse,Paris Saint-Germain,A,0.5661,0.2049,0.229,0.5661,A,True,True,backfill
-2026-12-05,SP1,Barcelona,Celta,H,0.7822,0.7822,0.1217,0.0961,H,True,True,backfill
-2026-12-05,SP1,Villarreal,Real Sociedad,H,0.585,0.585,0.226,0.1891,H,True,True,backfill
-2026-12-05,SP1,Rayo Vallecano,Levante,H,0.5197,0.5197,0.2564,0.2239,H,True,True,backfill
-2026-12-05,SP1,Racing,La Coruna,H,0.5929,0.5929,0.2324,0.1748,A,False,True,backfill
-2026-12-05,I1,Napoli,Lecce,H,0.7464,0.7464,0.1481,0.1055,A,False,True,backfill
-2026-12-05,I1,Monza,Como,A,0.6595,0.1585,0.1819,0.6595,H,False,True,backfill
+2026-12-04,D1,Bayern Munich,Paderborn,H,0.7757,0.7757,0.1301,0.0942,H,True,True,backfill
 2026-12-05,I1,Frosinone,Inter,A,0.5391,0.2342,0.2267,0.5391,D,False,True,backfill
-2026-12-05,F1,Strasbourg,Lorient,H,0.5354,0.5354,0.2578,0.2068,A,False,True,backfill
-2026-12-05,F1,Paris FC,Le Mans,H,0.5748,0.5748,0.2369,0.1882,D,False,True,backfill
 2026-12-05,F1,Monaco,Angers,H,0.7192,0.7192,0.1702,0.1107,H,True,True,backfill
+2026-12-05,F1,Paris FC,Le Mans,H,0.5748,0.5748,0.2369,0.1882,D,False,True,backfill
+2026-12-05,F1,Strasbourg,Lorient,H,0.5354,0.5354,0.2578,0.2068,A,False,True,backfill
+2026-12-05,I1,Monza,Como,A,0.6595,0.1585,0.1819,0.6595,H,False,True,backfill
 2026-12-05,F1,Lille,Auxerre,H,0.6305,0.6305,0.222,0.1475,D,False,True,backfill
+2026-12-05,SP1,Barcelona,Celta,H,0.7822,0.7822,0.1217,0.0961,H,True,True,backfill
+2026-12-05,SP1,Racing,La Coruna,H,0.5929,0.5929,0.2324,0.1748,A,False,True,backfill
+2026-12-05,SP1,Rayo Vallecano,Levante,H,0.5197,0.5197,0.2564,0.2239,H,True,True,backfill
+2026-12-05,SP1,Villarreal,Real Sociedad,H,0.585,0.585,0.226,0.1891,H,True,True,backfill
+2026-12-05,I1,Napoli,Lecce,H,0.7464,0.7464,0.1481,0.1055,A,False,True,backfill
 2026-12-05,F1,Lens,Le Havre,H,0.7409,0.7409,0.1551,0.1039,A,False,True,backfill
-2026-12-05,D1,Eintracht Frankfurt,Werder Bremen,H,0.545,0.545,0.2611,0.1939,H,True,True,backfill
+2026-12-05,D1,RB Leipzig,Mainz 05,H,0.6871,0.6871,0.1689,0.144,A,False,True,backfill
 2026-12-05,E0,Manchester United,Coventry,H,0.5811,0.5811,0.2302,0.1887,H,True,True,backfill
 2026-12-05,E0,Nottingham Forest,Brighton,A,0.4084,0.3155,0.2761,0.4084,D,False,False,backfill
 2026-12-05,D1,Augsburg,FC Cologne,H,0.5566,0.5566,0.2607,0.1826,H,True,True,backfill
+2026-12-05,D1,Eintracht Frankfurt,Werder Bremen,H,0.545,0.545,0.2611,0.1939,H,True,True,backfill
 2026-12-05,D1,Leverkusen,Borussia Monchengladbach,H,0.7543,0.7543,0.1444,0.1013,H,True,True,backfill
-2026-12-05,D1,RB Leipzig,Mainz 05,H,0.6871,0.6871,0.1689,0.144,A,False,True,backfill
 2026-12-05,D1,Union Berlin,Hamburg,H,0.4109,0.4109,0.2859,0.3032,A,False,False,backfill
 2026-12-05,D1,Freiburg,Hoffenheim,H,0.5239,0.5239,0.2441,0.232,D,False,True,backfill
 2026-12-05,E0,Bournemouth,Hull,H,0.6814,0.6814,0.187,0.1316,A,False,True,backfill
@@ -637,17 +637,17 @@ Date,League,Home,Away,Prediction,Confidence,PH,PD,PA,Actual,Correct,Call,Source
 2026-12-05,E0,Chelsea,Liverpool,A,0.4136,0.3082,0.2783,0.4136,H,False,False,backfill
 2026-12-05,E0,Leeds,Ipswich,H,0.6495,0.6495,0.2006,0.1499,H,True,True,backfill
 2026-12-05,E0,Aston Villa,Crystal Palace,H,0.6824,0.6824,0.1874,0.1302,D,False,True,backfill
-2026-12-06,I1,Juventus,Udinese,H,0.68,0.68,0.169,0.1509,H,True,True,backfill
 2026-12-06,SP1,Osasuna,Elche,H,0.4342,0.4342,0.2835,0.2823,H,True,False,backfill
+2026-12-06,I1,Juventus,Udinese,H,0.68,0.68,0.169,0.1509,H,True,True,backfill
 2026-12-06,SP1,Getafe,Valencia,H,0.4054,0.4054,0.2833,0.3113,A,False,False,backfill
 2026-12-06,SP1,Atletico Madrid,Betis,H,0.5513,0.5513,0.2441,0.2046,A,False,True,backfill
 2026-12-06,SP1,Athletic Bilbao,Real Madrid,A,0.5981,0.1849,0.217,0.5981,D,False,True,backfill
 2026-12-06,I1,Milan,Parma,H,0.6746,0.6746,0.1936,0.1318,H,True,True,backfill
-2026-12-06,I1,Lazio,Atalanta,H,0.5843,0.5843,0.2202,0.1955,D,False,True,backfill
 2026-12-06,I1,Genoa,Torino,H,0.4306,0.4306,0.2956,0.2738,D,False,False,backfill
-2026-12-06,E0,Tottenham Hotspur,Arsenal,A,0.5393,0.2384,0.2223,0.5393,D,False,True,backfill
+2026-12-06,I1,Lazio,Atalanta,H,0.5843,0.5843,0.2202,0.1955,D,False,True,backfill
 2026-12-06,F1,Rennes,Brest,H,0.536,0.536,0.2453,0.2187,H,True,True,backfill
 2026-12-06,F1,Marseille,Nice,H,0.5401,0.5401,0.2383,0.2215,H,True,True,backfill
+2026-12-06,E0,Tottenham Hotspur,Arsenal,A,0.5393,0.2384,0.2223,0.5393,D,False,True,backfill
 2026-12-06,E0,Newcastle United,Sunderland,H,0.5834,0.5834,0.2436,0.1729,A,False,True,backfill
 2026-12-06,E0,Everton,Fulham,H,0.4195,0.4195,0.2902,0.2903,D,False,False,backfill
 2026-12-06,D1,Schalke 04,Dortmund,A,0.6411,0.1734,0.1855,0.6411,A,True,True,backfill
@@ -660,96 +660,106 @@ Date,League,Home,Away,Prediction,Confidence,PH,PD,PA,Actual,Correct,Call,Source
 2026-12-11,I1,Udinese,Frosinone,H,0.3899,0.3899,0.2891,0.321,A,False,False,backfill
 2026-12-11,F1,Auxerre,Toulouse,A,0.3598,0.3593,0.281,0.3598,D,False,False,backfill
 2026-12-11,D1,Hamburg,Schalke 04,H,0.5758,0.5758,0.2273,0.1969,A,False,True,backfill
-2026-12-12,SP1,Villarreal,Rayo Vallecano,H,0.6037,0.6037,0.2215,0.1748,H,True,True,backfill
+2026-12-12,F1,Nice,Lens,A,0.3691,0.3685,0.2624,0.3691,A,True,False,backfill
 2026-12-12,SP1,Malaga,Barcelona,A,0.6897,0.1543,0.156,0.6897,A,True,True,backfill
 2026-12-12,SP1,Levante,Alaves,H,0.4205,0.4205,0.2637,0.3157,D,False,False,backfill
+2026-12-12,SP1,Villarreal,Rayo Vallecano,H,0.6037,0.6037,0.2215,0.1748,H,True,True,backfill
 2026-12-12,SP1,Betis,Racing,H,0.6701,0.6701,0.1967,0.1332,D,False,True,backfill
 2026-12-12,I1,Lecce,Sassuolo,H,0.4512,0.4512,0.269,0.2799,A,False,True,backfill
 2026-12-12,I1,Como,Bologna,H,0.5396,0.5396,0.2558,0.2046,H,True,True,backfill
-2026-12-12,F1,Paris Saint-Germain,Paris FC,H,0.7017,0.7017,0.172,0.1263,H,True,True,backfill
-2026-12-12,F1,Nice,Lens,A,0.3691,0.3685,0.2624,0.3691,A,True,False,backfill
-2026-12-12,F1,Le Havre,Le Mans,A,0.366,0.3625,0.2714,0.366,H,False,False,backfill
-2026-12-12,F1,Brest,Troyes,H,0.5851,0.5851,0.2522,0.1627,A,False,True,backfill
 2026-12-12,I1,Cagliari,Venezia,H,0.4759,0.4759,0.2762,0.2479,D,False,True,backfill
-2026-12-12,E0,Manchester City,Chelsea,H,0.6691,0.6691,0.166,0.1649,D,False,True,backfill
-2026-12-12,F1,Angers,Strasbourg,A,0.512,0.2438,0.2441,0.512,H,False,True,backfill
-2026-12-12,D1,Dortmund,Augsburg,H,0.6511,0.6511,0.1897,0.1593,H,True,True,backfill
+2026-12-12,F1,Paris Saint-Germain,Paris FC,H,0.7017,0.7017,0.172,0.1263,H,True,True,backfill
+2026-12-12,F1,Le Havre,Le Mans,A,0.366,0.3625,0.2714,0.366,H,False,False,backfill
 2026-12-12,D1,FC Cologne,RB Leipzig,A,0.5591,0.2194,0.2214,0.5591,H,False,True,backfill
-2026-12-12,D1,Paderborn,Elversberg,H,0.4027,0.4027,0.2549,0.3425,A,False,False,backfill
-2026-12-12,D1,Borussia Monchengladbach,Eintracht Frankfurt,A,0.4443,0.2828,0.2729,0.4443,D,False,False,backfill
-2026-12-12,E0,Fulham,Brentford,A,0.385,0.3275,0.2875,0.385,A,True,False,backfill
-2026-12-12,E0,Ipswich,Newcastle United,A,0.5218,0.2399,0.2383,0.5218,A,True,True,backfill
+2026-12-12,F1,Angers,Strasbourg,A,0.512,0.2438,0.2441,0.512,H,False,True,backfill
+2026-12-12,E0,Manchester City,Chelsea,H,0.6691,0.6691,0.166,0.1649,D,False,True,backfill
 2026-12-12,E0,Liverpool,Leeds,H,0.59,0.59,0.2316,0.1784,D,False,True,backfill
+2026-12-12,E0,Ipswich,Newcastle United,A,0.5218,0.2399,0.2383,0.5218,A,True,True,backfill
+2026-12-12,E0,Fulham,Brentford,A,0.385,0.3275,0.2875,0.385,A,True,False,backfill
 2026-12-12,D1,Stuttgart,Union Berlin,H,0.6618,0.6618,0.195,0.1432,H,True,True,backfill
-2026-12-13,I1,Inter,Torino,H,0.7765,0.7765,0.1227,0.1008,D,False,True,backfill
-2026-12-13,SP1,Real Sociedad,Getafe,H,0.5485,0.5485,0.2233,0.2281,H,True,True,backfill
-2026-12-13,SP1,Real Madrid,Osasuna,H,0.7686,0.7686,0.1316,0.0998,H,True,True,backfill
-2026-12-13,SP1,La Coruna,Athletic Bilbao,A,0.4495,0.2903,0.2603,0.4495,D,False,False,backfill
-2026-12-13,SP1,Atletico Madrid,Valencia,H,0.6709,0.6709,0.1827,0.1464,D,False,True,backfill
-2026-12-13,I1,Parma,Fiorentina,A,0.3816,0.336,0.2824,0.3816,H,False,False,backfill
-2026-12-13,I1,Napoli,Milan,H,0.4214,0.4214,0.2679,0.3107,D,False,False,backfill
+2026-12-12,D1,Paderborn,Elversberg,H,0.4027,0.4027,0.2549,0.3425,A,False,False,backfill
+2026-12-12,D1,Dortmund,Augsburg,H,0.6511,0.6511,0.1897,0.1593,H,True,True,backfill
+2026-12-12,D1,Borussia Monchengladbach,Eintracht Frankfurt,A,0.4443,0.2828,0.2729,0.4443,D,False,False,backfill
+2026-12-12,F1,Brest,Troyes,H,0.5851,0.5851,0.2522,0.1627,A,False,True,backfill
 2026-12-13,I1,Lazio,Roma,A,0.4373,0.3004,0.2624,0.4373,H,False,False,backfill
+2026-12-13,I1,Napoli,Milan,H,0.4214,0.4214,0.2679,0.3107,D,False,False,backfill
+2026-12-13,I1,Parma,Fiorentina,A,0.3816,0.336,0.2824,0.3816,H,False,False,backfill
+2026-12-13,SP1,Real Sociedad,Getafe,H,0.5485,0.5485,0.2233,0.2281,H,True,True,backfill
+2026-12-13,SP1,La Coruna,Athletic Bilbao,A,0.4495,0.2903,0.2603,0.4495,D,False,False,backfill
+2026-12-13,SP1,Real Madrid,Osasuna,H,0.7686,0.7686,0.1316,0.0998,H,True,True,backfill
 2026-12-13,F1,Rennes,Monaco,H,0.444,0.444,0.2754,0.2806,H,True,False,backfill
-2026-12-13,D1,Mainz 05,Freiburg,H,0.3666,0.3666,0.2884,0.345,A,False,False,backfill
-2026-12-13,F1,Lorient,Lille,A,0.4195,0.3025,0.2781,0.4195,H,False,False,backfill
+2026-12-13,SP1,Atletico Madrid,Valencia,H,0.6709,0.6709,0.1827,0.1464,D,False,True,backfill
+2026-12-13,F1,Lyon,Marseille,H,0.4269,0.4269,0.2624,0.3107,A,False,False,backfill
+2026-12-13,I1,Inter,Torino,H,0.7765,0.7765,0.1227,0.1008,D,False,True,backfill
 2026-12-13,E0,Sunderland,Nottingham Forest,A,0.3696,0.3398,0.2906,0.3696,D,False,False,backfill
 2026-12-13,E0,Crystal Palace,Manchester United,A,0.4278,0.3081,0.2641,0.4278,H,False,False,backfill
 2026-12-13,E0,Coventry,Aston Villa,A,0.4387,0.2848,0.2765,0.4387,A,True,False,backfill
 2026-12-13,E0,Brighton,Everton,H,0.6033,0.6033,0.2212,0.1755,H,True,True,backfill
 2026-12-13,E0,Arsenal,Bournemouth,H,0.6209,0.6209,0.2092,0.1699,H,True,True,backfill
 2026-12-13,D1,Werder Bremen,Leverkusen,A,0.5247,0.2551,0.2202,0.5247,A,True,True,backfill
+2026-12-13,D1,Mainz 05,Freiburg,H,0.3666,0.3666,0.2884,0.345,A,False,False,backfill
 2026-12-13,D1,Hoffenheim,Bayern Munich,A,0.632,0.1678,0.2002,0.632,H,False,True,backfill
-2026-12-13,F1,Lyon,Marseille,H,0.4269,0.4269,0.2624,0.3107,A,False,False,backfill
+2026-12-13,F1,Lorient,Lille,A,0.4195,0.3025,0.2781,0.4195,H,False,False,backfill
+2026-12-14,SP1,Espanol,Celta,H,0.3846,0.3846,0.2849,0.3305,D,False,False,backfill
+2026-12-14,I1,Juventus,Monza,H,0.7577,0.7577,0.131,0.1113,A,False,True,backfill
 2026-12-14,E0,Hull,Tottenham Hotspur,A,0.3854,0.3192,0.2954,0.3854,H,False,False,backfill
 2026-12-14,I1,Atalanta,Genoa,H,0.6126,0.6126,0.2138,0.1736,H,True,True,backfill
-2026-12-14,I1,Juventus,Monza,H,0.7577,0.7577,0.131,0.1113,A,False,True,backfill
-2026-12-14,SP1,Espanol,Celta,H,0.3846,0.3846,0.2849,0.3305,D,False,False,backfill
-2026-12-18,I1,Lecce,Inter,A,0.6547,0.1609,0.1844,0.6547,A,True,True,backfill
-2026-12-18,I1,Frosinone,Lazio,A,0.4515,0.3183,0.2301,0.4515,A,True,True,backfill
 2026-12-18,D1,Bayern Munich,Werder Bremen,H,0.7594,0.7594,0.1351,0.1055,H,True,True,backfill
-2026-12-19,D1,Augsburg,Paderborn,H,0.6445,0.6445,0.2092,0.1462,H,True,True,backfill
+2026-12-18,I1,Frosinone,Lazio,A,0.4515,0.3183,0.2301,0.4515,A,True,True,backfill
+2026-12-18,I1,Lecce,Inter,A,0.6547,0.1609,0.1844,0.6547,A,True,True,backfill
 2026-12-19,SP1,Valencia,Espanol,H,0.4664,0.4664,0.2845,0.2491,A,False,True,backfill
 2026-12-19,SP1,Sevilla,Racing,H,0.5013,0.5013,0.2702,0.2285,H,True,True,backfill
 2026-12-19,SP1,Osasuna,Villarreal,A,0.4762,0.2655,0.2583,0.4762,A,True,True,backfill
 2026-12-19,SP1,Barcelona,Real Sociedad,H,0.7841,0.7841,0.1255,0.0903,H,True,True,backfill
+2026-12-19,I1,Sassuolo,Parma,H,0.4464,0.4464,0.2628,0.2908,H,True,False,backfill
 2026-12-19,I1,Roma,Juventus,H,0.5778,0.5778,0.2222,0.2,A,False,True,backfill
 2026-12-19,I1,Milan,Como,H,0.401,0.401,0.2749,0.3241,D,False,False,backfill
+2026-12-19,E0,Liverpool,Tottenham Hotspur,H,0.645,0.645,0.204,0.151,H,True,True,backfill
 2026-12-19,E0,Manchester City,Hull,H,0.7359,0.7359,0.1535,0.1106,H,True,True,backfill
-2026-12-19,I1,Sassuolo,Parma,H,0.4464,0.4464,0.2628,0.2908,H,True,False,backfill
-2026-12-19,E0,Leeds,Fulham,H,0.5139,0.5139,0.2576,0.2285,H,True,True,backfill
 2026-12-19,E0,Brentford,Newcastle United,H,0.5508,0.5508,0.2493,0.1999,A,False,True,backfill
 2026-12-19,E0,Bournemouth,Coventry,H,0.6871,0.6871,0.1711,0.1418,D,False,True,backfill
 2026-12-19,D1,RB Leipzig,Dortmund,A,0.3679,0.3634,0.2687,0.3679,H,False,False,backfill
 2026-12-19,D1,Mainz 05,FC Cologne,H,0.5196,0.5196,0.2586,0.2218,D,False,True,backfill
 2026-12-19,D1,Leverkusen,Eintracht Frankfurt,H,0.6794,0.6794,0.1797,0.1409,H,True,True,backfill
 2026-12-19,D1,Elversberg,Hamburg,H,0.5781,0.5781,0.2476,0.1742,D,False,True,backfill
-2026-12-19,E0,Liverpool,Tottenham Hotspur,H,0.645,0.645,0.204,0.151,H,True,True,backfill
-2026-12-20,I1,Torino,Cagliari,H,0.4868,0.4868,0.2783,0.2349,H,True,True,backfill
+2026-12-19,D1,Augsburg,Paderborn,H,0.6445,0.6445,0.2092,0.1462,H,True,True,backfill
+2026-12-19,E0,Leeds,Fulham,H,0.5139,0.5139,0.2576,0.2285,H,True,True,backfill
 2026-12-20,SP1,Rayo Vallecano,Malaga,H,0.6359,0.6359,0.211,0.1531,H,True,True,backfill
-2026-12-20,SP1,La Coruna,Real Madrid,A,0.6656,0.161,0.1734,0.6656,A,True,True,backfill
 2026-12-20,SP1,Getafe,Levante,H,0.4294,0.4294,0.2821,0.2885,H,True,False,backfill
 2026-12-20,SP1,Celta,Atletico Madrid,A,0.5266,0.2327,0.2407,0.5266,A,True,True,backfill
 2026-12-20,SP1,Alaves,Elche,H,0.509,0.509,0.2613,0.2297,H,True,True,backfill
 2026-12-20,I1,Venezia,Monza,H,0.445,0.445,0.2776,0.2774,A,False,False,backfill
+2026-12-20,I1,Torino,Cagliari,H,0.4868,0.4868,0.2783,0.2349,H,True,True,backfill
 2026-12-20,I1,Genoa,Udinese,H,0.4728,0.4728,0.2815,0.2457,A,False,True,backfill
-2026-12-20,E0,Brighton,Ipswich,H,0.7429,0.7429,0.1473,0.1098,H,True,True,backfill
-2026-12-20,I1,Atalanta,Napoli,H,0.4558,0.4558,0.2547,0.2895,D,False,True,backfill
+2026-12-20,I1,Fiorentina,Bologna,H,0.3762,0.3762,0.2827,0.3412,A,False,False,backfill
+2026-12-20,SP1,La Coruna,Real Madrid,A,0.6656,0.161,0.1734,0.6656,A,True,True,backfill
 2026-12-20,E0,Sunderland,Crystal Palace,H,0.4206,0.4206,0.2879,0.2915,D,False,False,backfill
 2026-12-20,E0,Nottingham Forest,Everton,H,0.4446,0.4446,0.2655,0.2899,H,True,False,backfill
+2026-12-20,E0,Brighton,Ipswich,H,0.7429,0.7429,0.1473,0.1098,H,True,True,backfill
 2026-12-20,E0,Arsenal,Manchester United,H,0.7144,0.7144,0.1555,0.1302,H,True,True,backfill
 2026-12-20,D1,Union Berlin,Hoffenheim,A,0.4194,0.306,0.2746,0.4194,A,True,False,backfill
 2026-12-20,D1,Schalke 04,Borussia Monchengladbach,H,0.4684,0.4684,0.2401,0.2915,H,True,True,backfill
 2026-12-20,D1,Freiburg,Stuttgart,H,0.4712,0.4712,0.2719,0.2569,H,True,True,backfill
-2026-12-20,I1,Fiorentina,Bologna,H,0.3762,0.3762,0.2827,0.3412,A,False,False,backfill
-2026-12-21,SP1,Athletic Bilbao,Betis,H,0.4287,0.4287,0.2778,0.2935,H,True,False,backfill
+2026-12-20,I1,Atalanta,Napoli,H,0.4558,0.4558,0.2547,0.2895,D,False,True,backfill
 2026-12-21,E0,Chelsea,Aston Villa,H,0.4106,0.4106,0.2883,0.3011,A,False,False,backfill
-2026-12-26,E0,Aston Villa,Leeds,H,0.5209,0.5209,0.2521,0.227,H,True,True,backfill
-2026-12-26,E0,Everton,Sunderland,H,0.5532,0.5532,0.2423,0.2045,A,False,True,backfill
-2026-12-26,E0,Fulham,Brighton,A,0.4723,0.2557,0.272,0.4723,A,True,True,backfill
+2026-12-21,SP1,Athletic Bilbao,Betis,H,0.4287,0.4287,0.2778,0.2935,H,True,False,backfill
+2026-12-26,E0,Tottenham Hotspur,Bournemouth,A,0.3919,0.3488,0.2592,0.3919,H,False,False,backfill
+2026-12-26,E0,Newcastle United,Manchester City,A,0.461,0.2793,0.2597,0.461,A,True,True,backfill
 2026-12-26,E0,Hull,Liverpool,A,0.5171,0.2452,0.2376,0.5171,D,False,True,backfill
 2026-12-26,E0,Ipswich,Brentford,A,0.5552,0.2152,0.2296,0.5552,D,False,True,backfill
-2026-12-26,E0,Newcastle United,Manchester City,A,0.461,0.2793,0.2597,0.461,A,True,True,backfill
-2026-12-26,E0,Tottenham Hotspur,Bournemouth,A,0.3919,0.3488,0.2592,0.3919,H,False,False,backfill
-2026-12-27,E0,Crystal Palace,Arsenal,A,0.6073,0.1781,0.2146,0.6073,D,False,True,backfill
+2026-12-26,E0,Everton,Sunderland,H,0.5532,0.5532,0.2423,0.2045,A,False,True,backfill
+2026-12-26,E0,Aston Villa,Leeds,H,0.5209,0.5209,0.2521,0.227,H,True,True,backfill
+2026-12-26,E0,Fulham,Brighton,A,0.4723,0.2557,0.272,0.4723,A,True,True,backfill
 2026-12-27,E0,Coventry,Chelsea,A,0.4674,0.2674,0.2652,0.4674,A,True,True,backfill
+2026-12-27,E0,Crystal Palace,Arsenal,A,0.6073,0.1781,0.2146,0.6073,D,False,True,backfill
 2026-12-27,E0,Manchester United,Nottingham Forest,H,0.4626,0.4626,0.2794,0.2581,H,True,True,backfill
+2026-12-29,E0,Everton,Manchester City,A,0.5562,0.2084,0.2354,0.5562,D,False,True,backfill
+2026-12-29,E0,Hull,Leeds,A,0.4101,0.3039,0.286,0.4101,A,True,False,backfill
+2026-12-29,E0,Tottenham Hotspur,Brighton,A,0.4504,0.2768,0.2727,0.4504,D,False,True,backfill
+2026-12-30,E0,Manchester United,Sunderland,H,0.5799,0.5799,0.2354,0.1846,H,True,True,backfill
+2026-12-30,E0,Aston Villa,Liverpool,H,0.4679,0.4679,0.256,0.2761,A,False,True,backfill
+2026-12-30,E0,Coventry,Brentford,A,0.4832,0.2496,0.2672,0.4832,A,True,True,backfill
+2026-12-30,E0,Crystal Palace,Bournemouth,A,0.4585,0.2849,0.2566,0.4585,A,True,True,backfill
+2026-12-30,E0,Fulham,Arsenal,A,0.5885,0.1846,0.2269,0.5885,A,True,True,backfill
+2026-12-30,E0,Ipswich,Chelsea,A,0.5751,0.2014,0.2235,0.5751,A,True,True,backfill
+2026-12-30,E0,Newcastle United,Nottingham Forest,H,0.5691,0.5691,0.2287,0.2022,D,False,True,backfill

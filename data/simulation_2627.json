@@ -7,67 +7,83 @@
       "table": [
         {
           "team": "Arsenal",
-          "pts": 38,
-          "title": "70-75%",
+          "pts": 41,
+          "title": "80-85%",
           "top4": ">95%",
-          "title_raw": 0.704,
-          "top4_raw": 0.996
+          "title_raw": 0.8075,
+          "top4_raw": 0.999
         },
         {
           "team": "Manchester City",
-          "pts": 34,
-          "title": "20-25%",
-          "top4": "95-100%",
-          "title_raw": 0.2355,
-          "top4_raw": 0.965
+          "pts": 35,
+          "title": "10-15%",
+          "top4": "90-95%",
+          "title_raw": 0.138,
+          "top4_raw": 0.9415
         },
         {
           "team": "Brighton",
-          "pts": 33,
+          "pts": 34,
           "title": "0-5%",
-          "top4": "80-85%",
-          "title_raw": 0.0475,
-          "top4_raw": 0.8065
+          "top4": "70-75%",
+          "title_raw": 0.03,
+          "top4_raw": 0.7435
         },
         {
           "team": "Liverpool",
+          "pts": 33,
+          "title": "<5%",
+          "top4": "70-75%",
+          "title_raw": 0.0235,
+          "top4_raw": 0.711
+        },
+        {
+          "team": "Leeds",
           "pts": 30,
           "title": "<5%",
-          "top4": "55-60%",
-          "title_raw": 0.01,
-          "top4_raw": 0.579
+          "top4": "10-15%",
+          "title_raw": 0.0005,
+          "top4_raw": 0.11
+        },
+        {
+          "team": "Brentford",
+          "pts": 29,
+          "title": "<5%",
+          "top4": "15-20%",
+          "title_raw": 0.0,
+          "top4_raw": 0.16
+        },
+        {
+          "team": "Chelsea",
+          "pts": 29,
+          "title": "<5%",
+          "top4": "10-15%",
+          "title_raw": 0.0,
+          "top4_raw": 0.118
         },
         {
           "team": "Aston Villa",
           "pts": 28,
           "title": "<5%",
-          "top4": "30-35%",
-          "title_raw": 0.0025,
-          "top4_raw": 0.341
-        },
-        {
-          "team": "Leeds",
-          "pts": 27,
-          "title": "<5%",
-          "top4": "5-10%",
+          "top4": "10-15%",
           "title_raw": 0.0005,
-          "top4_raw": 0.0625
+          "top4_raw": 0.134
         },
         {
-          "team": "Brentford",
+          "team": "Bournemouth",
           "pts": 26,
           "title": "<5%",
           "top4": "5-10%",
           "title_raw": 0.0,
-          "top4_raw": 0.092
+          "top4_raw": 0.0575
         },
         {
-          "team": "Chelsea",
+          "team": "Newcastle United",
           "pts": 26,
           "title": "<5%",
-          "top4": "5-10%",
+          "top4": "<5%",
           "title_raw": 0.0,
-          "top4_raw": 0.0715
+          "top4_raw": 0.0245
         },
         {
           "team": "Hull",
@@ -75,35 +91,19 @@
           "title": "<5%",
           "top4": "<5%",
           "title_raw": 0.0,
-          "top4_raw": 0.0015
-        },
-        {
-          "team": "Newcastle United",
-          "pts": 25,
-          "title": "<5%",
-          "top4": "5-10%",
-          "title_raw": 0.0,
-          "top4_raw": 0.051
-        },
-        {
-          "team": "Bournemouth",
-          "pts": 23,
-          "title": "<5%",
-          "top4": "0-5%",
-          "title_raw": 0.0,
-          "top4_raw": 0.032
+          "top4_raw": 0.0005
         },
         {
           "team": "Tottenham Hotspur",
-          "pts": 23,
+          "pts": 24,
           "title": "<5%",
           "top4": "<5%",
           "title_raw": 0.0,
-          "top4_raw": 0.002
+          "top4_raw": 0.0005
         },
         {
           "team": "Everton",
-          "pts": 18,
+          "pts": 19,
           "title": "<5%",
           "top4": "<5%",
           "title_raw": 0.0,
@@ -111,7 +111,15 @@
         },
         {
           "team": "Nottingham Forest",
-          "pts": 18,
+          "pts": 19,
+          "title": "<5%",
+          "top4": "<5%",
+          "title_raw": 0.0,
+          "top4_raw": 0.0
+        },
+        {
+          "team": "Manchester United",
+          "pts": 17,
           "title": "<5%",
           "top4": "<5%",
           "title_raw": 0.0,
@@ -128,14 +136,6 @@
         {
           "team": "Coventry",
           "pts": 16,
-          "title": "<5%",
-          "top4": "<5%",
-          "title_raw": 0.0,
-          "top4_raw": 0.0
-        },
-        {
-          "team": "Manchester United",
-          "pts": 14,
           "title": "<5%",
           "top4": "<5%",
           "title_raw": 0.0,
